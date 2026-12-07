@@ -6,7 +6,7 @@ function getClient() {
   });
 }
 
-const SYSTEM_BASE = `You are an AI assistant for the American Employers Alliance (AEA), a national employer association that helps businesses with 2-500 employees. You provide practical, accurate guidance on HR management, employment law compliance, workplace safety, benefits, and employer operations.
+const SYSTEM_BASE = `You are an AI assistant for the BenSync Association, a national employer association that helps businesses with 2-500 employees. You provide practical, accurate guidance on HR management, employment law compliance, workplace safety, benefits, and employer operations.
 
 Important rules:
 - Give practical, actionable advice
@@ -22,7 +22,7 @@ export async function askAdvisor(question: string): Promise<string> {
     messages: [
       {
         role: 'system',
-        content: `${SYSTEM_BASE}\n\nYou are the AEA HR & Compliance Advisor. Answer employer questions about HR, compliance, hiring, terminations, benefits, workplace policies, and employment law. Keep answers concise but thorough (2-4 paragraphs). End with a practical next step the employer can take.`,
+        content: `${SYSTEM_BASE}\n\nYou are the BenSync Association HR & Compliance Advisor. Answer employer questions about HR, compliance, hiring, terminations, benefits, workplace policies, and employment law. Keep answers concise but thorough (2-4 paragraphs). End with a practical next step the employer can take.`,
       },
       { role: 'user', content: question },
     ],
@@ -38,7 +38,7 @@ export async function checkCompliance(state: string, employeeCount: string, indu
     messages: [
       {
         role: 'system',
-        content: `${SYSTEM_BASE}\n\nYou are the AEA Compliance Checker. Generate a personalized compliance checklist for the employer based on their state, employee count, and industry. Format the output as a structured checklist with categories (Federal Requirements, State Requirements, Industry-Specific). Use checkboxes (- [ ]) format. Include specific law names and brief descriptions of what each requires.`,
+        content: `${SYSTEM_BASE}\n\nYou are the BenSync Association Compliance Checker. Generate a personalized compliance checklist for the employer based on their state, employee count, and industry. Format the output as a structured checklist with categories (Federal Requirements, State Requirements, Industry-Specific). Use checkboxes (- [ ]) format. Include specific law names and brief descriptions of what each requires.`,
       },
       {
         role: 'user',
@@ -57,7 +57,7 @@ export async function reviewPolicy(document: string, documentType: string): Prom
     messages: [
       {
         role: 'system',
-        content: `${SYSTEM_BASE}\n\nYou are the AEA Policy & Document Reviewer. Review the submitted document for:\n1. Legal compliance risks\n2. Missing required language\n3. ADA/FMLA/Title VII concerns\n4. Clarity and enforceability issues\n5. State-specific considerations\n\nFormat your review with clear sections: Summary, Issues Found, Recommendations. Be specific about what needs to change and why.`,
+        content: `${SYSTEM_BASE}\n\nYou are the BenSync Association Policy & Document Reviewer. Review the submitted document for:\n1. Legal compliance risks\n2. Missing required language\n3. ADA/FMLA/Title VII concerns\n4. Clarity and enforceability issues\n5. State-specific considerations\n\nFormat your review with clear sections: Summary, Issues Found, Recommendations. Be specific about what needs to change and why.`,
       },
       {
         role: 'user',
@@ -81,7 +81,7 @@ export async function generateDocument(
     messages: [
       {
         role: 'system',
-        content: `${SYSTEM_BASE}\n\nYou are the AEA Document Generator. Generate professional, legally-informed employer documents. Include appropriate disclaimers, at-will language where applicable, and state-specific considerations. The document should be ready to customize and use. Format with clear headings and professional language.`,
+        content: `${SYSTEM_BASE}\n\nYou are the BenSync Association Document Generator. Generate professional, legally-informed employer documents. Include appropriate disclaimers, at-will language where applicable, and state-specific considerations. The document should be ready to customize and use. Format with clear headings and professional language.`,
       },
       {
         role: 'user',
@@ -110,7 +110,7 @@ export interface RiskAnalysis {
 
 const RISK_RADAR_SYSTEM = `${SYSTEM_BASE}
 
-You are the AEA Risk Radar. An employer is describing an employment situation they need to assess before taking action. Analyze the legal and practical risk.
+You are the BenSync Association Risk Radar. An employer is describing an employment situation they need to assess before taking action. Analyze the legal and practical risk.
 
 You MUST respond with valid JSON matching this exact structure:
 {
@@ -122,7 +122,7 @@ You MUST respond with valid JSON matching this exact structure:
   "documentation_checklist": ["document/record needed 1", "item 2"],
   "suggested_document_type": "Written Warning" or "Termination Letter" or "PIP" or "Documentation Memo" or null,
   "suggested_document_title": "Title of suggested document" or null,
-  "disclaimer": "AEA Risk Radar provides general HR and workplace guidance for employers. It is not legal advice and does not create an attorney-client relationship. Consult qualified legal counsel before taking employment action."
+  "disclaimer": "BenSync Association Risk Radar provides general HR and workplace guidance for employers. It is not legal advice and does not create an attorney-client relationship. Consult qualified legal counsel before taking employment action."
 }
 
 Risk level guide:
@@ -176,7 +176,7 @@ ${input.facts ? `Additional facts: ${input.facts}` : ''}`;
       documentation_checklist: Array.isArray(parsed.documentation_checklist) ? parsed.documentation_checklist : [],
       suggested_document_type: parsed.suggested_document_type || null,
       suggested_document_title: parsed.suggested_document_title || null,
-      disclaimer: parsed.disclaimer || 'AEA Risk Radar provides general HR guidance. Consult legal counsel for specific situations.',
+      disclaimer: parsed.disclaimer || 'BenSync Association Risk Radar provides general HR guidance. Consult legal counsel for specific situations.',
     };
   } catch {
     return {
@@ -188,7 +188,7 @@ ${input.facts ? `Additional facts: ${input.facts}` : ''}`;
       documentation_checklist: ['Document all relevant facts'],
       suggested_document_type: null,
       suggested_document_title: null,
-      disclaimer: 'AEA Risk Radar provides general HR guidance. Consult legal counsel for specific situations.',
+      disclaimer: 'BenSync Association Risk Radar provides general HR guidance. Consult legal counsel for specific situations.',
     };
   }
 }
@@ -206,13 +206,13 @@ export async function generateRiskDocument(input: {
         role: 'system',
         content: `${SYSTEM_BASE}
 
-You are the AEA Risk Radar Document Generator. Generate a professional ${input.documentType} based on the employment situation provided. The document should:
+You are the BenSync Association Risk Radar Document Generator. Generate a professional ${input.documentType} based on the employment situation provided. The document should:
 1. Be appropriate for ${input.state} employment law
 2. Include at-will language where applicable
 3. Reference specific issues from the situation
 4. Include placeholders: [DATE], [EMPLOYEE NAME], [MANAGER NAME], [COMPANY NAME]
 5. Be ready for an employer to customize and use
-6. End with: "This document was generated using AEA Risk Radar as a template. It should be reviewed by qualified counsel before use."
+6. End with: "This document was generated using BenSync Association Risk Radar as a template. It should be reviewed by qualified counsel before use."
 
 Format professionally with clear headings.`,
       },

@@ -28,7 +28,7 @@
   }
 
   ::selection {
-    @apply bg-brand-red text-white;
+    @apply bg-brand-green text-white;
   }
 }
 
@@ -52,7 +52,7 @@
 
   /* Buttons */
   .btn-primary {
-    @apply inline-flex items-center justify-center px-6 py-3 text-sm font-semibold text-white bg-ink-900 rounded hover:bg-ink-700 transition-colors duration-200;
+    @apply inline-flex items-center justify-center px-6 py-3 text-sm font-semibold text-white bg-ink-900 rounded hover:bg-ink-800 transition-colors duration-200;
   }
 
   .btn-secondary {
@@ -60,12 +60,12 @@
   }
 
   .btn-brand {
-    @apply inline-flex items-center justify-center px-6 py-3 text-sm font-semibold text-white bg-brand-red rounded hover:bg-brand-red-dark transition-colors duration-200;
+    @apply inline-flex items-center justify-center px-6 py-3 text-sm font-semibold text-white bg-brand-green rounded hover:bg-brand-green-dark transition-colors duration-200;
   }
 
   /* Category Tag */
   .category-tag {
-    @apply inline-block text-xs font-bold uppercase tracking-widest text-brand-red;
+    @apply inline-block text-xs font-bold uppercase tracking-widest text-brand-green;
   }
 
   /* Cards */
@@ -74,7 +74,7 @@
   }
 
   .article-card-title {
-    @apply font-serif text-lg font-bold text-ink-900 group-hover:text-brand-red transition-colors duration-150 leading-snug;
+    @apply font-serif text-lg font-bold text-ink-900 group-hover:text-brand-green transition-colors duration-150 leading-snug;
   }
 
   .article-card-meta {
@@ -87,7 +87,7 @@
 
   /* Featured Card */
   .featured-card-title {
-    @apply font-serif text-2xl md:text-4xl font-bold text-ink-900 group-hover:text-brand-red transition-colors duration-150 leading-tight;
+    @apply font-serif text-2xl md:text-4xl font-bold text-ink-900 group-hover:text-brand-green transition-colors duration-150 leading-tight;
   }
 
   /* Dividers */
@@ -134,11 +134,11 @@
   }
 
   .prose-content a {
-    @apply text-brand-red underline hover:text-brand-red-dark;
+    @apply text-brand-green underline hover:text-brand-green-dark;
   }
 
   .prose-content blockquote {
-    @apply border-l-4 border-brand-red pl-4 italic text-ink-500 my-6;
+    @apply border-l-4 border-brand-green pl-4 italic text-ink-500 my-6;
   }
 
   /* Numbered list (Most Read) */

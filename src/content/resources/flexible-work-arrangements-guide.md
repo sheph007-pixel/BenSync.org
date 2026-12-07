@@ -4,7 +4,7 @@ description: "How to offer compressed workweeks, flextime, and hybrid schedules 
 category: "Operations"
 date: "2026-02-22"
 tags: ["flexible work", "work-life balance", "scheduling", "workplace flexibility"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T09:56:25.891Z"
 ---

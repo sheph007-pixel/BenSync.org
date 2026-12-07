@@ -4,7 +4,7 @@ description: "Understanding the Department of Labor's proposed changes to the FL
 category: "Compliance"
 date: "2023-06-18"
 tags: ["FLSA", "overtime", "salary threshold", "Department of Labor", "compliance"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T09:56:58.178Z"
 ---
@@ -48,7 +48,7 @@ The proposed rule primarily affects the salary level test. The duties tests rema
 
 ## Next Steps
 
-Monitor the rulemaking process through the DOL website and through AEA updates. The final rule may differ from the proposal based on public comments. Regardless of the final numbers, the direction is clear: salary thresholds are rising, and employers need to be ready.
+Monitor the rulemaking process through the DOL website and through BenSync Association updates. The final rule may differ from the proposal based on public comments. Regardless of the final numbers, the direction is clear: salary thresholds are rising, and employers need to be ready.
 
 Use this as an opportunity to clean up any existing classification issues. A proactive audit now is far less costly than a DOL investigation or a collective action lawsuit later.
 

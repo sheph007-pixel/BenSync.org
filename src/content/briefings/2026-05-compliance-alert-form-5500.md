@@ -4,7 +4,7 @@ description: "Calendar-year retirement and welfare benefit plans must file Form 
 type: "compliance-alert"
 date: "2026-05-01"
 month: "2026-05"
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 tags: ["compliance", "alert", "ERISA", "Form 5500"]
 ---
 
@@ -38,4 +38,4 @@ Under ERISA Section 502(c)(2), the Department of Labor may assess a civil penalt
 
 ---
 
-*This briefing is prepared by the AEA Editorial Team based on publicly available regulatory guidance and employment law developments. All analysis reflects general observations and should not be treated as legal advice. Consult qualified counsel for guidance on specific situations.*
+*This briefing is prepared by the BenSync Association Editorial Team based on publicly available regulatory guidance and employment law developments. All analysis reflects general observations and should not be treated as legal advice. Consult qualified counsel for guidance on specific situations.*

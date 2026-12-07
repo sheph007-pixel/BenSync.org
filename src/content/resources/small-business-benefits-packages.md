@@ -4,7 +4,7 @@ description: "Creative strategies for small employers to offer attractive benefi
 category: "Benefits"
 date: "2021-11-10"
 tags: ["benefits", "small business", "health insurance", "PTO", "compensation"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T10:39:46.172Z"
 ---

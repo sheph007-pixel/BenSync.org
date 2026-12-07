@@ -4,7 +4,7 @@ description: "Practical guidance on conducting meaningful reference checks that 
 category: "Hiring"
 date: "2026-02-21"
 tags: ["reference checks", "hiring", "recruitment", "due diligence"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T10:36:20.281Z"
 ---

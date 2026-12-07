@@ -4,7 +4,7 @@ description: "How to plan and execute a return-to-office transition that balance
 category: "Operations"
 date: "2023-05-25"
 tags: ["return to office", "hybrid work", "remote work", "retention", "operations"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T10:37:30.907Z"
 ---

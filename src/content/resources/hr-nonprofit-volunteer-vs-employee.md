@@ -4,7 +4,7 @@ description: "How nonprofit organizations can properly distinguish between volun
 category: "Compliance"
 date: "2026-01-15"
 tags: ["nonprofit", "volunteers", "employee classification", "FLSA"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T10:11:27.512Z"
 ---

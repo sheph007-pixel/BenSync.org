@@ -3,7 +3,7 @@ title: "FTC Proposes New Guidelines on Employee Data Privacy"
 description: "FTC proposes guidelines to enhance employee data privacy, impacting business operations."
 category: "Business Operations"
 date: "2026-07-26"
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: false
 ---
 

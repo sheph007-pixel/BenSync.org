@@ -4,7 +4,7 @@ description: "A step-by-step guide to implementing direct deposit payroll for sm
 category: "Small Business"
 date: "2026-01-15"
 tags: ["payroll", "direct deposit", "small business", "operations"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T10:38:38.819Z"
 ---

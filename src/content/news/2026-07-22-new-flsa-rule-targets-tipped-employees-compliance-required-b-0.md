@@ -3,7 +3,7 @@ title: "New FLSA Rule Targets Tipped Employees: Compliance Required by December 
 description: "DOL's new rule affects tipped employees' wage calculations starting December 2026."
 category: "Employment Law"
 date: "2026-07-22"
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: false
 ---
 

@@ -4,7 +4,7 @@ description: "How cannabis legalization is reshaping employer drug testing polic
 category: "HR Management"
 date: "2026-02-18"
 tags: ["cannabis", "drug testing", "state law", "HR policy", "compliance"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T09:35:00.875Z"
 ---

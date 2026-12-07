@@ -4,7 +4,7 @@ description: "A practical guide for employers on engaging in the interactive pro
 category: "Compliance"
 date: "2026-01-15"
 tags: ["ADA", "disability accommodation", "interactive process", "compliance"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T09:32:41.171Z"
 ---

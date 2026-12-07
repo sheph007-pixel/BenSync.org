@@ -4,7 +4,7 @@ description: "A guide for employers on identifying, preventing, and responding t
 category: "Workplace Culture"
 date: "2026-01-15"
 tags: ["workplace bullying", "employee relations", "workplace culture", "management"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T09:57:46.639Z"
 ---

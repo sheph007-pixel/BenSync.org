@@ -4,7 +4,7 @@ description: "How joint employer status arises under the FLSA, NLRA, and other l
 category: "Compliance"
 date: "2026-01-15"
 tags: ["joint employer", "staffing", "liability", "FLSA"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T10:07:54.508Z"
 ---

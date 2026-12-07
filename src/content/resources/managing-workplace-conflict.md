@@ -4,7 +4,7 @@ description: "Practical strategies for managers to address interpersonal conflic
 category: "Leadership"
 date: "2026-02-21"
 tags: ["conflict resolution", "management", "workplace culture", "employee relations"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T10:28:01.867Z"
 ---

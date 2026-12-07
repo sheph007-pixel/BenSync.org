@@ -4,7 +4,7 @@ description: "How to identify and develop future leaders to ensure business cont
 category: "Leadership"
 date: "2026-02-22"
 tags: ["succession planning", "leadership development", "small business", "talent management", "business continuity"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T10:40:52.142Z"
 ---

@@ -4,7 +4,7 @@ description: "Current guidance on the Employee Retention Credit, including IRS p
 category: "Small Business"
 date: "2026-05-06"
 tags: ["ERC", "tax credit", "IRS", "small business", "COVID relief"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## The Current State of the ERC

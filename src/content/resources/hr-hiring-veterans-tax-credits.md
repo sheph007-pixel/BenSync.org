@@ -4,7 +4,7 @@ description: "Federal tax incentives for hiring veterans, USERRA compliance obli
 category: "Hiring"
 date: "2026-01-15"
 tags: ["veterans", "tax credits", "hiring", "WOTC"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T10:07:16.463Z"
 ---

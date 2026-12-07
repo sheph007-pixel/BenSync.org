@@ -4,7 +4,7 @@ description: "How to structure internship programs that comply with FLSA require
 category: "Hiring"
 date: "2026-02-21"
 tags: ["internships", "FLSA", "hiring", "compliance", "workforce development"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T10:22:11.615Z"
 ---

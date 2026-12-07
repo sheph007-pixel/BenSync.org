@@ -4,7 +4,7 @@ description: "A summary of Affordable Care Act reporting obligations and key dea
 type: "compliance-alert"
 date: "2026-02-05"
 month: "2026-02"
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 tags: ["compliance-alert", "ACA", "1095-C", "1094-C", "IRS", "reporting", "2026"]
 verified: true
 factCheckedAt: "2026-05-04T09:27:27.745Z"
@@ -66,6 +66,6 @@ ACA reporting is a recurring annual obligation with meaningful penalty exposure.
 
 ---
 
-*This briefing is prepared by the AEA Editorial Team based on publicly available regulatory guidance, employment law developments, and employer-reported trends. Individual data from AEA members is never disclosed. All analysis reflects general observations and should not be treated as legal advice. Consult qualified counsel for guidance on specific situations.*
+*This briefing is prepared by the BenSync Association Editorial Team based on publicly available regulatory guidance, employment law developments, and employer-reported trends. Individual data from BenSync Association members is never disclosed. All analysis reflects general observations and should not be treated as legal advice. Consult qualified counsel for guidance on specific situations.*
 
 ---

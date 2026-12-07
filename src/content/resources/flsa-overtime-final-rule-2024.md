@@ -4,7 +4,7 @@ description: "What employers need to do now that the DOL's final overtime rule h
 category: "Compliance"
 date: "2024-04-28"
 tags: ["FLSA", "overtime", "salary threshold", "DOL", "compliance"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T09:56:45.804Z"
 ---

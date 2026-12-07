@@ -4,7 +4,7 @@ description: "An overview of state and local minimum wage increases taking effec
 type: "compliance-alert"
 date: "2026-01-06"
 month: "2026-01"
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 tags: ["compliance-alert", "minimum-wage", "state-law", "wage-and-hour", "2026"]
 verified: true
 factCheckedAt: "2026-05-04T09:26:34.332Z"
@@ -58,4 +58,4 @@ Minimum wage compliance is one of the most fundamental obligations for employers
 
 ---
 
-*This briefing is prepared by the AEA Editorial Team based on publicly available regulatory guidance, employment law developments, and employer-reported trends. Individual data from AEA members is never disclosed. All analysis reflects general observations and should not be treated as legal advice. Consult qualified counsel for guidance on specific situations.*
+*This briefing is prepared by the BenSync Association Editorial Team based on publicly available regulatory guidance, employment law developments, and employer-reported trends. Individual data from BenSync Association members is never disclosed. All analysis reflects general observations and should not be treated as legal advice. Consult qualified counsel for guidance on specific situations.*

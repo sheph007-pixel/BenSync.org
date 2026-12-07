@@ -6,7 +6,7 @@ import CTASection from '@/components/CTASection';
 export const metadata: Metadata = {
   title: 'Latest Updates',
   description:
-    'The latest compliance updates, employer guidance, and practical insights from AEA.',
+    'The latest compliance updates, employer guidance, and practical insights from BenSync Association.',
 };
 
 export default function InsightsPage() {
@@ -54,7 +54,7 @@ export default function InsightsPage() {
 
       <CTASection
         title="Stay informed"
-        description="AEA members receive compliance alerts and updates as regulations change."
+        description="BenSync Association members receive compliance alerts and updates as regulations change."
       />
     </>
   );

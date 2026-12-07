@@ -4,7 +4,7 @@ description: "A guide to calculating overtime under the FLSA, including the regu
 category: "Compliance"
 date: "2026-01-15"
 tags: ["overtime", "FLSA", "payroll", "wage and hour"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T10:29:46.624Z"
 ---

@@ -4,7 +4,7 @@ description: "A practical guide to protecting outdoor and indoor workers from he
 category: "Safety"
 date: "2026-04-22"
 tags: ["heat illness", "OSHA", "safety", "outdoor workers", "workplace safety"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T09:57:54.102Z"
 ---

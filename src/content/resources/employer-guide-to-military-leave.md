@@ -4,7 +4,7 @@ description: "Understanding employer obligations when employees are called to mi
 category: "Compliance"
 date: "2026-01-15"
 tags: ["USERRA", "military leave", "compliance", "veterans"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T09:52:32.283Z"
 ---

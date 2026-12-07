@@ -4,7 +4,7 @@ description: "How to craft job descriptions that attract qualified candidates an
 category: "Hiring"
 date: "2026-01-15"
 tags: ["job descriptions", "hiring", "recruitment", "ADA"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T10:46:17.352Z"
 ---

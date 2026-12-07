@@ -4,7 +4,7 @@ description: "Practical steps employers can take to manage and reduce their unem
 category: "Operations"
 date: "2026-01-15"
 tags: ["unemployment insurance", "cost reduction", "operations", "HR"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: false
 factCheckedAt: "2026-05-04T10:36:18.481Z"
 ---

@@ -4,7 +4,7 @@ description: "Learn how to correctly classify employees as exempt or non-exempt 
 category: "Compliance"
 date: "2026-01-15"
 tags: ["FLSA", "exempt", "non-exempt", "overtime", "wage and hour"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T09:55:44.841Z"
 ---

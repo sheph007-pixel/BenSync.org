@@ -4,7 +4,7 @@ description: "Practical strategies for adjusting compensation practices when inf
 category: "Benefits"
 date: "2026-02-22"
 tags: ["inflation", "compensation", "salary", "cost of living", "total rewards"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T10:27:13.679Z"
 ---

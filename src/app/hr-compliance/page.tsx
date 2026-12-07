@@ -75,7 +75,7 @@ export default function HRCompliancePage() {
         <div className="container-wide">
           <SectionHeading
             title="Compliance areas we cover"
-            description="AEA monitors federal, state, and local employment law changes and provides practical guidance for employers."
+            description="BenSync Association monitors federal, state, and local employment law changes and provides practical guidance for employers."
           />
           <div className="mt-12 grid sm:grid-cols-2 gap-8">
             {topics.map((topic) => (
@@ -111,7 +111,7 @@ export default function HRCompliancePage() {
                 <span className="inline-block text-xs font-medium text-ink-600 bg-ink-50 px-2.5 py-1 rounded mb-3">
                   {resource.category}
                 </span>
-                <h3 className="font-semibold text-ink-900 group-hover:text-brand-red-dark transition-colors text-sm leading-snug mb-2">
+                <h3 className="font-semibold text-ink-900 group-hover:text-brand-green-dark transition-colors text-sm leading-snug mb-2">
                   {resource.title}
                 </h3>
                 <p className="text-xs text-ink-400 line-clamp-2">
@@ -121,7 +121,7 @@ export default function HRCompliancePage() {
             ))}
           </div>
           <div className="mt-8 text-center">
-            <Link href="/resources" className="text-sm font-semibold text-brand-red hover:text-brand-red-dark">
+            <Link href="/resources" className="text-sm font-semibold text-brand-green hover:text-brand-green-dark">
               Browse all resources &rarr;
             </Link>
           </div>

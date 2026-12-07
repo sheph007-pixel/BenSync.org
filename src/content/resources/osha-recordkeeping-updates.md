@@ -4,7 +4,7 @@ description: "Current OSHA recordkeeping requirements, electronic reporting obli
 category: "Safety"
 date: "2026-02-19"
 tags: ["OSHA", "recordkeeping", "workplace safety", "reporting", "compliance"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 OSHA recordkeeping requirements apply to most employers with 11 or more employees. Proper documentation of workplace injuries and illnesses is not just a compliance obligation; it provides data that drives safety improvements and protects you in the event of an OSHA inspection. Here are the current requirements and best practices.

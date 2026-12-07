@@ -4,7 +4,7 @@ description: "How to develop a comprehensive AI use policy that governs employee
 category: "Technology"
 date: "2024-03-20"
 tags: ["AI", "artificial intelligence", "policy", "data security", "technology"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T09:33:51.426Z"
 ---

@@ -4,7 +4,7 @@ description: "April 2026 employer briefing covering spring compliance review, wo
 type: "monthly-briefing"
 date: "2026-04-01"
 month: "2026-04"
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 tags: ["monthly-briefing", "compliance", "workplace-safety", "benefits", "state-legislation", "immigration", "April-2026"]
 verified: true
 factCheckedAt: "2026-05-04T09:29:35.112Z"

@@ -4,7 +4,7 @@ description: "Navigating I-9 document verification requirements for remote emplo
 category: "Compliance"
 date: "2024-04-18"
 tags: ["I-9", "remote hiring", "compliance", "E-Verify", "immigration"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T10:21:11.767Z"
 ---

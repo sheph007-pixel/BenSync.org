@@ -4,7 +4,7 @@ description: "How to evaluate, select, and implement HR technology solutions tha
 category: "Technology"
 date: "2026-02-22"
 tags: ["HR technology", "HRIS", "payroll systems", "software selection"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T10:17:34.491Z"
 ---

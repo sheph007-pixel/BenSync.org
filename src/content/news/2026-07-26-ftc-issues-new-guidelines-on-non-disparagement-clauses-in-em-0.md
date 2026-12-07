@@ -3,7 +3,7 @@ title: "FTC Issues New Guidelines on Non-Disparagement Clauses in Employment Con
 description: "FTC releases guidelines on non-disparagement clauses, impacting employment contracts nationwide."
 category: "Employment Law"
 date: "2026-07-26"
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: false
 ---
 

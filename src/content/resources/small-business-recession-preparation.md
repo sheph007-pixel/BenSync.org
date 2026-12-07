@@ -4,7 +4,7 @@ description: "Practical steps small employers can take to build financial resili
 category: "Small Business"
 date: "2026-02-22"
 tags: ["recession", "small business", "financial planning", "workforce", "cost management"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T10:39:59.758Z"
 ---

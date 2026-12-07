@@ -20,7 +20,7 @@ export async function POST(request: Request) {
 
     // Send notification email
     await sendNotification(
-      `AEA Membership Inquiry: ${firstName} ${lastName} - ${company || 'Unknown'}`,
+      `BenSync Association Membership Inquiry: ${firstName} ${lastName} - ${company || 'Unknown'}`,
       `<h2>New Membership Inquiry</h2>
        <table style="border-collapse:collapse;width:100%;max-width:600px;">
          <tr><td style="padding:8px;font-weight:bold;border-bottom:1px solid #eee;">Name</td><td style="padding:8px;border-bottom:1px solid #eee;">${firstName} ${lastName}</td></tr>

@@ -4,7 +4,7 @@ description: "Key employment laws and regulations that Florida employers must un
 category: "Compliance"
 date: "2026-01-15"
 tags: ["florida", "employment law", "state law", "compliance"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: false
 factCheckedAt: "2026-05-04T10:05:43.896Z"
 ---

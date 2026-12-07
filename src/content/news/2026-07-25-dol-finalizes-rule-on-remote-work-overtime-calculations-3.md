@@ -3,7 +3,7 @@ title: "DOL Finalizes Rule on Remote Work Overtime Calculations"
 description: "New DOL rule clarifies overtime pay calculations for remote workers."
 category: "Business Operations"
 date: "2026-07-25"
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: false
 ---
 

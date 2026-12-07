@@ -4,7 +4,7 @@ description: "How to select, implement, and promote an EAP that employees actual
 category: "Benefits"
 date: "2019-05-15"
 tags: ["EAP", "employee assistance", "mental health", "benefits"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T09:45:13.112Z"
 ---

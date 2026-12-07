@@ -3,7 +3,7 @@ title: "DOL Finalizes Rule on Retirement Plan Fee Disclosures"
 description: "New DOL rule mandates detailed fee disclosures for retirement plans, effective January 2025."
 category: "Benefits & Compensation"
 date: "2026-07-26"
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: false
 ---
 

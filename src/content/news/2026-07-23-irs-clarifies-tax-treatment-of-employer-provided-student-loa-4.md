@@ -3,7 +3,7 @@ title: "IRS Clarifies Tax Treatment of Employer-Provided Student Loan Repayment 
 description: "IRS guidance on tax implications for student loan repayment benefits."
 category: "Benefits & Compensation"
 date: "2026-07-23"
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: false
 ---
 

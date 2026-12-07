@@ -4,7 +4,7 @@ description: "How to ensure compliance with wage payment laws and avoid common w
 category: "Compliance"
 date: "2026-01-15"
 tags: ["wage theft", "FLSA", "payroll", "compliance"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T10:43:06.936Z"
 ---

@@ -6,7 +6,7 @@ import CTASection from '@/components/CTASection';
 export const metadata: Metadata = {
   title: 'Employer Briefings & Insights',
   description:
-    'Monthly employer briefings, compliance alerts, trends reports, and industry snapshots from the American Employers Alliance.',
+    'Monthly employer briefings, compliance alerts, trends reports, and industry snapshots from the BenSync Association.',
 };
 
 export default function BriefingsPage() {
@@ -23,7 +23,7 @@ export default function BriefingsPage() {
           </h1>
           <p className="mt-3 text-ink-500 max-w-2xl">
             Monthly briefings, compliance alerts, employer trends, and industry
-            analysis prepared by the AEA Editorial Team.
+            analysis prepared by the BenSync Association Editorial Team.
           </p>
         </div>
       </section>
@@ -46,7 +46,7 @@ export default function BriefingsPage() {
             ))}
             <Link
               href="/outlook"
-              className="inline-flex items-center px-3 py-1.5 text-xs font-medium text-brand-red hover:text-brand-red-dark rounded transition-colors"
+              className="inline-flex items-center px-3 py-1.5 text-xs font-medium text-brand-green hover:text-brand-green-dark rounded transition-colors"
             >
               Employer Outlook &rarr;
             </Link>
@@ -63,7 +63,7 @@ export default function BriefingsPage() {
               className="block max-w-3xl group"
             >
               <p className="category-tag mb-2">{getTypeLabel(featured.type)}</p>
-              <h2 className="font-serif text-2xl md:text-4xl font-bold text-ink-900 group-hover:text-brand-red transition-colors leading-tight">
+              <h2 className="font-serif text-2xl md:text-4xl font-bold text-ink-900 group-hover:text-brand-green transition-colors leading-tight">
                 {featured.title}
               </h2>
               <p className="mt-3 text-ink-500 text-lg leading-relaxed">
@@ -95,7 +95,7 @@ export default function BriefingsPage() {
                     >
                       <div className="flex items-start justify-between gap-4">
                         <div className="flex-1 min-w-0">
-                          <h3 className="font-serif text-base font-bold text-ink-900 group-hover:text-brand-red transition-colors leading-snug">
+                          <h3 className="font-serif text-base font-bold text-ink-900 group-hover:text-brand-green transition-colors leading-snug">
                             {item.title}
                           </h3>
                           <p className="text-sm text-ink-500 mt-1 line-clamp-2">
@@ -124,7 +124,7 @@ export default function BriefingsPage() {
 
       <CTASection
         title="Stay ahead of compliance changes"
-        description="AEA members receive monthly briefings, compliance alerts, and employer trend analysis as part of their membership."
+        description="BenSync Association members receive monthly briefings, compliance alerts, and employer trend analysis as part of their membership."
       />
     </>
   );

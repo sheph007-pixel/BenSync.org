@@ -4,7 +4,7 @@ description: "How to design and implement a return-to-work program that reduces 
 category: "HR Management"
 date: "2026-02-22"
 tags: ["workers compensation", "return to work", "light duty", "disability management"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T10:37:34.767Z"
 ---

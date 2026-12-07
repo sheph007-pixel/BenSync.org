@@ -3,7 +3,7 @@ title: "IRS Issues New Guidance on Telework Fringe Benefits"
 description: "IRS clarifies tax treatment of telework fringe benefits, effective August 1, 2026."
 category: "Workplace Policy"
 date: "2026-07-23"
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: false
 ---
 

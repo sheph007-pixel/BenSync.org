@@ -4,7 +4,7 @@ description: "A guide to conducting workforce reductions lawfully, compassionate
 category: "HR Management"
 date: "2026-02-22"
 tags: ["furloughs", "layoffs", "WARN Act", "workforce reduction", "HR"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T10:27:11.814Z"
 ---

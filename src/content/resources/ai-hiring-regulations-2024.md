@@ -4,7 +4,7 @@ description: "An update on state and local laws enacted in 2024 regulating the u
 category: "Hiring"
 date: "2024-06-15"
 tags: ["AI", "hiring", "regulation", "bias audit", "state law"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## The Regulatory Wave Has Arrived

@@ -4,7 +4,7 @@ description: "Essential steps for small business owners to establish a compliant
 category: "Small Business"
 date: "2018-10-11"
 tags: ["payroll", "small business", "tax compliance", "new business"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T10:39:57.044Z"
 ---

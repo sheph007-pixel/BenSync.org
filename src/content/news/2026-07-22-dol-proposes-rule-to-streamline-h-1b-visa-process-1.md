@@ -3,7 +3,7 @@ title: "DOL Proposes Rule to Streamline H-1B Visa Process"
 description: "New rule aims to simplify H-1B visa applications, impacting HR practices."
 category: "HR Trends"
 date: "2026-07-22"
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: false
 ---
 

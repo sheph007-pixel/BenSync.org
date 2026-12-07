@@ -4,7 +4,7 @@ description: "What employers need to know about workers compensation premium aud
 category: "Compliance"
 date: "2026-01-15"
 tags: ["workers compensation", "insurance", "audits", "compliance"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T10:43:08.912Z"
 ---

@@ -4,7 +4,7 @@ description: "An overview of the retention strategies that employers are finding
 type: "trends-report"
 date: "2026-03-12"
 month: "2026-03"
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 tags: ["trends-report", "retention", "flexible-work", "career-development", "benefits", "workplace-culture", "2026"]
 verified: true
 factCheckedAt: "2026-05-04T09:29:33.043Z"
@@ -61,4 +61,4 @@ There is no single retention strategy that works for every employer. The organiz
 
 ---
 
-*This briefing is prepared by the AEA Editorial Team based on publicly available regulatory guidance, employment law developments, and employer-reported trends. Individual data from AEA members is never disclosed. All analysis reflects general observations and should not be treated as legal advice. Consult qualified counsel for guidance on specific situations.*
+*This briefing is prepared by the BenSync Association Editorial Team based on publicly available regulatory guidance, employment law developments, and employer-reported trends. Individual data from BenSync Association members is never disclosed. All analysis reflects general observations and should not be treated as legal advice. Consult qualified counsel for guidance on specific situations.*

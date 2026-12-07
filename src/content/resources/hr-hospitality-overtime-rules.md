@@ -4,7 +4,7 @@ description: "Overtime pay requirements and common compliance challenges for hot
 category: "Compliance"
 date: "2026-01-15"
 tags: ["hospitality", "overtime", "wages", "FLSA"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T10:07:51.106Z"
 ---

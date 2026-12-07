@@ -4,7 +4,7 @@ description: "A detailed guide for employers on properly investigating sexual ha
 category: "Compliance"
 date: "2026-01-15"
 tags: ["sexual harassment", "investigation", "Title VII", "compliance"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: false
 factCheckedAt: "2026-05-04T10:39:07.168Z"
 ---

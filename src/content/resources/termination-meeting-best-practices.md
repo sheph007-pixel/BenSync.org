@@ -4,7 +4,7 @@ description: "A guide for employers on handling involuntary termination meetings
 category: "HR Management"
 date: "2026-01-15"
 tags: ["termination", "employee relations", "HR", "management"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T10:41:03.785Z"
 ---

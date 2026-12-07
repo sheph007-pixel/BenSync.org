@@ -4,7 +4,7 @@ description: "How to create a benefits package that attracts and retains talent 
 category: "Benefits"
 date: "2026-01-15"
 tags: ["employee benefits", "health insurance", "retirement", "benefits design"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T09:41:10.727Z"
 ---

@@ -3,7 +3,7 @@ title: "California Privacy Rights Act (CPRA) Compliance Deadline Approaches for 
 description: "California Privacy Rights Act enforcement begins July 1, 2026, impacting employer data practices."
 category: "Employment Law"
 date: "2026-07-24"
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: false
 ---
 

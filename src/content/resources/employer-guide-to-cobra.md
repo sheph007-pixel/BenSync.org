@@ -4,7 +4,7 @@ description: "What employers need to know about COBRA notice requirements, quali
 category: "Benefits"
 date: "2026-01-15"
 tags: ["COBRA", "health insurance", "benefits", "compliance"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T09:48:00.699Z"
 ---

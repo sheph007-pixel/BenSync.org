@@ -30,7 +30,7 @@ export async function POST(request: Request) {
     setMemberSession(member.id, member.name, member.company);
     await updateMemberLastUsed(member.id);
     await sendNotification(
-      `AEA Member Login: ${member.name}`,
+      `BenSync Association Member Login: ${member.name}`,
       `<p>Member <strong>${member.name}</strong> (${member.company || 'N/A'}) logged in.</p>`
     ).catch(() => {});
 

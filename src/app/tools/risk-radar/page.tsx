@@ -123,11 +123,11 @@ export default function RiskRadarPage() {
         <div className="container-wide py-10">
           <div className="flex items-start justify-between">
             <div>
-              <Link href="/tools" className="category-tag hover:text-brand-red-dark transition-colors">
+              <Link href="/tools" className="category-tag hover:text-brand-green-dark transition-colors">
                 AI Tools
               </Link>
               <h1 className="font-serif text-3xl md:text-4.5xl font-bold text-ink-900 mt-2">
-                AEA Risk Radar
+                BenSync Association Risk Radar
               </h1>
               <p className="mt-3 text-ink-500 max-w-2xl">
                 AI-powered HR risk guidance for employers. Describe a situation and receive a risk assessment, recommended next steps, and suggested documentation.
@@ -139,7 +139,7 @@ export default function RiskRadarPage() {
                   <p className="text-sm text-ink-700 font-medium">{member.name}</p>
                   <p className="text-xs text-ink-400">{member.company}</p>
                   <div className="flex gap-3 mt-2">
-                    <Link href="/tools/risk-radar/cases" className="text-xs text-brand-red hover:text-brand-red-dark">
+                    <Link href="/tools/risk-radar/cases" className="text-xs text-brand-green hover:text-brand-green-dark">
                       Case History
                     </Link>
                     <button onClick={handleLogout} className="text-xs text-ink-400 hover:text-ink-600">
@@ -148,7 +148,7 @@ export default function RiskRadarPage() {
                   </div>
                 </div>
               ) : (
-                <Link href="/member-login" className="text-sm font-semibold text-brand-red hover:text-brand-red-dark">
+                <Link href="/member-login" className="text-sm font-semibold text-brand-green hover:text-brand-green-dark">
                   Member Login &rarr;
                 </Link>
               )}
@@ -161,7 +161,7 @@ export default function RiskRadarPage() {
       <div className="bg-amber-50 border-b border-amber-200">
         <div className="container-wide py-2.5">
           <p className="text-xs text-amber-800">
-            <strong>Disclaimer:</strong> AEA Risk Radar provides general HR and workplace guidance for employers. It is not legal advice and does not create an attorney-client relationship. Consult qualified legal counsel for legal advice on specific situations.
+            <strong>Disclaimer:</strong> BenSync Association Risk Radar provides general HR and workplace guidance for employers. It is not legal advice and does not create an attorney-client relationship. Consult qualified legal counsel for legal advice on specific situations.
           </p>
         </div>
       </div>
@@ -174,7 +174,7 @@ export default function RiskRadarPage() {
               <div className="bg-ink-50 border border-ink-100 rounded p-8">
                 <h2 className="font-serif text-xl font-bold text-ink-900 mb-3">Free demo used</h2>
                 <p className="text-ink-500 mb-6">
-                  Your free Risk Radar analysis has been used. Become an AEA member to unlock unlimited access, saved case files, downloadable HR documents, and additional employer tools.
+                  Your free Risk Radar analysis has been used. Become a BenSync Association member to unlock unlimited access, saved case files, downloadable HR documents, and additional employer tools.
                 </p>
                 <div className="flex flex-col sm:flex-row gap-3 justify-center">
                   <Link href="/member-login" className="btn-primary">Enter Member Code</Link>
@@ -240,7 +240,7 @@ export default function RiskRadarPage() {
                   {!isMember && (
                     <p className="text-xs text-ink-400 text-center">
                       1 free analysis.{' '}
-                      <Link href="/member-login" className="text-brand-red hover:underline">Member login</Link>
+                      <Link href="/member-login" className="text-brand-green hover:underline">Member login</Link>
                       {' '}for unlimited access.
                     </p>
                   )}
@@ -357,7 +357,7 @@ export default function RiskRadarPage() {
                           Unlock full Risk Radar access
                         </h3>
                         <p className="text-sm text-ink-400 mb-4 max-w-md mx-auto">
-                          Become an AEA member to unlock full analysis details, documentation checklists, HR document generation, and saved case history.
+                          Become a BenSync Association member to unlock full analysis details, documentation checklists, HR document generation, and saved case history.
                         </p>
                         <div className="flex gap-3 justify-center">
                           <Link href="/member-login" className="inline-flex items-center px-5 py-2.5 text-sm font-semibold text-ink-900 bg-white rounded hover:bg-ink-100 transition-colors">
@@ -377,7 +377,7 @@ export default function RiskRadarPage() {
                           <h3 className="text-sm font-bold uppercase tracking-widest text-ink-400">{genDocType}</h3>
                           <button
                             onClick={() => navigator.clipboard.writeText(genDoc)}
-                            className="text-xs font-semibold text-brand-red hover:text-brand-red-dark"
+                            className="text-xs font-semibold text-brand-green hover:text-brand-green-dark"
                           >
                             Copy to clipboard
                           </button>

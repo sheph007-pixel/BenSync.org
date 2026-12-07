@@ -4,7 +4,7 @@ description: "An overview of Texas workers' compensation law, including the uniq
 category: "Compliance"
 date: "2026-01-15"
 tags: ["texas", "workers compensation", "insurance", "compliance"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T10:18:36.959Z"
 ---

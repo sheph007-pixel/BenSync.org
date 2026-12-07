@@ -33,7 +33,7 @@ export default function OutlookPage() {
       {/* Header */}
       <section className="bg-ink-900">
         <div className="container-wide py-12 md:py-16">
-          <p className="text-xs font-bold uppercase tracking-widest text-brand-red mb-3">
+          <p className="text-xs font-bold uppercase tracking-widest text-brand-green mb-3">
             Employer Outlook
           </p>
           <h1 className="font-serif text-3xl md:text-4.5xl font-bold text-white leading-tight">
@@ -41,7 +41,7 @@ export default function OutlookPage() {
           </h1>
           <p className="mt-4 text-ink-400 max-w-2xl leading-relaxed">
             A monthly snapshot of compliance priorities, employer trends, and risk
-            areas prepared by the AEA Editorial Team for employers with 2-500 employees.
+            areas prepared by the BenSync Association Editorial Team for employers with 2-500 employees.
           </p>
           <p className="mt-4 text-xs text-ink-500">
             Current period: {monthLabel}
@@ -62,13 +62,13 @@ export default function OutlookPage() {
                     href={`/briefings/${latestBriefing.slug}`}
                     className="block group"
                   >
-                    <h3 className="font-serif text-xl font-bold text-ink-900 group-hover:text-brand-red transition-colors">
+                    <h3 className="font-serif text-xl font-bold text-ink-900 group-hover:text-brand-green transition-colors">
                       {latestBriefing.title}
                     </h3>
                     <p className="text-ink-500 mt-2 leading-relaxed">
                       {latestBriefing.description}
                     </p>
-                    <span className="text-sm font-semibold text-brand-red mt-3 inline-block">
+                    <span className="text-sm font-semibold text-brand-green mt-3 inline-block">
                       Read full briefing &rarr;
                     </span>
                   </Link>
@@ -84,9 +84,9 @@ export default function OutlookPage() {
                       <Link
                         key={alert.slug}
                         href={`/briefings/${alert.slug}`}
-                        className="block border-l-4 border-brand-red pl-4 py-2 group"
+                        className="block border-l-4 border-brand-green pl-4 py-2 group"
                       >
-                        <h3 className="text-sm font-semibold text-ink-900 group-hover:text-brand-red transition-colors">
+                        <h3 className="text-sm font-semibold text-ink-900 group-hover:text-brand-green transition-colors">
                           {alert.title}
                         </h3>
                         <p className="text-xs text-ink-500 mt-1">
@@ -109,7 +109,7 @@ export default function OutlookPage() {
                         href={`/briefings/${report.slug}`}
                         className="block group"
                       >
-                        <h3 className="text-sm font-semibold text-ink-900 group-hover:text-brand-red transition-colors">
+                        <h3 className="text-sm font-semibold text-ink-900 group-hover:text-brand-green transition-colors">
                           {report.title}
                         </h3>
                         <p className="text-xs text-ink-500 mt-1 line-clamp-2">
@@ -132,7 +132,7 @@ export default function OutlookPage() {
                         href={`/briefings/${snapshot.slug}`}
                         className="block border border-ink-100 rounded p-4 group hover:border-ink-300 transition-colors"
                       >
-                        <h3 className="text-sm font-semibold text-ink-900 group-hover:text-brand-red transition-colors">
+                        <h3 className="text-sm font-semibold text-ink-900 group-hover:text-brand-green transition-colors">
                           {snapshot.title}
                         </h3>
                         <p className="text-xs text-ink-500 mt-1 line-clamp-2">
@@ -158,7 +158,7 @@ export default function OutlookPage() {
                         href={`/briefings/${q.slug}`}
                         className="block group"
                       >
-                        <h4 className="text-sm font-semibold text-ink-900 group-hover:text-brand-red transition-colors leading-snug">
+                        <h4 className="text-sm font-semibold text-ink-900 group-hover:text-brand-green transition-colors leading-snug">
                           {q.title}
                         </h4>
                       </Link>
@@ -180,7 +180,7 @@ export default function OutlookPage() {
                       <p className="text-[10px] font-bold uppercase tracking-widest text-ink-400">
                         {getTypeLabel(b.type)}
                       </p>
-                      <h4 className="text-sm font-semibold text-ink-900 group-hover:text-brand-red transition-colors leading-snug">
+                      <h4 className="text-sm font-semibold text-ink-900 group-hover:text-brand-green transition-colors leading-snug">
                         {b.title}
                       </h4>
                     </Link>
@@ -194,12 +194,12 @@ export default function OutlookPage() {
                   Get the full picture
                 </h3>
                 <p className="text-sm text-ink-400 leading-relaxed mb-4">
-                  AEA members receive monthly briefings, compliance alerts, and
+                  BenSync Association members receive monthly briefings, compliance alerts, and
                   employer trend analysis delivered directly.
                 </p>
                 <Link
                   href="/membership"
-                  className="inline-flex items-center text-sm font-semibold text-white hover:text-brand-red-light transition-colors"
+                  className="inline-flex items-center text-sm font-semibold text-white hover:text-brand-accent transition-colors"
                 >
                   Become a Member &rarr;
                 </Link>
@@ -213,7 +213,7 @@ export default function OutlookPage() {
       <section className="bg-ink-50 border-t border-ink-100">
         <div className="container-wide py-6">
           <p className="text-xs text-ink-400 italic max-w-3xl">
-            The Employer Outlook Dashboard is prepared by the AEA Editorial Team
+            The Employer Outlook Dashboard is prepared by the BenSync Association Editorial Team
             based on publicly available regulatory guidance, employment law
             developments, and general employer-reported trends. Individual member
             data is never disclosed. All analysis reflects general observations

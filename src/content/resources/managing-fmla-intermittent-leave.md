@@ -4,7 +4,7 @@ description: "Practical guidance for employers on handling intermittent FMLA lea
 category: "Compliance"
 date: "2026-01-15"
 tags: ["FMLA", "intermittent leave", "compliance", "leave management"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T10:27:09.999Z"
 ---

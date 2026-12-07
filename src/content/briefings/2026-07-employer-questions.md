@@ -4,7 +4,7 @@ description: "Common employer questions and practical answers for July 2026."
 type: "employer-questions"
 date: "2026-07-01"
 month: "2026-07"
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 tags: ["employer questions", "FAQ"]
 verified: false
 ---
@@ -26,4 +26,4 @@ OSHA continues to enforce the General Duty Clause, 29 U.S.C. § 654, to protect 
 
 ---
 
-*This briefing is prepared by the AEA Editorial Team based on publicly available regulatory guidance, employment law developments, and employer-reported trends. Individual data from AEA members is never disclosed. All analysis reflects general observations and should not be treated as legal advice. Consult qualified counsel for guidance on specific situations.*
+*This briefing is prepared by the BenSync Association Editorial Team based on publicly available regulatory guidance, employment law developments, and employer-reported trends. Individual data from BenSync Association members is never disclosed. All analysis reflects general observations and should not be treated as legal advice. Consult qualified counsel for guidance on specific situations.*

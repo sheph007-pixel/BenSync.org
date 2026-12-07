@@ -4,7 +4,7 @@ description: "EEO-1 reporting window, Colorado AI Act compliance prep, Form 5500
 type: "monthly-briefing"
 date: "2026-05-01"
 month: "2026-05"
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 tags: ["monthly briefing", "compliance", "employer update"]
 ---
 
@@ -41,4 +41,4 @@ The federal appeal of the vacated 2024 FLSA overtime rule remains pending and co
 
 ---
 
-*This briefing is prepared by the AEA Editorial Team based on publicly available regulatory guidance and employment law developments. All analysis reflects general observations and should not be treated as legal advice. Consult qualified counsel for guidance on specific situations.*
+*This briefing is prepared by the BenSync Association Editorial Team based on publicly available regulatory guidance and employment law developments. All analysis reflects general observations and should not be treated as legal advice. Consult qualified counsel for guidance on specific situations.*

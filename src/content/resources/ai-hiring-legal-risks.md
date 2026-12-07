@@ -4,7 +4,7 @@ description: "A practical overview of the legal landscape surrounding AI-powered
 category: "Hiring"
 date: "2026-02-22"
 tags: ["AI", "hiring", "compliance", "discrimination", "technology"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## The Rise of AI in Recruitment

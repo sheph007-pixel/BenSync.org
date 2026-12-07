@@ -35,7 +35,7 @@ export function getAllNews(): NewsItem[] {
         description: data.description || '',
         category: data.category || 'Industry News',
         date: data.date || '2025-01-01',
-        author: data.author || 'AEA Editorial Team',
+        author: data.author || 'BenSync Association Editorial Team',
         verified: data.verified === true,
         factChecked: data.factCheckedAt != null,
       };
@@ -71,7 +71,7 @@ export async function getNewsBySlug(slug: string): Promise<NewsItem | null> {
     description: data.description || '',
     category: data.category || 'Industry News',
     date: data.date || '2025-01-01',
-    author: data.author || 'AEA Editorial Team',
+    author: data.author || 'BenSync Association Editorial Team',
     verified,
     factChecked,
     contentHtml: processed.toString(),

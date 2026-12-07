@@ -4,7 +4,7 @@ description: "What employers need to know about employee rights and employer obl
 category: "Compliance"
 date: "2026-01-15"
 tags: ["jury duty", "leave", "compliance", "employee rights"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T09:51:59.884Z"
 ---

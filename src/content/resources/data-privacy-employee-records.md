@@ -4,7 +4,7 @@ description: "A guide to employer obligations under state data privacy laws for 
 category: "Technology"
 date: "2026-02-20"
 tags: ["data privacy", "employee records", "state law", "compliance", "cybersecurity"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## The Privacy Landscape for Employee Data

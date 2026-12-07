@@ -4,7 +4,7 @@ description: "Step-by-step guidance for employers on developing an OSHA-complian
 category: "Safety"
 date: "2026-01-15"
 tags: ["OSHA", "emergency planning", "workplace safety", "compliance"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T10:44:01.914Z"
 ---

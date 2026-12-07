@@ -4,7 +4,7 @@ description: "What employers need to know about constructive dismissal and how t
 category: "Compliance"
 date: "2026-01-15"
 tags: ["constructive dismissal", "termination", "employment law", "compliance"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T10:41:05.893Z"
 ---

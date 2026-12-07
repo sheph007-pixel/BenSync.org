@@ -66,8 +66,8 @@ export default function MemberPortalPage() {
           <p className="text-ink-500 mb-6">Log in with your member code to access your tools and resources.</p>
           <Link href="/member-login" className="btn-primary">Member Login</Link>
           <div className="mt-6">
-            <Link href="/membership" className="text-sm text-brand-red hover:text-brand-red-dark">
-              Not a member? Learn about AEA membership &rarr;
+            <Link href="/membership" className="text-sm text-brand-green hover:text-brand-green-dark">
+              Not a member? Learn about BenSync Association membership &rarr;
             </Link>
           </div>
         </div>
@@ -82,7 +82,7 @@ export default function MemberPortalPage() {
         <div className="container-wide py-10 md:py-14">
           <div className="flex items-start justify-between">
             <div>
-              <p className="text-xs font-bold uppercase tracking-widest text-brand-red mb-2">
+              <p className="text-xs font-bold uppercase tracking-widest text-brand-green mb-2">
                 Member Portal
               </p>
               <h1 className="font-serif text-3xl md:text-4.5xl font-bold text-white">
@@ -114,7 +114,7 @@ export default function MemberPortalPage() {
                 className="block border border-ink-100 rounded p-6 hover:border-ink-300 hover:shadow-md transition-all group"
               >
                 <div className="flex items-start justify-between mb-2">
-                  <h3 className="font-serif text-lg font-bold text-ink-900 group-hover:text-brand-red transition-colors">
+                  <h3 className="font-serif text-lg font-bold text-ink-900 group-hover:text-brand-green transition-colors">
                     {tool.title}
                   </h3>
                   <span className="text-[10px] font-bold uppercase tracking-widest text-green-700 bg-green-50 px-2 py-0.5 rounded shrink-0">
@@ -141,7 +141,7 @@ export default function MemberPortalPage() {
                 href={resource.href}
                 className="block bg-white border border-ink-100 rounded p-5 hover:border-ink-300 transition-colors group"
               >
-                <h3 className="font-semibold text-ink-900 group-hover:text-brand-red transition-colors text-sm">
+                <h3 className="font-semibold text-ink-900 group-hover:text-brand-green transition-colors text-sm">
                   {resource.title}
                 </h3>
                 <p className="text-xs text-ink-500 mt-1">{resource.description}</p>
@@ -157,15 +157,15 @@ export default function MemberPortalPage() {
           <div className="grid sm:grid-cols-3 gap-6">
             <div className="text-center">
               <h3 className="text-sm font-semibold text-ink-900 mb-1">Need help?</h3>
-              <Link href="/contact" className="text-sm text-brand-red hover:text-brand-red-dark">Contact AEA &rarr;</Link>
+              <Link href="/contact" className="text-sm text-brand-green hover:text-brand-green-dark">Contact BenSync Association &rarr;</Link>
             </div>
             <div className="text-center">
               <h3 className="text-sm font-semibold text-ink-900 mb-1">Account issue?</h3>
-              <Link href="/contact" className="text-sm text-brand-red hover:text-brand-red-dark">Get support &rarr;</Link>
+              <Link href="/contact" className="text-sm text-brand-green hover:text-brand-green-dark">Get support &rarr;</Link>
             </div>
             <div className="text-center">
               <h3 className="text-sm font-semibold text-ink-900 mb-1">Share feedback</h3>
-              <Link href="/contact" className="text-sm text-brand-red hover:text-brand-red-dark">Let us know &rarr;</Link>
+              <Link href="/contact" className="text-sm text-brand-green hover:text-brand-green-dark">Let us know &rarr;</Link>
             </div>
           </div>
         </div>

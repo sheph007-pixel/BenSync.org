@@ -3,7 +3,7 @@ title: "DOL Proposes Rule on Employee Wellness Program Incentives"
 description: "New DOL proposal could impact employer wellness program designs and incentives."
 category: "HR Trends"
 date: "2026-07-23"
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: false
 ---
 

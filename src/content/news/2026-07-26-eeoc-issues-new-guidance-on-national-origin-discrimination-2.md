@@ -3,7 +3,7 @@ title: "EEOC Issues New Guidance on National Origin Discrimination"
 description: "EEOC updates national origin discrimination guidance, effective August 1, 2026."
 category: "Workplace Policy"
 date: "2026-07-26"
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: false
 ---
 

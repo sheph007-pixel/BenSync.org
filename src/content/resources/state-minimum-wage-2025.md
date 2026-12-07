@@ -4,7 +4,7 @@ description: "A comprehensive roundup of state and local minimum wage changes ef
 category: "Compliance"
 date: "2026-01-08"
 tags: ["minimum wage", "state law", "compliance", "2026", "payroll"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 featured: false
 ---
 

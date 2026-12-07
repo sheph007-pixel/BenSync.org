@@ -3,7 +3,7 @@ title: "DOL Announces New Rule on Remote Work Safety Standards"
 description: "New DOL rule mandates remote work safety guidelines by 2027."
 category: "Employment Law"
 date: "2026-07-27"
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: false
 ---
 

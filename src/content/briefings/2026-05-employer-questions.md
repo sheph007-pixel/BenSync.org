@@ -4,7 +4,7 @@ description: "Practical answers to the questions employers are asking this month
 type: "employer-questions"
 date: "2026-05-01"
 month: "2026-05"
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 tags: ["employer questions", "FAQ"]
 ---
 
@@ -30,4 +30,4 @@ The federal exempt salary threshold remains **$684 per week ($35,568 per year)**
 
 ---
 
-*This briefing is prepared by the AEA Editorial Team based on publicly available regulatory guidance and employment law developments. All analysis reflects general observations and should not be treated as legal advice. Consult qualified counsel for guidance on specific situations.*
+*This briefing is prepared by the BenSync Association Editorial Team based on publicly available regulatory guidance and employment law developments. All analysis reflects general observations and should not be treated as legal advice. Consult qualified counsel for guidance on specific situations.*

@@ -4,7 +4,7 @@ description: "Navigate the growing patchwork of state paid family and medical le
 category: "Compliance"
 date: "2023-04-22"
 tags: ["paid leave", "family leave", "state law", "multi-state compliance"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## A Rapidly Expanding Landscape

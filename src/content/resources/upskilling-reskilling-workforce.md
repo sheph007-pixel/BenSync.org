@@ -4,7 +4,7 @@ description: "How to develop internal training programs that build the capabilit
 category: "Operations"
 date: "2026-02-22"
 tags: ["upskilling", "reskilling", "training", "workforce development", "skills gaps"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T10:42:52.050Z"
 ---

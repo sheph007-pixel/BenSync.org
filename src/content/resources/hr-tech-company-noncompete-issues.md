@@ -4,7 +4,7 @@ description: "Current legal landscape for noncompete agreements in the tech indu
 category: "HR Management"
 date: "2026-01-15"
 tags: ["technology", "noncompete", "employment agreements", "retention"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## The Shifting Noncompete Landscape

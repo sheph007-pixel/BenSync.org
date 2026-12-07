@@ -37,7 +37,7 @@ export async function POST(request: Request) {
       if (demo.count >= 1) {
         return NextResponse.json({
           error: 'demo_limit',
-          message: 'Your free demo has been used. Become an AEA member for full access to Risk Radar.',
+          message: 'Your free demo has been used. Become a BenSync Association member for full access to Risk Radar.',
         }, { status: 403 });
       }
       incrementDemoCount();

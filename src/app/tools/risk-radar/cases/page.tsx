@@ -46,7 +46,7 @@ export default function CaseHistoryPage() {
     <>
       <section className="border-b border-ink-100">
         <div className="container-wide py-10">
-          <Link href="/tools/risk-radar" className="category-tag hover:text-brand-red-dark transition-colors">
+          <Link href="/tools/risk-radar" className="category-tag hover:text-brand-green-dark transition-colors">
             Risk Radar
           </Link>
           <h1 className="font-serif text-3xl font-bold text-ink-900 mt-2">Case History</h1>

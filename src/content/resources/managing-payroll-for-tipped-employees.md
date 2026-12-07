@@ -4,7 +4,7 @@ description: "How to correctly calculate wages, tip credits, and overtime for ti
 category: "Compliance"
 date: "2026-01-15"
 tags: ["tipped employees", "FLSA", "payroll", "tip credit"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 Paying tipped employees correctly is one of the most error-prone areas of wage and hour law. The FLSA allows employers to take a tip credit against the minimum wage obligation, but the rules are detailed and the penalties for violations are significant. Several states have eliminated or modified the tip credit, adding another layer of complexity.

@@ -4,7 +4,7 @@ description: "How to organize, maintain, and secure employee personnel files in 
 category: "HR Management"
 date: "2026-01-15"
 tags: ["personnel files", "recordkeeping", "compliance", "HR"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T09:41:41.797Z"
 ---

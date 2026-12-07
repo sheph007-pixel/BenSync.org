@@ -4,7 +4,7 @@ description: "How to design and implement structured interviews that improve hir
 category: "Hiring"
 date: "2023-04-05"
 tags: ["interviewing", "hiring", "structured interviews", "discrimination", "best practices"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T10:40:50.465Z"
 ---

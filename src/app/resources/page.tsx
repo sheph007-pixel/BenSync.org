@@ -51,7 +51,7 @@ export default function ResourcesPage() {
           <div className="container-wide">
             <Link href={`/resources/${heroArticle.slug}`} className="article-card block max-w-3xl">
               <p className="category-tag mb-2">{heroArticle.category}</p>
-              <h2 className="font-serif text-2xl md:text-4xl font-bold text-ink-900 group-hover:text-brand-red transition-colors leading-tight">
+              <h2 className="font-serif text-2xl md:text-4xl font-bold text-ink-900 group-hover:text-brand-green transition-colors leading-tight">
                 {heroArticle.title}
               </h2>
               <p className="mt-3 text-ink-500 text-lg leading-relaxed">
@@ -108,7 +108,7 @@ export default function ResourcesPage() {
             Get access to all resources and tools
           </h2>
           <p className="mt-3 text-ink-400 max-w-lg mx-auto">
-            AEA members receive full access to our growing library, plus compliance
+            BenSync Association members receive full access to our growing library, plus compliance
             alerts, employer tools, and cost-saving programs.
           </p>
           <div className="mt-6">

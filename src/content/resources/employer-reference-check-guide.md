@@ -4,7 +4,7 @@ description: "How to conduct reference checks and respond to reference requests 
 category: "Hiring"
 date: "2026-01-15"
 tags: ["references", "hiring", "defamation", "employment verification"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T09:54:14.248Z"
 ---

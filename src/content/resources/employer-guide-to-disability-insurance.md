@@ -4,7 +4,7 @@ description: "Understanding disability insurance options and obligations for emp
 category: "Benefits"
 date: "2026-01-15"
 tags: ["disability insurance", "benefits", "STD", "LTD"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T09:48:39.195Z"
 ---

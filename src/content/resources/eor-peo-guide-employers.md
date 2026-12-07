@@ -4,7 +4,7 @@ description: "A clear comparison of Employer of Record and Professional Employer
 category: "Operations"
 date: "2024-05-08"
 tags: ["EOR", "PEO", "outsourcing", "HR", "employment model"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T09:54:41.479Z"
 ---

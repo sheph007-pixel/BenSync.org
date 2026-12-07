@@ -4,7 +4,7 @@ description: "Understanding employer obligations under the Affordable Care Act f
 category: "Benefits"
 date: "2016-06-20"
 tags: ["ACA", "healthcare", "benefits", "IRS reporting"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## Who Must Report

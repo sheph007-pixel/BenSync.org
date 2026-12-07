@@ -4,7 +4,7 @@ description: "Advanced strategies for managing workplace accommodations efficien
 category: "HR Management"
 date: "2024-07-12"
 tags: ["accommodation", "ADA", "neurodiversity", "remote work", "HR"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T10:43:22.561Z"
 ---

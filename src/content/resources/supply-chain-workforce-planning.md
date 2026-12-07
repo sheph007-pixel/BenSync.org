@@ -4,7 +4,7 @@ description: "How employers can adapt staffing strategies and operations to main
 category: "Operations"
 date: "2026-02-22"
 tags: ["supply chain", "workforce planning", "operations", "business continuity", "staffing"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T10:40:54.003Z"
 ---

@@ -4,7 +4,7 @@ description: "An overview of the records employers must maintain under the Fair 
 category: "Compliance"
 date: "2026-01-15"
 tags: ["FLSA", "recordkeeping", "wage and hour", "compliance"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T09:57:10.135Z"
 ---

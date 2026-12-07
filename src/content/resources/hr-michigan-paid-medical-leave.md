@@ -4,7 +4,7 @@ description: "Guide to Michigan's Earned Sick Time Act (ESTA), effective Februar
 category: "Benefits"
 date: "2026-01-15"
 tags: ["michigan", "earned sick time", "sick leave", "compliance"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## Michigan Earned Sick Time Overview

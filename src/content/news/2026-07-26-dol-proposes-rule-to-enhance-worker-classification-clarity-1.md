@@ -3,7 +3,7 @@ title: "DOL Proposes Rule to Enhance Worker Classification Clarity"
 description: "New proposal aims to refine criteria for distinguishing employees from independent contractors."
 category: "HR Trends"
 date: "2026-07-26"
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: false
 ---
 

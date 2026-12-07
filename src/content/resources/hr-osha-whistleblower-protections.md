@@ -4,7 +4,7 @@ description: "Understanding the scope of OSHA-administered whistleblower protect
 category: "Safety"
 date: "2026-01-15"
 tags: ["OSHA", "whistleblower", "retaliation", "compliance"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T10:12:21.875Z"
 ---

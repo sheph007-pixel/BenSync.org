@@ -3,7 +3,7 @@ title: "DOL Issues New Rule on Employee Meal and Rest Breaks"
 description: "New DOL rule clarifies meal and rest break requirements under FLSA."
 category: "HR Trends"
 date: "2026-07-24"
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: false
 ---
 

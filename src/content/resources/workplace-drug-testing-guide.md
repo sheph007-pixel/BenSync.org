@@ -4,7 +4,7 @@ description: "How to implement a drug testing program that is legal, fair, and e
 category: "Operations"
 date: "2026-01-15"
 tags: ["drug testing", "workplace policy", "DOT", "compliance"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T10:43:50.201Z"
 ---

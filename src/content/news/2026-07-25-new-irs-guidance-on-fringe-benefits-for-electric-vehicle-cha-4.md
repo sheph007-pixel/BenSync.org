@@ -3,7 +3,7 @@ title: "New IRS Guidance on Fringe Benefits for Electric Vehicle Charging"
 description: "IRS releases guidance on tax treatment for workplace EV charging benefits."
 category: "Benefits & Compensation"
 date: "2026-07-25"
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: false
 ---
 

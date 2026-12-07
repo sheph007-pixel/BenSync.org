@@ -4,7 +4,7 @@ description: "How to build a leave management system that handles the complexity
 category: "Operations"
 date: "2024-11-15"
 tags: ["leave management", "multi-state", "FMLA", "compliance", "operations"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 featured: true
 verified: true
 factCheckedAt: "2026-05-04T10:24:25.851Z"

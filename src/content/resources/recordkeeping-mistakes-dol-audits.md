@@ -4,7 +4,7 @@ description: "Common employer recordkeeping failures that attract Department of 
 category: "Compliance"
 date: "2018-01-16"
 tags: ["recordkeeping", "DOL", "FLSA", "audits", "compliance"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T10:35:41.875Z"
 ---

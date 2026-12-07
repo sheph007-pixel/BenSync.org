@@ -4,7 +4,7 @@ description: "OSHA lockout/tagout requirements for manufacturing employers to pr
 category: "Safety"
 date: "2026-01-15"
 tags: ["manufacturing", "lockout tagout", "OSHA", "safety"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T10:07:59.921Z"
 ---

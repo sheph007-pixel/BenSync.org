@@ -3,7 +3,7 @@ title: "EEOC Releases New Guidance on AI Bias in Hiring Practices"
 description: "EEOC issues guidance to prevent AI-driven hiring discrimination."
 category: "Employment Law"
 date: "2026-07-23"
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: false
 ---
 

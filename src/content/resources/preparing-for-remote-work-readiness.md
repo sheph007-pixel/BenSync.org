@@ -4,7 +4,7 @@ description: "How to build the infrastructure, policies, and management practice
 category: "Operations"
 date: "2026-02-22"
 tags: ["remote work", "distributed teams", "workplace flexibility", "technology", "business continuity"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T10:34:13.397Z"
 ---

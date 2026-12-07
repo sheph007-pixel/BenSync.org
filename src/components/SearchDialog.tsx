@@ -103,7 +103,7 @@ export default function SearchDialog({ onClose }: { onClose: () => void }) {
               className="w-full text-left px-4 py-3 hover:bg-ink-50 transition-colors border-b border-ink-50 last:border-0"
             >
               <div className="flex items-center gap-2 mb-0.5">
-                <span className="text-[10px] font-bold uppercase tracking-widest text-brand-red">
+                <span className="text-[10px] font-bold uppercase tracking-widest text-brand-green">
                   {item.source}
                 </span>
                 <span className="text-[10px] text-ink-400">{item.category}</span>

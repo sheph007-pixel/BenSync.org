@@ -4,7 +4,7 @@ description: "A detailed guide to the Department of Labor's 2024 independent con
 category: "Compliance"
 date: "2024-01-25"
 tags: ["independent contractor", "classification", "DOL", "FLSA", "compliance"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T10:21:42.884Z"
 ---

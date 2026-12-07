@@ -4,7 +4,7 @@ description: "Two trends with concrete compliance impact - the wave of state PFM
 type: "trends-report"
 date: "2026-05-01"
 month: "2026-05"
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 tags: ["trends", "paid leave", "mental health parity", "PFML"]
 ---
 
@@ -36,4 +36,4 @@ Two developments worth tracking through the rest of 2026: the federal appeal of 
 
 ---
 
-*This briefing is prepared by the AEA Editorial Team based on publicly available regulatory guidance and employment law developments. All analysis reflects general observations and should not be treated as legal advice. Consult qualified counsel for guidance on specific situations.*
+*This briefing is prepared by the BenSync Association Editorial Team based on publicly available regulatory guidance and employment law developments. All analysis reflects general observations and should not be treated as legal advice. Consult qualified counsel for guidance on specific situations.*

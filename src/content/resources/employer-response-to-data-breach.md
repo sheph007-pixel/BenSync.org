@@ -4,7 +4,7 @@ description: "Steps employers must take when employee personal data is compromis
 category: "Technology"
 date: "2026-01-15"
 tags: ["data breach", "cybersecurity", "privacy", "compliance"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T09:54:35.991Z"
 ---

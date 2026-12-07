@@ -4,7 +4,7 @@ description: "A month-by-month guide to critical compliance deadlines and requir
 category: "Compliance"
 date: "2026-01-02"
 tags: ["compliance", "deadlines", "2026", "calendar", "federal requirements"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: false
 factCheckedAt: "2026-05-04T09:37:41.132Z"
 ---

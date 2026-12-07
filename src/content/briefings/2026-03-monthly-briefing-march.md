@@ -4,7 +4,7 @@ description: "March 2026 employer briefing covering spring hiring season, EEO-1 
 type: "monthly-briefing"
 date: "2026-03-02"
 month: "2026-03"
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 tags: ["monthly-briefing", "hiring", "EEO-1", "state-legislation", "workplace-safety", "Q2-planning", "March-2026"]
 verified: false
 factCheckedAt: "2026-05-04T09:29:31.452Z"
@@ -49,7 +49,7 @@ State legislatures may be in active session, and employment-related legislation 
 - **Heat illness and outdoor worker protections.** Several states are considering workplace heat safety standards, which may include required rest breaks, access to water and shade, and acclimatization protocols.
 - **Cannabis and employment.** As the legal landscape around cannabis continues to evolve, several states are considering employment-related bills addressing drug testing policies, off-duty use protections, and impairment standards.
 
-Employers should track legislative developments in every state where they have employees and prepare to update policies promptly when new laws take effect. AEA publishes legislative tracking updates throughout the session cycle.
+Employers should track legislative developments in every state where they have employees and prepare to update policies promptly when new laws take effect. BenSync Association publishes legislative tracking updates throughout the session cycle.
 
 ## Workplace Safety Program Reviews
 
@@ -76,6 +76,6 @@ March is a month of action for employers. Staying on top of reporting deadlines,
 
 ---
 
-*This briefing is prepared by the AEA
+*This briefing is prepared by the BenSync Association
 
 ---

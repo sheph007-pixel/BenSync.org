@@ -4,7 +4,7 @@ description: "A guide to understanding the legal tests used to distinguish indep
 category: "Compliance"
 date: "2026-01-15"
 tags: ["independent contractors", "employee classification", "IRS", "compliance"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: false
 factCheckedAt: "2026-05-04T10:22:09.821Z"
 ---

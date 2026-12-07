@@ -4,7 +4,7 @@ description: "Practical techniques for managers to navigate challenging workplac
 category: "Leadership"
 date: "2026-01-15"
 tags: ["difficult conversations", "management", "leadership", "employee relations"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T10:25:35.630Z"
 ---

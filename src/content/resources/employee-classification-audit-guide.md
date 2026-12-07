@@ -4,7 +4,7 @@ description: "A step-by-step guide to auditing your workforce classifications to
 category: "Compliance"
 date: "2026-01-15"
 tags: ["classification audit", "exempt", "non-exempt", "FLSA"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T09:41:33.565Z"
 ---

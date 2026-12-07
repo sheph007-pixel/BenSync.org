@@ -4,7 +4,7 @@ description: "How to identify, develop, and prepare future leaders within your o
 category: "Leadership"
 date: "2026-01-15"
 tags: ["leadership development", "succession planning", "talent management", "leadership"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T09:39:55.212Z"
 ---

@@ -4,7 +4,7 @@ description: "How small employers can adopt digital tools to streamline operatio
 category: "Operations"
 date: "2026-02-22"
 tags: ["digital transformation", "small business", "technology", "automation", "operations"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T10:39:50.091Z"
 ---

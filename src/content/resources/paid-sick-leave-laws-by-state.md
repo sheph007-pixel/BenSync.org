@@ -4,7 +4,7 @@ description: "An overview of the growing patchwork of state and local paid sick 
 category: "Compliance"
 date: "2019-02-20"
 tags: ["paid sick leave", "state laws", "compliance", "benefits"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## The Expanding Landscape

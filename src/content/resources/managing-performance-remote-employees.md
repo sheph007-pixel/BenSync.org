@@ -4,7 +4,7 @@ description: "How to adapt your performance management practices for distributed
 category: "Leadership"
 date: "2024-09-12"
 tags: ["performance management", "remote work", "hybrid", "leadership", "management"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T10:27:40.572Z"
 ---

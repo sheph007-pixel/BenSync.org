@@ -4,7 +4,7 @@ description: "How to implement an ergonomics program that reduces injuries and i
 category: "Safety"
 date: "2026-01-15"
 tags: ["ergonomics", "workplace safety", "OSHA", "injury prevention"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: false
 factCheckedAt: "2026-05-04T10:44:31.827Z"
 ---

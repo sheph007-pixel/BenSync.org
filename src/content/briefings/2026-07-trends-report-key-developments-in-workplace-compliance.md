@@ -4,7 +4,7 @@ description: "Critical compliance updates for employers with 2-500 employees in 
 type: "trends-report"
 date: "2026-07-01"
 month: "2026-07"
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 tags: ["trends", "workforce"]
 verified: false
 ---
@@ -29,4 +29,4 @@ The EEOC has set the deadline for EEO-1 Component 1 data submission for the 2025
 
 ---
 
-*This briefing is prepared by the AEA Editorial Team based on publicly available regulatory guidance, employment law developments, and employer-reported trends. Individual data from AEA members is never disclosed. All analysis reflects general observations and should not be treated as legal advice. Consult qualified counsel for guidance on specific situations.*
+*This briefing is prepared by the BenSync Association Editorial Team based on publicly available regulatory guidance, employment law developments, and employer-reported trends. Individual data from BenSync Association members is never disclosed. All analysis reflects general observations and should not be treated as legal advice. Consult qualified counsel for guidance on specific situations.*

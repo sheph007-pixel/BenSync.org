@@ -249,7 +249,7 @@ export async function sendNotification(subject: string, body: string) {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${apiKey}` },
       body: JSON.stringify({
-        from: 'AEA Notifications <notifications@site.kennion.com>',
+        from: 'BenSync Association Notifications <notifications@site.kennion.com>',
         to: 'hunter@kennion.com',
         subject,
         html: body,

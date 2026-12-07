@@ -3,7 +3,7 @@ title: "EEOC Publishes New Guidelines on Religious Accommodations in the Workpla
 description: "EEOC updates guidance on religious accommodations, impacting employer policies."
 category: "HR Trends"
 date: "2026-07-25"
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: false
 ---
 

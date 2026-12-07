@@ -4,7 +4,7 @@ description: "How to develop a comprehensive remote work policy that addresses l
 category: "Operations"
 date: "2026-01-15"
 tags: ["remote work", "telecommuting", "policy", "operations"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T10:37:26.938Z"
 ---

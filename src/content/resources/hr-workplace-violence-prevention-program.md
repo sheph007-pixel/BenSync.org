@@ -4,7 +4,7 @@ description: "How employers can develop and implement effective workplace violen
 category: "Safety"
 date: "2026-01-15"
 tags: ["workplace violence", "safety", "prevention", "California"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T10:20:52.361Z"
 ---

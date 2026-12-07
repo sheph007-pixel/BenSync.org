@@ -3,7 +3,7 @@ title: "DOL Issues Final Rule on Independent Contractor Status: Effective Septem
 description: "DOL clarifies independent contractor vs. employee status with new rule effective September 2026."
 category: "Business Operations"
 date: "2026-07-27"
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: false
 ---
 

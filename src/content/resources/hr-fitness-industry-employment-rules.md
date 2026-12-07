@@ -4,7 +4,7 @@ description: "Employment classification and wage compliance issues specific to g
 category: "HR Management"
 date: "2026-01-15"
 tags: ["fitness", "gym", "employee classification", "wages"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T10:04:19.415Z"
 ---

@@ -3,7 +3,7 @@ title: "New Federal Rule on Remote Work Expense Reimbursements"
 description: "Employers must reimburse remote work expenses under new federal rule effective January 2025."
 category: "Business Operations"
 date: "2026-07-22"
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: false
 ---
 

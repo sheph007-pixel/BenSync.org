@@ -4,7 +4,7 @@ description: "How to select and integrate HR software tools that streamline peop
 category: "Technology"
 date: "2026-02-22"
 tags: ["HR technology", "HRIS", "software", "automation", "people operations"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T10:17:36.088Z"
 ---

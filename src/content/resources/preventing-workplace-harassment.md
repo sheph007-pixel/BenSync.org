@@ -4,7 +4,7 @@ description: "How to create a comprehensive harassment prevention program that g
 category: "Workplace Culture"
 date: "2026-01-15"
 tags: ["harassment prevention", "Title VII", "workplace culture", "training"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T10:35:36.936Z"
 ---

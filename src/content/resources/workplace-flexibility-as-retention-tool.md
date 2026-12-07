@@ -4,7 +4,7 @@ description: "How employers can leverage flexible work options to retain talent 
 category: "Workplace Culture"
 date: "2026-02-22"
 tags: ["flexibility", "retention", "work-life balance", "workplace culture", "remote work"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T10:44:33.657Z"
 ---

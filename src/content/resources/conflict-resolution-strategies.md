@@ -4,7 +4,7 @@ description: "Practical conflict resolution strategies for managers dealing with
 category: "Leadership"
 date: "2024-11-02"
 tags: ["conflict resolution", "management", "leadership", "workplace culture", "HR"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T09:37:48.082Z"
 ---

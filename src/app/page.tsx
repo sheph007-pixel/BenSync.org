@@ -17,14 +17,14 @@ export default function HomePage() {
       <section className="bg-ink-900">
         <div className="container-wide py-20 md:py-28">
           <div className="max-w-3xl">
-            <p className="text-xs font-bold uppercase tracking-widest text-brand-red mb-4">
+            <p className="text-xs font-bold uppercase tracking-widest text-brand-green mb-4">
               National Employer Association - Est. 2013
             </p>
             <h1 className="font-serif text-4xl md:text-5.5xl font-bold text-white leading-tight">
               Helping employers operate with confidence
             </h1>
             <p className="mt-6 text-lg text-ink-300 leading-relaxed max-w-2xl">
-              AEA provides HR guidance, compliance tools, risk management support,
+              BenSync Association provides HR guidance, compliance tools, risk management support,
               and AI-powered resources for businesses with 2-500 employees across
               all industries.
             </p>
@@ -51,7 +51,7 @@ export default function HomePage() {
         <div className="container-wide">
           <div className="text-center mb-12">
             <h2 className="font-serif text-2xl md:text-3xl font-bold text-ink-900">
-              What AEA provides for employers
+              What BenSync Association provides for employers
             </h2>
             <p className="mt-3 text-ink-500 max-w-xl mx-auto">
               Practical tools, guidance, and programs designed specifically for
@@ -86,7 +86,7 @@ export default function HomePage() {
                 href={pillar.href}
                 className="block border border-ink-100 rounded p-6 hover:border-ink-300 hover:shadow-md transition-all duration-200 group"
               >
-                <h3 className="font-serif text-lg font-bold text-ink-900 group-hover:text-brand-red transition-colors">
+                <h3 className="font-serif text-lg font-bold text-ink-900 group-hover:text-brand-green transition-colors">
                   {pillar.title}
                 </h3>
                 <p className="mt-2 text-sm text-ink-500 leading-relaxed">
@@ -103,14 +103,14 @@ export default function HomePage() {
         <div className="container-wide">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
-              <p className="text-xs font-bold uppercase tracking-widest text-brand-red mb-3">
+              <p className="text-xs font-bold uppercase tracking-widest text-brand-green mb-3">
                 AI-Powered
               </p>
               <h2 className="font-serif text-2xl md:text-3xl font-bold text-white">
                 Employer tools that work as hard as you do
               </h2>
               <p className="mt-4 text-ink-400 leading-relaxed">
-                AEA&apos;s AI tools give employers instant access to HR guidance,
+                BenSync Association&apos;s AI tools give employers instant access to HR guidance,
                 compliance analysis, policy reviews, and custom document
                 generation. Built specifically for businesses that don&apos;t have
                 a full HR department.
@@ -136,7 +136,7 @@ export default function HomePage() {
                   href={tool.href}
                   className="block bg-ink-800 border border-ink-700 rounded p-5 hover:border-ink-500 transition-colors group"
                 >
-                  <h3 className="text-sm font-semibold text-white group-hover:text-brand-red-light transition-colors">
+                  <h3 className="text-sm font-semibold text-white group-hover:text-brand-accent transition-colors">
                     {tool.name}
                   </h3>
                   <p className="text-xs text-ink-400 mt-1">{tool.desc}</p>
@@ -153,7 +153,7 @@ export default function HomePage() {
           <div className="grid lg:grid-cols-2 gap-12">
             <div>
               <h2 className="font-serif text-2xl md:text-3xl font-bold text-ink-900">
-                Why employers join AEA
+                Why employers join BenSync Association
               </h2>
               <p className="mt-3 text-ink-500 leading-relaxed">
                 Membership delivers immediate, practical value regardless of
@@ -169,7 +169,7 @@ export default function HomePage() {
                   'Peer networking with employers nationwide',
                 ].map((item) => (
                   <div key={item} className="flex items-start gap-3">
-                    <svg className="w-5 h-5 text-brand-red mt-0.5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <svg className="w-5 h-5 text-brand-green mt-0.5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
                     </svg>
                     <span className="text-ink-700">{item}</span>
@@ -194,7 +194,7 @@ export default function HomePage() {
                   { title: 'Benefits Programs', desc: 'Health coverage, risk management, and supplemental benefits', href: '/benefits-programs' },
                 ].map((item) => (
                   <Link key={item.title} href={item.href} className="block group">
-                    <h4 className="font-semibold text-ink-900 group-hover:text-brand-red transition-colors text-sm">
+                    <h4 className="font-semibold text-ink-900 group-hover:text-brand-green transition-colors text-sm">
                       {item.title}
                     </h4>
                     <p className="text-xs text-ink-500 mt-0.5">{item.desc}</p>
@@ -212,7 +212,7 @@ export default function HomePage() {
           <div className="container-wide">
             <div className="flex items-center justify-between mb-8">
               <div>
-                <p className="text-xs font-bold uppercase tracking-widest text-brand-red mb-1">
+                <p className="text-xs font-bold uppercase tracking-widest text-brand-green mb-1">
                   Institutional Research
                 </p>
                 <h2 className="font-serif text-2xl font-bold text-ink-900">
@@ -220,7 +220,7 @@ export default function HomePage() {
                 </h2>
               </div>
               <div className="hidden sm:flex items-center gap-4">
-                <Link href="/briefings" className="text-sm font-semibold text-brand-red hover:text-brand-red-dark">
+                <Link href="/briefings" className="text-sm font-semibold text-brand-green hover:text-brand-green-dark">
                   All briefings &rarr;
                 </Link>
                 <Link href="/outlook" className="text-sm font-semibold text-ink-600 hover:text-ink-900">
@@ -237,13 +237,13 @@ export default function HomePage() {
                     <p className="category-tag text-[10px] mb-2">
                       {getTypeLabel(latestBriefing.type)}
                     </p>
-                    <h3 className="font-serif text-xl md:text-2xl font-bold text-ink-900 group-hover:text-brand-red transition-colors leading-snug">
+                    <h3 className="font-serif text-xl md:text-2xl font-bold text-ink-900 group-hover:text-brand-green transition-colors leading-snug">
                       {latestBriefing.title}
                     </h3>
                     <p className="text-ink-500 mt-2 leading-relaxed">
                       {latestBriefing.description}
                     </p>
-                    <span className="text-sm font-semibold text-brand-red mt-3 inline-block">
+                    <span className="text-sm font-semibold text-brand-green mt-3 inline-block">
                       Read briefing &rarr;
                     </span>
                   </Link>
@@ -264,7 +264,7 @@ export default function HomePage() {
                       <p className="text-[10px] font-bold uppercase tracking-widest text-ink-400">
                         {getTypeLabel(b.type)}
                       </p>
-                      <h4 className="text-sm font-semibold text-ink-900 group-hover:text-brand-red transition-colors leading-snug">
+                      <h4 className="text-sm font-semibold text-ink-900 group-hover:text-brand-green transition-colors leading-snug">
                         {b.title}
                       </h4>
                     </Link>
@@ -273,7 +273,7 @@ export default function HomePage() {
             </div>
 
             <div className="sm:hidden flex gap-4 mt-6">
-              <Link href="/briefings" className="text-sm font-semibold text-brand-red">
+              <Link href="/briefings" className="text-sm font-semibold text-brand-green">
                 All briefings &rarr;
               </Link>
               <Link href="/outlook" className="text-sm font-semibold text-ink-600">
@@ -292,7 +292,7 @@ export default function HomePage() {
               <h2 className="font-serif text-2xl font-bold text-ink-900">
                 Employer News
               </h2>
-              <Link href="/news" className="text-sm font-semibold text-brand-red hover:text-brand-red-dark">
+              <Link href="/news" className="text-sm font-semibold text-brand-green hover:text-brand-green-dark">
                 All news &rarr;
               </Link>
             </div>
@@ -304,7 +304,7 @@ export default function HomePage() {
                   className="block group"
                 >
                   <p className="category-tag text-[10px] mb-1.5">{item.category}</p>
-                  <h3 className="text-sm font-semibold text-ink-900 group-hover:text-brand-red transition-colors leading-snug">
+                  <h3 className="text-sm font-semibold text-ink-900 group-hover:text-brand-green transition-colors leading-snug">
                     {item.title}
                   </h3>
                 </Link>
@@ -319,9 +319,9 @@ export default function HomePage() {
         <div className="container-wide">
           <div className="flex items-center justify-between mb-8">
             <h2 className="font-serif text-2xl font-bold text-ink-900">
-              Latest from AEA
+              Latest from BenSync Association
             </h2>
-            <Link href="/resources" className="text-sm font-semibold text-brand-red hover:text-brand-red-dark">
+            <Link href="/resources" className="text-sm font-semibold text-brand-green hover:text-brand-green-dark">
               View all articles &rarr;
             </Link>
           </div>
@@ -333,7 +333,7 @@ export default function HomePage() {
                 className="block group"
               >
                 <p className="category-tag text-[10px] mb-1.5">{article.category}</p>
-                <h3 className="font-serif text-base font-bold text-ink-900 group-hover:text-brand-red transition-colors leading-snug">
+                <h3 className="font-serif text-base font-bold text-ink-900 group-hover:text-brand-green transition-colors leading-snug">
                   {article.title}
                 </h3>
                 <p className="text-sm text-ink-500 mt-2 line-clamp-2 leading-relaxed">

@@ -4,7 +4,7 @@ description: "How to conduct performance reviews that improve employee developme
 category: "HR Management"
 date: "2026-01-15"
 tags: ["performance reviews", "employee development", "HR", "management"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T10:26:28.573Z"
 ---

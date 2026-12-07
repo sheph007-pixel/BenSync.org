@@ -4,7 +4,7 @@ description: "How employers can comply with OSHA's Hazard Communication Standard
 category: "Safety"
 date: "2026-02-19"
 tags: ["OSHA", "hazard communication", "safety data sheets", "workplace safety"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T09:57:48.234Z"
 ---

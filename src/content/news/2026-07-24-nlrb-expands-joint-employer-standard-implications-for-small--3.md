@@ -3,7 +3,7 @@ title: "NLRB Expands Joint Employer Standard: Implications for Small Businesses"
 description: "New NLRB ruling redefines joint employer status, impacting business operations."
 category: "Business Operations"
 date: "2026-07-24"
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: false
 ---
 

@@ -4,7 +4,7 @@ description: "Federal and state rules employers must follow when hiring workers 
 category: "Compliance"
 date: "2026-01-15"
 tags: ["youth employment", "child labor", "FLSA", "compliance"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: false
 factCheckedAt: "2026-05-04T09:59:26.969Z"
 ---

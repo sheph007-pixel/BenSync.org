@@ -16,7 +16,7 @@ const topics = [
 
 const footerLinks = {
   Association: [
-    { name: 'About AEA', href: '/about' },
+    { name: 'About BenSync Association', href: '/about' },
     { name: 'Membership', href: '/membership' },
     { name: 'Why Join', href: '/why-join' },
     { name: 'Contact', href: '/contact' },
@@ -47,11 +47,11 @@ export default function Footer() {
           <div className="col-span-2 md:col-span-2">
             <Link href="/" className="inline-block">
               <span className="text-2xl font-serif font-bold tracking-tight">
-                AEA
+                BenSync Association
               </span>
             </Link>
             <p className="mt-3 text-sm text-ink-400 leading-relaxed max-w-xs">
-              American Employers Alliance is a national employer association
+              BenSync Association is a national employer association
               helping businesses with 2-500 employees operate efficiently, stay
               compliant, and reduce costs.
             </p>
@@ -103,7 +103,7 @@ export default function Footer() {
 
         {/* Copyright */}
         <div className="mt-8 pt-8 border-t border-ink-800 flex flex-col md:flex-row items-center justify-between gap-2 text-xs text-ink-500">
-          <p>&copy; {new Date().getFullYear()} American Employers Alliance. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} BenSync Association. All rights reserved.</p>
           <VerifiedBadge />
           <p className="mt-2 md:mt-0">
             A national employer association

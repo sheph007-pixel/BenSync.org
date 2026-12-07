@@ -3,7 +3,7 @@ title: "Federal Minimum Wage Increase Proposal: Key Details for Employers"
 description: "DOL proposes federal minimum wage increase to $15/hour by 2027."
 category: "Business Operations"
 date: "2026-07-23"
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: false
 ---
 

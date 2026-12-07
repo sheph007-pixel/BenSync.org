@@ -4,7 +4,7 @@ description: "Key tax considerations for employers with employees working in mul
 category: "Operations"
 date: "2016-12-08"
 tags: ["multistate", "tax compliance", "payroll", "withholding"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T10:28:07.471Z"
 ---

@@ -4,7 +4,7 @@ description: "How to design and implement hybrid work arrangements that serve bo
 category: "HR Management"
 date: "2026-02-22"
 tags: ["hybrid work", "remote work", "workplace policy", "flexibility", "HR"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T10:20:54.031Z"
 ---

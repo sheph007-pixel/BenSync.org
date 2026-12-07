@@ -4,7 +4,7 @@ description: "How to structure employee wellness programs that deliver value whi
 category: "Benefits"
 date: "2019-08-05"
 tags: ["wellness programs", "ADA", "HIPAA", "employee health", "benefits"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T10:45:55.076Z"
 ---

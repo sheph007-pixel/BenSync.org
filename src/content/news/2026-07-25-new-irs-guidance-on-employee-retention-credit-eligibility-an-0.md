@@ -3,7 +3,7 @@ title: "New IRS Guidance on Employee Retention Credit: Eligibility and Complianc
 description: "IRS clarifies eligibility and compliance for Employee Retention Credit."
 category: "Employment Law"
 date: "2026-07-25"
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: false
 ---
 

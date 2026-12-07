@@ -4,7 +4,7 @@ description: "A step-by-step guide for employers on responding to an EEOC charge
 category: "Compliance"
 date: "2026-01-15"
 tags: ["EEOC", "discrimination charge", "compliance", "employment law"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T09:49:48.141Z"
 ---

@@ -4,7 +4,7 @@ description: "Understanding the quiet quitting phenomenon and addressing the und
 category: "Workplace Culture"
 date: "2026-02-22"
 tags: ["quiet quitting", "engagement", "burnout", "workplace culture", "management"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T10:35:40.264Z"
 ---

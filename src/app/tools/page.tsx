@@ -58,7 +58,7 @@ export default function ToolsPage() {
                 href={tool.href}
                 className="block border border-ink-100 rounded p-8 hover:border-ink-300 hover:shadow-lg transition-all duration-200 group"
               >
-                <h2 className="font-serif text-xl font-bold text-ink-900 group-hover:text-brand-red transition-colors">
+                <h2 className="font-serif text-xl font-bold text-ink-900 group-hover:text-brand-green transition-colors">
                   {tool.title}
                 </h2>
                 <p className="mt-2 text-ink-500 leading-relaxed">
@@ -71,14 +71,14 @@ export default function ToolsPage() {
                   <ul className="space-y-1">
                     {tool.examples.map((ex) => (
                       <li key={ex} className="text-sm text-ink-600 flex items-center gap-2">
-                        <span className="w-1 h-1 bg-brand-red rounded-full shrink-0" />
+                        <span className="w-1 h-1 bg-brand-green rounded-full shrink-0" />
                         {ex}
                       </li>
                     ))}
                   </ul>
                 </div>
                 <div className="mt-6">
-                  <span className="text-sm font-semibold text-brand-red group-hover:text-brand-red-dark">
+                  <span className="text-sm font-semibold text-brand-green group-hover:text-brand-green-dark">
                     Try it free &rarr;
                   </span>
                 </div>
@@ -95,7 +95,7 @@ export default function ToolsPage() {
           </h2>
           <p className="text-ink-500 leading-relaxed max-w-xl mx-auto mb-6">
             These tools are powered by AI and designed specifically for employers
-            with 2-500 employees. Try them free, then join AEA for unlimited access
+            with 2-500 employees. Try them free, then join BenSync Association for unlimited access
             plus compliance alerts, resources, and cost-saving programs.
           </p>
           <Link href="/membership" className="btn-primary">

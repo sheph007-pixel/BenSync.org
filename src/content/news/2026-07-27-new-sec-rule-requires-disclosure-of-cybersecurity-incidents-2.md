@@ -3,7 +3,7 @@ title: "New SEC Rule Requires Disclosure of Cybersecurity Incidents"
 description: "SEC mandates public companies to disclose material cybersecurity incidents within four business days."
 category: "Workplace Policy"
 date: "2026-07-27"
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: false
 ---
 

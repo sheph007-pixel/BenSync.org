@@ -4,7 +4,7 @@ description: "What employers need to know about filing the annual EEO-1 report w
 category: "Compliance"
 date: "2026-01-15"
 tags: ["EEO-1", "EEOC", "reporting", "compliance"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T09:48:56.897Z"
 ---

@@ -4,7 +4,7 @@ description: "A review of the key compliance challenges facing construction indu
 type: "industry-snapshot"
 date: "2026-03-18"
 month: "2026-03"
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 tags: ["industry-snapshot", "construction", "OSHA", "prevailing-wage", "I-9", "safety-training", "2026"]
 verified: true
 factCheckedAt: "2026-05-04T09:28:44.026Z"

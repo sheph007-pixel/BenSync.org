@@ -3,7 +3,7 @@ title: "New IRS Rule on Remote Work Deductions: What Employers Need to Know"
 description: "IRS clarifies remote work expense deductions for employees, effective tax year 2026."
 category: "Benefits & Compensation"
 date: "2026-07-22"
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: false
 ---
 

@@ -4,7 +4,7 @@ description: "Compliance guide for Washington employers on the statewide paid si
 category: "Benefits"
 date: "2026-01-15"
 tags: ["washington", "paid sick leave", "benefits", "compliance"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## Washington Paid Sick Leave Requirements

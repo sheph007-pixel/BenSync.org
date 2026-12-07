@@ -3,7 +3,7 @@ title: "New Federal Rule on Employee Data Breach Notifications: Compliance Requi
 description: "Employers must notify employees of data breaches within 30 days under new federal rule effective January 1, 2025."
 category: "Workplace Policy"
 date: "2026-07-25"
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: false
 ---
 

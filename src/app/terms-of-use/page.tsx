@@ -3,7 +3,7 @@ import PageHero from '@/components/PageHero';
 
 export const metadata: Metadata = {
   title: 'Terms of Use',
-  description: 'Terms of use for the American Employers Alliance website and services.',
+  description: 'Terms of use for the BenSync Association website and services.',
 };
 
 export default function TermsOfUsePage() {
@@ -17,42 +17,42 @@ export default function TermsOfUsePage() {
             <strong>Effective Date:</strong> January 1, 2024
           </p>
           <p>
-            These Terms of Use govern your access to and use of the American
-            Employers Alliance (&quot;AEA&quot;) website and services. By accessing or using
+            These Terms of Use govern your access to and use of the BenSync Association
+            website and services. By accessing or using
             our website, you agree to be bound by these terms.
           </p>
 
           <h2>Use of Website</h2>
           <p>
-            The AEA website is provided for informational purposes and to support
-            AEA members and prospective members. You agree to use the website only
+            The BenSync Association website is provided for informational purposes and to support
+            BenSync Association members and prospective members. You agree to use the website only
             for lawful purposes and in accordance with these Terms of Use.
           </p>
 
           <h2>Membership</h2>
           <p>
-            Certain features and resources on the AEA website are available only to
-            AEA members. Membership is subject to separate membership agreements
+            Certain features and resources on the BenSync Association website are available only to
+            BenSync Association members. Membership is subject to separate membership agreements
             and terms.
           </p>
 
           <h2>Intellectual Property</h2>
           <p>
-            All content on the AEA website - including text, guides, templates,
-            graphics, logos, and other materials - is owned by AEA or its licensors
+            All content on the BenSync Association website - including text, guides, templates,
+            graphics, logos, and other materials - is owned by BenSync Association or its licensors
             and is protected by copyright and other intellectual property laws.
           </p>
           <p>
-            AEA members may use resources and templates for their internal business
-            purposes. You may not redistribute, sell, or publicly share AEA
+            BenSync Association members may use resources and templates for their internal business
+            purposes. You may not redistribute, sell, or publicly share BenSync Association
             materials without written permission.
           </p>
 
           <h2>Disclaimer</h2>
           <p>
-            The information provided on the AEA website is for general
+            The information provided on the BenSync Association website is for general
             informational purposes only. It does not constitute legal, tax,
-            financial, or professional advice. AEA resources are designed to help
+            financial, or professional advice. BenSync Association resources are designed to help
             employers understand their obligations, but they are not a substitute
             for professional counsel.
           </p>
@@ -64,22 +64,22 @@ export default function TermsOfUsePage() {
 
           <h2>Limitation of Liability</h2>
           <p>
-            AEA provides its website and resources &quot;as is&quot; without warranty of any
-            kind. To the fullest extent permitted by law, AEA shall not be liable
+            BenSync Association provides its website and resources &quot;as is&quot; without warranty of any
+            kind. To the fullest extent permitted by law, BenSync Association shall not be liable
             for any damages arising from your use of the website or reliance on any
             information provided.
           </p>
 
           <h2>Links to Third Parties</h2>
           <p>
-            Our website may contain links to third-party websites or services. AEA
+            Our website may contain links to third-party websites or services. BenSync Association
             is not responsible for the content or practices of any third-party
             websites.
           </p>
 
           <h2>Modifications</h2>
           <p>
-            AEA reserves the right to modify these Terms of Use at any time. Changes
+            BenSync Association reserves the right to modify these Terms of Use at any time. Changes
             will be posted on this page with a revised effective date. Continued use
             of the website after changes constitutes acceptance of the updated terms.
           </p>
@@ -96,7 +96,7 @@ export default function TermsOfUsePage() {
             our <a href="/contact">contact page</a>.
           </p>
           <p>
-            American Employers Alliance<br />
+            BenSync Association<br />
             159 Bank Street, Fourth Floor<br />
             Burlington, VT 05401
           </p>

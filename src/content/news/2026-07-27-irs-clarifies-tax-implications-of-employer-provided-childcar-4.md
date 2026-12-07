@@ -3,7 +3,7 @@ title: "IRS Clarifies Tax Implications of Employer-Provided Childcare Benefits"
 description: "New IRS guidance impacts taxation of employer-provided childcare benefits."
 category: "Benefits & Compensation"
 date: "2026-07-27"
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: false
 ---
 

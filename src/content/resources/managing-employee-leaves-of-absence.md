@@ -4,7 +4,7 @@ description: "How to handle leave requests that fall outside FMLA coverage, incl
 category: "HR Management"
 date: "2026-01-15"
 tags: ["leave of absence", "FMLA", "ADA", "state leave laws"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T10:26:12.542Z"
 ---

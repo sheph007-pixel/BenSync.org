@@ -3,7 +3,7 @@ title: "New Federal Rule on Paid Family Leave: Compliance Required by 2026"
 description: "Federal paid family leave mandate takes effect January 1, 2026."
 category: "Workplace Policy"
 date: "2026-07-24"
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: false
 ---
 

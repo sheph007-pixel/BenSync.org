@@ -3,7 +3,7 @@ title: "DOL Proposes Rule to Simplify FMLA Eligibility"
 description: "New DOL proposal aims to streamline eligibility criteria for the Family and Medical Leave Act."
 category: "HR Trends"
 date: "2026-07-27"
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: false
 ---
 

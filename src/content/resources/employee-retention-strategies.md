@@ -4,7 +4,7 @@ description: "Practical approaches small businesses can use to reduce turnover a
 category: "Small Business"
 date: "2026-01-15"
 tags: ["retention", "employee engagement", "small business", "turnover"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T09:43:10.858Z"
 ---

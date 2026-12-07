@@ -4,7 +4,7 @@ description: "Strategies for developing employee handbooks that comply with vary
 category: "HR Management"
 date: "2026-01-15"
 tags: ["employee handbook", "multistate", "compliance", "HR management"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T10:03:44.017Z"
 ---

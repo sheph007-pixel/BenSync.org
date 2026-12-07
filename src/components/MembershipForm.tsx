@@ -42,7 +42,7 @@ export default function MembershipForm() {
       <div className="bg-green-50 border border-green-200 rounded-xl p-8 text-center">
         <h3 className="text-lg font-semibold text-ink-900 mb-2">Inquiry received</h3>
         <p className="text-ink-500">
-          Thank you for your interest in AEA. We will be in touch within one business day.
+          Thank you for your interest in BenSync Association. We will be in touch within one business day.
         </p>
       </div>
     );

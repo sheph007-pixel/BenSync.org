@@ -4,7 +4,7 @@ description: "An updated overview of AI-related compliance obligations for emplo
 category: "Technology"
 date: "2026-02-10"
 tags: ["AI", "compliance", "regulation", "2026", "technology policy"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 featured: false
 ---
 

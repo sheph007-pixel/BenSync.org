@@ -4,7 +4,7 @@ description: "How to use scheduling technology to reduce administrative burden, 
 category: "Technology"
 date: "2026-02-22"
 tags: ["scheduling", "automation", "workforce management", "technology", "operations"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T09:43:12.473Z"
 ---

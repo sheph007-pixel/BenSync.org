@@ -4,7 +4,7 @@ description: "Essential training components for first-time managers to set them 
 category: "Leadership"
 date: "2026-02-22"
 tags: ["management training", "leadership development", "new managers", "HR", "training"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T10:28:13.520Z"
 ---

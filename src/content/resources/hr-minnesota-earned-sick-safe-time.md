@@ -4,7 +4,7 @@ description: "Compliance requirements for Minnesota employers under the statewid
 category: "Benefits"
 date: "2026-01-15"
 tags: ["minnesota", "sick leave", "safe time", "benefits"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: true
 factCheckedAt: "2026-05-04T10:09:32.027Z"
 ---

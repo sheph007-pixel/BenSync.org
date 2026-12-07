@@ -4,7 +4,7 @@ description: "A practical guide for employers on maintaining OSHA injury and ill
 category: "Safety"
 date: "2026-02-18"
 tags: ["OSHA", "recordkeeping", "workplace safety", "compliance"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 verified: false
 factCheckedAt: "2026-05-04T10:29:27.573Z"
 ---

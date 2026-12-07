@@ -4,7 +4,7 @@ description: "AI hiring laws, the Colorado AI Act, multi-state engineer noncompe
 type: "industry-snapshot"
 date: "2026-05-01"
 month: "2026-05"
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 tags: ["industry", "technology", "AI", "noncompete"]
 ---
 
@@ -41,4 +41,4 @@ The FLSA computer-employee exemption (29 U.S.C. § 213(a)(17)) remains an option
 
 ---
 
-*This briefing is prepared by the AEA Editorial Team based on publicly available regulatory guidance and employment law developments. All analysis reflects general observations and should not be treated as legal advice. Consult qualified counsel for guidance on specific situations.*
+*This briefing is prepared by the BenSync Association Editorial Team based on publicly available regulatory guidance and employment law developments. All analysis reflects general observations and should not be treated as legal advice. Consult qualified counsel for guidance on specific situations.*
