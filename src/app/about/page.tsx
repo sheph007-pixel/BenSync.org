@@ -1,12 +1,11 @@
 import { Metadata } from 'next';
-import Link from 'next/link';
 import PageHero from '@/components/PageHero';
 import CTASection from '@/components/CTASection';
 
 export const metadata: Metadata = {
   title: 'About BenSync Association',
   description:
-    'Learn about the BenSync Association, a national employer association founded in 2013 to help businesses operate efficiently and stay compliant.',
+    'BenSync Association (formerly American Employers Alliance) is a national association for employers and benefits professionals, founded in 2013.',
 };
 
 export default function AboutPage() {
@@ -14,7 +13,7 @@ export default function AboutPage() {
     <>
       <PageHero
         title="About BenSync Association"
-        subtitle="A national employer association dedicated to helping businesses operate with confidence."
+        subtitle="A national association for employers and the professionals who build and manage employee benefits."
         breadcrumb="About"
       />
 
@@ -23,79 +22,85 @@ export default function AboutPage() {
           <div className="prose-content">
             <h2>Our Mission</h2>
             <p>
-              The BenSync Association exists to help employers across
-              the United States operate more efficiently, stay compliant with
-              employment regulations, reduce costs, and access practical tools and
-              support. We serve businesses with approximately 2-500 employees across
-              all industries.
+              BenSync Association helps employers offer better employee benefits
+              and manage them with confidence. We give employers and benefits
+              professionals the compliance guidance, education, tools, and group
+              programs that are usually only available to much larger
+              organizations. We serve organizations with approximately 2-500
+              employees across all industries.
             </p>
 
             <h2>Who We Are</h2>
             <p>
-              Founded in 2013, BenSync Association is a national employer association
-              incorporated in the State of Vermont. Our
-              headquarters is located at 159 Bank Street, Fourth Floor,
-              Burlington, VT 05401, with a member services office at 2828 Old
-              280 Ct, Vestavia Hills, AL 35243. We are not an insurance company,
-              a staffing agency, or a consulting firm. We are an
-              association - built by employers, for employers.
+              Founded in 2013, BenSync Association is a national association
+              incorporated in the State of Vermont. Until recently we were known
+              as American Employers Alliance. The organization, its members, and
+              its mission are the same; the new name reflects what our members
+              care about most: employee benefits.
             </p>
             <p>
-              Our members are employer groups - small businesses, growing
-              companies, and established organizations across all industries,
-              typically with 2-500 employees. What they share is a need for
-              practical, reliable resources to navigate the complexity of
-              operating a business with employees.
+              Our headquarters is located at 159 Bank Street, Fourth Floor,
+              Burlington, VT 05401, with a member services office at 2828 Old
+              280 Ct, Vestavia Hills, AL 35243. We are not an insurance company,
+              a staffing agency, or a consulting firm. We are an association,
+              built by employers, for employers.
+            </p>
+
+            <h2>Who Joins</h2>
+            <p>
+              Our members are employer groups and the people who run their
+              benefits: owners, HR and benefits leaders, and the brokers and
+              advisors who support them. Members range from small businesses to
+              established organizations, typically with 2-500 employees. What
+              they share is a need to offer competitive benefits, control costs,
+              and stay compliant as the rules change.
             </p>
 
             <h2>What We Do</h2>
-            <p>
-              BenSync Association provides a comprehensive set of tools and resources that help
-              employers manage their operations:
-            </p>
             <ul>
               <li>
-                <strong>Compliance guidance</strong> - Keeping up with federal,
-                state, and local employment laws is a significant challenge for
-                employers of all sizes. BenSync Association provides timely updates, plain-language
-                guides, and practical checklists to help members stay informed.
+                <strong>Benefits programs</strong> - Access to competitive group
+                health coverage, supplemental benefits, and risk management
+                programs through our partners and private programs.
               </li>
               <li>
-                <strong>HR resources</strong> - From employee handbooks to
-                performance management to termination procedures, our resource
-                library covers the situations employers face every day.
+                <strong>Benefits compliance</strong> - Timely updates,
+                plain-language guides, and practical checklists on ACA reporting,
+                ERISA, COBRA, HIPAA, mental health parity, and the federal and
+                state employment laws that surround them.
               </li>
               <li>
-                <strong>Employer tools</strong> - Calculators, audit templates,
-                planning worksheets, and operational guides designed for businesses
-                that don&apos;t have large HR departments.
+                <strong>Education and insights</strong> - Monthly employer
+                briefings, compliance alerts, trend reports, and the Employer
+                Outlook to help members plan renewals and strategy.
               </li>
               <li>
-                <strong>Cost savings programs</strong> - Group purchasing power for
-                insurance, supplies, professional services, and technology.
+                <strong>Employer tools</strong> - AI-powered advisors,
+                calculators, audit templates, and planning worksheets for
+                organizations without large benefits or HR departments.
               </li>
               <li>
-                <strong>Benefits programs</strong> - Access to competitive employee
-                benefits options and risk management programs through our
-                partners and private programs.
+                <strong>HR resources and cost savings</strong> - A resource
+                library for everyday HR situations, plus group purchasing on
+                insurance, technology, and professional services.
               </li>
             </ul>
 
             <h2>Our Approach</h2>
             <p>
-              We believe employers deserve straightforward, practical support - not
-              sales pitches. BenSync Association membership is designed to deliver value through the
-              resources, tools, and programs themselves. Benefits and insurance
-              programs are available to members who want them, but they are not the
-              primary reason most employers join.
+              Benefits are at the center of what we do, but membership is not a
+              sales channel. Members receive our compliance guidance, education,
+              and tools whether or not they enroll in a program. Our group
+              programs exist for members who want the buying power of a larger
+              organization.
             </p>
 
             <h2>National Reach</h2>
             <p>
-              BenSync Association serves employers in all 50 states. Employment law is complex and
-              varies significantly from state to state. Our resources are designed to
-              address both federal requirements and the state-level variations that
-              create the most confusion and risk for employers.
+              BenSync Association serves employers in all 50 states. Benefits and
+              employment rules vary significantly from state to state, so our
+              resources address both federal requirements and the state-level
+              differences that create the most confusion and risk.
             </p>
           </div>
         </div>

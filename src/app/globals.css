@@ -30,6 +30,27 @@
   ::selection {
     @apply bg-brand-green text-white;
   }
+
+  /* Balanced headings, fewer orphaned words in body copy */
+  h1, h2, h3, h4 {
+    text-wrap: balance;
+  }
+
+  p, li, blockquote {
+    text-wrap: pretty;
+  }
+
+  /* Clear keyboard focus everywhere */
+  :focus-visible {
+    outline: 2px solid theme('colors.brand.green');
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
 }
 
 @layer components {
@@ -47,25 +68,45 @@
   }
 
   .section-padding {
-    @apply py-12 md:py-16;
+    @apply py-14 md:py-20;
   }
 
   /* Buttons */
   .btn-primary {
-    @apply inline-flex items-center justify-center px-6 py-3 text-sm font-semibold text-white bg-ink-900 rounded hover:bg-ink-800 transition-colors duration-200;
+    @apply inline-flex items-center justify-center px-6 py-3 text-sm font-semibold text-white bg-ink-900 rounded-sm hover:bg-ink-800 transition-colors duration-150;
   }
 
   .btn-secondary {
-    @apply inline-flex items-center justify-center px-6 py-3 text-sm font-semibold text-ink-900 bg-white border border-ink-200 rounded hover:border-ink-400 transition-colors duration-200;
+    @apply inline-flex items-center justify-center px-6 py-3 text-sm font-semibold text-ink-900 bg-white border border-ink-300 rounded-sm hover:border-ink-900 transition-colors duration-150;
   }
 
   .btn-brand {
-    @apply inline-flex items-center justify-center px-6 py-3 text-sm font-semibold text-white bg-brand-green rounded hover:bg-brand-green-dark transition-colors duration-200;
+    @apply inline-flex items-center justify-center px-6 py-3 text-sm font-semibold text-white bg-brand-green rounded-sm hover:bg-brand-green-dark transition-colors duration-150;
+  }
+
+  /* Text link with a trailing arrow */
+  .link-arrow {
+    @apply inline-flex items-center gap-1.5 font-semibold text-brand-green hover:text-brand-green-dark transition-colors;
+  }
+
+  .link-arrow::after {
+    content: '\2192';
+    @apply inline-block transition-transform duration-150;
+  }
+
+  .link-arrow:hover::after,
+  .group:hover .link-arrow::after {
+    transform: translateX(2px);
+  }
+
+  /* Small label above a headline */
+  .kicker {
+    @apply text-sm font-semibold text-brand-green;
   }
 
   /* Category Tag */
   .category-tag {
-    @apply inline-block text-xs font-bold uppercase tracking-widest text-brand-green;
+    @apply inline-block text-xs font-semibold uppercase tracking-[0.06em] text-brand-green;
   }
 
   /* Cards */
@@ -101,12 +142,12 @@
 
   /* Section Headers (editorial) */
   .section-label {
-    @apply text-xs font-bold uppercase tracking-widest text-ink-900 pb-3 border-b-2 border-ink-900 mb-6;
+    @apply font-display text-lg font-bold text-ink-900 pb-3 border-b-2 border-ink-900 mb-6;
   }
 
   /* Prose (article content) */
   .prose-content h2 {
-    @apply font-display text-2xl font-bold text-ink-900 mt-10 mb-4;
+    @apply font-display text-2xl font-bold text-ink-900 tracking-tight mt-10 mb-4;
   }
 
   .prose-content h3 {

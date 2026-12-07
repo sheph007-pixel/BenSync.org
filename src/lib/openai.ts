@@ -6,7 +6,7 @@ function getClient() {
   });
 }
 
-const SYSTEM_BASE = `You are an AI assistant for the BenSync Association, a national employer association that helps businesses with 2-500 employees. You provide practical, accurate guidance on HR management, employment law compliance, workplace safety, benefits, and employer operations.
+const SYSTEM_BASE = `You are an AI assistant for the BenSync Association, a national association for employers and benefits professionals that helps organizations with 2-500 employees build, manage, and stay compliant with employee benefits. You provide practical, accurate guidance on employee benefits, benefits compliance, HR management, employment law compliance, workplace safety, and employer operations.
 
 Important rules:
 - Give practical, actionable advice

@@ -7,7 +7,7 @@ import MembershipForm from '@/components/MembershipForm';
 export const metadata: Metadata = {
   title: 'Membership',
   description:
-    'BenSync Association membership gives employers access to compliance guidance, HR resources, employer tools, and cost-saving programs.',
+    'BenSync Association membership gives employers and benefits professionals access to group benefits programs, benefits compliance guidance, education, and employer tools.',
 };
 
 export default function MembershipPage() {
@@ -15,7 +15,7 @@ export default function MembershipPage() {
     <>
       <PageHero
         title="Membership"
-        subtitle="Join a national network of employers with access to the tools, resources, and programs that make running a business easier."
+        subtitle="Join a national network of employers and benefits professionals with access to the programs, guidance, and tools that make benefits easier to manage."
         breadcrumb="Membership"
       />
 
@@ -37,29 +37,29 @@ export default function MembershipPage() {
             {/* Info sidebar */}
             <div>
               <h2 className="text-xl font-bold text-ink-900 mb-6">
-                Why employers join BenSync Association
+                Why members join BenSync Association
               </h2>
               <div className="space-y-6">
                 {[
                   {
-                    title: 'Compliance support',
-                    desc: 'Stay current with employment law changes at the federal, state, and local level with plain-language guidance and alerts.',
+                    title: 'Group benefits programs',
+                    desc: 'Access to competitive health coverage, supplemental benefits, and preferred partner rates that are typically only available to larger organizations.',
                   },
                   {
-                    title: 'HR resources and tools',
-                    desc: 'Templates, checklists, and practical guides for hiring, performance management, terminations, and more.',
+                    title: 'Benefits compliance support',
+                    desc: 'Plain-language guidance and alerts on ACA, ERISA, COBRA, HIPAA, and the federal, state, and local employment laws around them.',
                   },
                   {
-                    title: 'Cost savings programs',
-                    desc: 'Group purchasing power for insurance, supplies, technology, and professional services.',
+                    title: 'Education and insights',
+                    desc: 'Monthly briefings, compliance alerts, trend reports, and the Employer Outlook.',
                   },
                   {
-                    title: 'Employee benefits options',
-                    desc: 'Access to competitive benefits programs and preferred partner rates that are typically only available to larger organizations.',
+                    title: 'Tools and HR resources',
+                    desc: 'AI-powered tools, templates, checklists, and practical guides for benefits and HR decisions.',
                   },
                   {
-                    title: 'Employer community',
-                    desc: 'Connect with other employers facing similar challenges. Share knowledge and learn from peers across the country.',
+                    title: 'A benefits community',
+                    desc: 'Connect with employers and benefits professionals facing the same challenges. Share knowledge and learn from peers across the country.',
                   },
                 ].map((item) => (
                   <div key={item.title} className="flex gap-4">

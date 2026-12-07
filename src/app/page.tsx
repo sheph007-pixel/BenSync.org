@@ -4,367 +4,315 @@ import { getLatestNews } from '@/lib/news';
 import { getLatestBriefings, getLatestMonthlyBriefing, getTypeLabel } from '@/lib/briefings';
 import CTASection from '@/components/CTASection';
 
+function formatDate(date: string) {
+  const d = new Date(date);
+  if (Number.isNaN(d.getTime())) return '';
+  return d.toLocaleDateString('en-US', { month: 'long', year: 'numeric', timeZone: 'UTC' });
+}
+
+const anchorFor = (category: string) => category.toLowerCase().replace(/\s+/g, '-');
+
+const offerings = [
+  {
+    title: 'Benefits programs',
+    desc: 'Group health, dental, vision, life, disability, and voluntary benefits, with the scale small employers rarely get on their own.',
+    href: '/benefits-programs',
+    cta: 'View programs',
+  },
+  {
+    title: 'Benefits compliance',
+    desc: 'Plain-language guidance on ACA reporting, ERISA, COBRA, HIPAA, mental health parity, and the employment laws around them.',
+    href: '/resources#benefits',
+    cta: 'Read the guides',
+  },
+  {
+    title: 'Education and insights',
+    desc: 'Monthly briefings, compliance alerts, trend reports, and the Employer Outlook to plan renewals and strategy.',
+    href: '/briefings',
+    cta: 'See briefings',
+  },
+  {
+    title: 'Tools and HR support',
+    desc: 'An AI-powered advisor, compliance checklists, policy reviews, and document tools for benefits and HR decisions.',
+    href: '/tools',
+    cta: 'Explore tools',
+  },
+];
+
+const audiences = [
+  {
+    title: 'Employers',
+    intro: 'Owners, HR, and finance leaders at organizations with 2-500 employees.',
+    points: [
+      'Offer benefits that compete with larger employers',
+      'Stay ahead of ACA, ERISA, COBRA, and state rules',
+      'Get answers without a full benefits department',
+    ],
+  },
+  {
+    title: 'Benefits professionals',
+    intro: 'Benefits managers, brokers, and advisors who serve those employers.',
+    points: [
+      'Keep clients current with briefings and alerts',
+      'Use plain-language guides and templates with clients',
+      'Connect with peers working on the same problems',
+    ],
+  },
+];
+
+const tools = [
+  { name: 'HR & Benefits Advisor', desc: 'Ask a benefits or HR question and get a clear answer.', href: '/tools/advisor' },
+  { name: 'Compliance Checker', desc: 'A checklist built for your state, size, and industry.', href: '/tools/compliance-checker' },
+  { name: 'Policy Reviewer', desc: 'Flag risks and gaps in a policy or plan document.', href: '/tools/policy-reviewer' },
+  { name: 'Document Generator', desc: 'Draft employer notices, policies, and letters.', href: '/tools/document-generator' },
+];
+
 export default function HomePage() {
   const recent = getRecentContent(6);
   const byCategory = getContentByCategory();
-  const latestNews = getLatestNews(5);
+  const latestNews = getLatestNews(4);
   const latestBriefing = getLatestMonthlyBriefing();
-  const recentBriefings = getLatestBriefings(5);
+  const recentBriefings = getLatestBriefings(5).filter((b) => b.slug !== latestBriefing?.slug).slice(0, 3);
+
+  const topicList = Object.entries(byCategory)
+    .map(([category, items]) => ({ category, count: items.length }))
+    .sort((a, b) => (a.category === 'Benefits' ? -1 : b.category === 'Benefits' ? 1 : b.count - a.count));
 
   return (
     <>
       {/* Hero */}
-      <section className="bg-ink-900">
-        <div className="container-wide py-20 md:py-28">
-          <div className="max-w-3xl">
-            <p className="text-xs font-bold uppercase tracking-widest text-brand-green mb-4">
-              National Employer Association - Est. 2013
-            </p>
-            <h1 className="font-display text-4xl md:text-5.5xl font-bold text-white leading-tight">
-              Helping employers operate with confidence
-            </h1>
-            <p className="mt-6 text-lg text-ink-300 leading-relaxed max-w-2xl">
-              BenSync Association provides HR guidance, compliance tools, risk management support,
-              and AI-powered resources for businesses with 2-500 employees across
-              all industries.
-            </p>
-            <div className="mt-10 flex flex-col sm:flex-row gap-4">
-              <Link
-                href="/membership"
-                className="inline-flex items-center justify-center px-8 py-4 text-sm font-semibold text-ink-900 bg-white rounded hover:bg-ink-100 transition-colors"
-              >
-                Become a Member
-              </Link>
-              <Link
-                href="/tools"
-                className="inline-flex items-center justify-center px-8 py-4 text-sm font-semibold text-white border border-ink-600 rounded hover:border-ink-400 transition-colors"
-              >
-                Try AI Tools Free
-              </Link>
+      <section className="border-b border-ink-100">
+        <div className="container-wide pt-14 pb-12 md:pt-20 md:pb-16">
+          <div className="grid lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+            <div className="lg:col-span-7">
+              <p className="kicker mb-5">The employee benefits association</p>
+              <h1 className="font-display text-4xl md:text-[3.25rem] font-bold text-ink-900 leading-[1.08] tracking-tight">
+                Helping employers offer better employee benefits
+              </h1>
+              <p className="mt-6 text-lg text-ink-600 leading-relaxed max-w-xl">
+                BenSync Association brings employers and benefits professionals the
+                compliance guidance, education, tools, and group programs they need
+                to build and manage employee benefits.
+              </p>
+              <div className="mt-9 flex flex-col sm:flex-row sm:items-center gap-4 sm:gap-7">
+                <Link href="/membership" className="btn-brand px-7">
+                  Become a member
+                </Link>
+                <Link href="/benefits-programs" className="link-arrow">
+                  Explore benefits programs
+                </Link>
+              </div>
             </div>
+
+            {/* This month */}
+            {latestBriefing && (
+              <aside className="lg:col-span-5 border-t-4 border-brand-green bg-ink-50 p-7">
+                <p className="text-xs font-semibold text-ink-500">
+                  This month &middot; {getTypeLabel(latestBriefing.type)}
+                </p>
+                <Link href={`/briefings/${latestBriefing.slug}`} className="group block mt-3">
+                  <h2 className="font-display text-xl font-bold text-ink-900 leading-snug group-hover:text-brand-green transition-colors">
+                    {latestBriefing.title}
+                  </h2>
+                  <p className="mt-2 text-sm text-ink-600 leading-relaxed line-clamp-3">
+                    {latestBriefing.description}
+                  </p>
+                </Link>
+                {recentBriefings.length > 0 && (
+                  <ul className="mt-6 divide-y divide-ink-200 border-t border-ink-200">
+                    {recentBriefings.map((b) => (
+                      <li key={b.slug}>
+                        <Link href={`/briefings/${b.slug}`} className="group flex gap-4 py-3">
+                          <span className="w-28 shrink-0 text-xs text-ink-500 pt-0.5">{getTypeLabel(b.type)}</span>
+                          <span className="text-sm font-medium text-ink-800 leading-snug group-hover:text-brand-green transition-colors">
+                            {b.title}
+                          </span>
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                )}
+                <Link href="/briefings" className="link-arrow mt-5 text-sm">
+                  All briefings
+                </Link>
+              </aside>
+            )}
           </div>
         </div>
-      </section>
 
-      {/* Value Pillars */}
-      <section className="section-padding">
-        <div className="container-wide">
-          <div className="text-center mb-12">
-            <h2 className="font-display text-2xl md:text-3xl font-bold text-ink-900">
-              What BenSync Association provides for employers
-            </h2>
-            <p className="mt-3 text-ink-500 max-w-xl mx-auto">
-              Practical tools, guidance, and programs designed specifically for
-              businesses with 2-500 employees.
-            </p>
-          </div>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+        {/* Facts strip */}
+        <div className="border-t border-ink-100">
+          <dl className="container-wide grid grid-cols-2 md:grid-cols-4 text-sm">
             {[
-              {
-                title: 'HR & Compliance',
-                desc: 'Stay current with employment law, access policy templates, and get guidance on complex HR situations.',
-                href: '/hr-compliance',
-              },
-              {
-                title: 'AI-Powered Tools',
-                desc: 'Instant HR advice, compliance checklists, policy reviews, and document generation powered by AI.',
-                href: '/tools',
-              },
-              {
-                title: 'Risk Management',
-                desc: 'Workers compensation programs, safety resources, and risk management support for employers.',
-                href: '/benefits-programs',
-              },
-              {
-                title: 'Cost Savings',
-                desc: 'Group purchasing programs for insurance, technology, supplies, and professional services.',
-                href: '/programs-savings',
-              },
-            ].map((pillar) => (
-              <Link
-                key={pillar.title}
-                href={pillar.href}
-                className="block border border-ink-100 rounded p-6 hover:border-ink-300 hover:shadow-md transition-all duration-200 group"
+              ['Founded', '2013, Burlington, Vermont'],
+              ['Members in', 'All 50 states'],
+              ['Organizations of', '2-500 employees'],
+              ['Formerly', 'American Employers Alliance'],
+            ].map(([term, value], i) => (
+              <div
+                key={term}
+                className={`py-5 pr-4 ${i > 0 ? 'md:border-l md:border-ink-100 md:pl-6' : ''} ${i % 2 === 1 ? 'pl-4 border-l border-ink-100 md:pl-6' : ''}`}
               >
-                <h3 className="font-display text-lg font-bold text-ink-900 group-hover:text-brand-green transition-colors">
-                  {pillar.title}
-                </h3>
-                <p className="mt-2 text-sm text-ink-500 leading-relaxed">
-                  {pillar.desc}
-                </p>
-              </Link>
+                <dt className="text-ink-500">{term}</dt>
+                <dd className="font-semibold text-ink-900 mt-0.5">{value}</dd>
+              </div>
             ))}
-          </div>
+          </dl>
         </div>
       </section>
 
-      {/* AI Tools Highlight */}
-      <section className="bg-ink-900 section-padding">
-        <div className="container-wide">
-          <div className="grid lg:grid-cols-2 gap-12 items-center">
-            <div>
-              <p className="text-xs font-bold uppercase tracking-widest text-brand-green mb-3">
-                AI-Powered
-              </p>
-              <h2 className="font-display text-2xl md:text-3xl font-bold text-white">
-                Employer tools that work as hard as you do
-              </h2>
-              <p className="mt-4 text-ink-400 leading-relaxed">
-                BenSync Association&apos;s AI tools give employers instant access to HR guidance,
-                compliance analysis, policy reviews, and custom document
-                generation. Built specifically for businesses that don&apos;t have
-                a full HR department.
-              </p>
-              <div className="mt-6">
-                <Link
-                  href="/tools"
-                  className="inline-flex items-center justify-center px-6 py-3 text-sm font-semibold text-ink-900 bg-white rounded hover:bg-ink-100 transition-colors"
-                >
-                  Try AI Tools Free
-                </Link>
-              </div>
-            </div>
-            <div className="grid grid-cols-2 gap-4">
-              {[
-                { name: 'HR Advisor', desc: 'Ask any HR question', href: '/tools/advisor' },
-                { name: 'Compliance Checker', desc: 'Personalized checklist', href: '/tools/compliance-checker' },
-                { name: 'Policy Reviewer', desc: 'Review for legal risks', href: '/tools/policy-reviewer' },
-                { name: 'Document Generator', desc: 'Custom employer docs', href: '/tools/document-generator' },
-              ].map((tool) => (
-                <Link
-                  key={tool.name}
-                  href={tool.href}
-                  className="block bg-ink-800 border border-ink-700 rounded p-5 hover:border-ink-500 transition-colors group"
-                >
-                  <h3 className="text-sm font-semibold text-white group-hover:text-brand-accent transition-colors">
-                    {tool.name}
-                  </h3>
-                  <p className="text-xs text-ink-400 mt-1">{tool.desc}</p>
-                </Link>
-              ))}
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Why Join */}
+      {/* What we do */}
       <section className="section-padding">
-        <div className="container-wide">
-          <div className="grid lg:grid-cols-2 gap-12">
-            <div>
-              <h2 className="font-display text-2xl md:text-3xl font-bold text-ink-900">
-                Why employers join BenSync Association
-              </h2>
-              <p className="mt-3 text-ink-500 leading-relaxed">
-                Membership delivers immediate, practical value regardless of
-                your industry, location, or size.
-              </p>
-              <div className="mt-8 space-y-4">
-                {[
-                  'Compliance alerts and regulatory updates',
-                  'AI-powered HR advisor and compliance tools',
-                  'Policy templates, checklists, and employer guides',
-                  'Group purchasing and cost-saving programs',
-                  'Benefits and risk management programs',
-                  'Peer networking with employers nationwide',
-                ].map((item) => (
-                  <div key={item} className="flex items-start gap-3">
-                    <svg className="w-5 h-5 text-brand-green mt-0.5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
-                    </svg>
-                    <span className="text-ink-700">{item}</span>
-                  </div>
-                ))}
-              </div>
-              <div className="mt-8">
-                <Link href="/membership" className="btn-primary">
-                  Become a Member
-                </Link>
-              </div>
-            </div>
-            <div className="bg-ink-50 border border-ink-100 rounded p-8">
-              <h3 className="font-display text-xl font-bold text-ink-900 mb-6">
-                Resources for every employer need
-              </h3>
-              <div className="space-y-5">
-                {[
-                  { title: 'Resource Library', desc: 'Articles on HR, compliance, hiring, and operations', href: '/resources' },
-                  { title: 'Employer Tools', desc: 'Calculators, checklists, audit templates, and planning worksheets', href: '/employer-tools' },
-                  { title: 'Programs & Savings', desc: 'Group rates on insurance, supplies, technology, and services', href: '/programs-savings' },
-                  { title: 'Benefits Programs', desc: 'Health coverage, risk management, and supplemental benefits', href: '/benefits-programs' },
-                ].map((item) => (
-                  <Link key={item.title} href={item.href} className="block group">
-                    <h4 className="font-semibold text-ink-900 group-hover:text-brand-green transition-colors text-sm">
-                      {item.title}
-                    </h4>
-                    <p className="text-xs text-ink-500 mt-0.5">{item.desc}</p>
-                  </Link>
-                ))}
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Employer Briefings & Outlook */}
-      {recentBriefings.length > 0 && (
-        <section className="bg-ink-50 border-t border-ink-100 section-padding">
-          <div className="container-wide">
-            <div className="flex items-center justify-between mb-8">
-              <div>
-                <p className="text-xs font-bold uppercase tracking-widest text-brand-green mb-1">
-                  Institutional Research
-                </p>
-                <h2 className="font-display text-2xl font-bold text-ink-900">
-                  Employer Briefings & Outlook
-                </h2>
-              </div>
-              <div className="hidden sm:flex items-center gap-4">
-                <Link href="/briefings" className="text-sm font-semibold text-brand-green hover:text-brand-green-dark">
-                  All briefings &rarr;
-                </Link>
-                <Link href="/outlook" className="text-sm font-semibold text-ink-600 hover:text-ink-900">
-                  Outlook Dashboard
-                </Link>
-              </div>
-            </div>
-
-            <div className="grid lg:grid-cols-5 gap-8">
-              {/* Featured briefing */}
-              {latestBriefing && (
-                <div className="lg:col-span-3">
-                  <Link href={`/briefings/${latestBriefing.slug}`} className="block group">
-                    <p className="category-tag text-[10px] mb-2">
-                      {getTypeLabel(latestBriefing.type)}
-                    </p>
-                    <h3 className="font-display text-xl md:text-2xl font-bold text-ink-900 group-hover:text-brand-green transition-colors leading-snug">
-                      {latestBriefing.title}
-                    </h3>
-                    <p className="text-ink-500 mt-2 leading-relaxed">
-                      {latestBriefing.description}
-                    </p>
-                    <span className="text-sm font-semibold text-brand-green mt-3 inline-block">
-                      Read briefing &rarr;
-                    </span>
-                  </Link>
-                </div>
-              )}
-
-              {/* Supporting briefings */}
-              <div className="lg:col-span-2 lg:border-l lg:border-ink-200 lg:pl-8 space-y-4">
-                {recentBriefings
-                  .filter((b) => b.slug !== latestBriefing?.slug)
-                  .slice(0, 4)
-                  .map((b) => (
-                    <Link
-                      key={b.slug}
-                      href={`/briefings/${b.slug}`}
-                      className="block group"
-                    >
-                      <p className="text-[10px] font-bold uppercase tracking-widest text-ink-400">
-                        {getTypeLabel(b.type)}
-                      </p>
-                      <h4 className="text-sm font-semibold text-ink-900 group-hover:text-brand-green transition-colors leading-snug">
-                        {b.title}
-                      </h4>
-                    </Link>
-                  ))}
-              </div>
-            </div>
-
-            <div className="sm:hidden flex gap-4 mt-6">
-              <Link href="/briefings" className="text-sm font-semibold text-brand-green">
-                All briefings &rarr;
-              </Link>
-              <Link href="/outlook" className="text-sm font-semibold text-ink-600">
-                Outlook
-              </Link>
-            </div>
-          </div>
-        </section>
-      )}
-
-      {/* Employer News */}
-      {latestNews.length > 0 && (
-        <section className="border-t border-ink-100 section-padding">
-          <div className="container-wide">
-            <div className="flex items-center justify-between mb-8">
-              <h2 className="font-display text-2xl font-bold text-ink-900">
-                Employer News
-              </h2>
-              <Link href="/news" className="text-sm font-semibold text-brand-green hover:text-brand-green-dark">
-                All news &rarr;
-              </Link>
-            </div>
-            <div className="grid sm:grid-cols-2 lg:grid-cols-5 gap-6">
-              {latestNews.map((item) => (
-                <Link
-                  key={item.slug}
-                  href={`/news/${item.slug}`}
-                  className="block group"
-                >
-                  <p className="category-tag text-[10px] mb-1.5">{item.category}</p>
-                  <h3 className="text-sm font-semibold text-ink-900 group-hover:text-brand-green transition-colors leading-snug">
-                    {item.title}
-                  </h3>
-                </Link>
-              ))}
-            </div>
-          </div>
-        </section>
-      )}
-
-      {/* Recent Articles */}
-      <section className="border-t border-ink-100 section-padding">
-        <div className="container-wide">
-          <div className="flex items-center justify-between mb-8">
-            <h2 className="font-display text-2xl font-bold text-ink-900">
-              Latest from BenSync Association
+        <div className="container-wide grid lg:grid-cols-12 gap-10 lg:gap-16">
+          <div className="lg:col-span-4">
+            <h2 className="font-display text-2xl md:text-3xl font-bold text-ink-900 tracking-tight">
+              What membership covers
             </h2>
-            <Link href="/resources" className="text-sm font-semibold text-brand-green hover:text-brand-green-dark">
-              View all articles &rarr;
+            <p className="mt-4 text-ink-600 leading-relaxed">
+              Benefits sit at the center of what we do. Everything else, from
+              compliance to tools, exists to help members run those benefits well.
+            </p>
+            <Link href="/why-join" className="link-arrow mt-6 text-sm">
+              Why members join
             </Link>
           </div>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
-            {recent.map((article) => (
-              <Link
-                key={article.slug}
-                href={`/resources/${article.slug}`}
-                className="block group"
-              >
-                <p className="category-tag text-[10px] mb-1.5">{article.category}</p>
-                <h3 className="font-display text-base font-bold text-ink-900 group-hover:text-brand-green transition-colors leading-snug">
-                  {article.title}
+          <div className="lg:col-span-8 grid sm:grid-cols-2 gap-x-10">
+            {offerings.map((item) => (
+              <Link key={item.title} href={item.href} className="group block border-t border-ink-200 pt-5 pb-8">
+                <h3 className="font-display text-lg font-bold text-ink-900 group-hover:text-brand-green transition-colors">
+                  {item.title}
                 </h3>
-                <p className="text-sm text-ink-500 mt-2 line-clamp-2 leading-relaxed">
-                  {article.description}
-                </p>
+                <p className="mt-2 text-sm text-ink-600 leading-relaxed">{item.desc}</p>
+                <span className="link-arrow mt-4 text-sm">{item.cta}</span>
               </Link>
             ))}
           </div>
         </div>
       </section>
 
-      {/* Stats */}
-      <section className="bg-ink-50 border-t border-ink-100">
-        <div className="container-wide py-12">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
-            <div>
-              <p className="text-3xl font-display font-bold text-ink-900">2013</p>
-              <p className="text-xs text-ink-500 mt-1 uppercase tracking-wide">Established</p>
+      {/* Who joins */}
+      <section className="bg-ink-50 border-y border-ink-100 section-padding">
+        <div className="container-wide">
+          <h2 className="font-display text-2xl md:text-3xl font-bold text-ink-900 tracking-tight max-w-2xl">
+            Built for the people who run benefits
+          </h2>
+          <div className="mt-10 grid md:grid-cols-2 gap-6">
+            {audiences.map((a) => (
+              <div key={a.title} className="bg-white border border-ink-200 p-7 md:p-8">
+                <h3 className="font-display text-xl font-bold text-ink-900">{a.title}</h3>
+                <p className="mt-2 text-sm text-ink-500">{a.intro}</p>
+                <ul className="mt-6 space-y-3">
+                  {a.points.map((pt) => (
+                    <li key={pt} className="flex gap-3 text-ink-800">
+                      <span aria-hidden className="mt-[0.6rem] h-px w-4 shrink-0 bg-brand-green" />
+                      <span>{pt}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+          <div className="mt-10 flex flex-col sm:flex-row sm:items-center gap-4 sm:gap-7">
+            <Link href="/membership" className="btn-primary">
+              Become a member
+            </Link>
+            <Link href="/contact" className="link-arrow">
+              Talk with our team
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* Latest articles + topics */}
+      <section className="section-padding">
+        <div className="container-wide grid lg:grid-cols-12 gap-12 lg:gap-16">
+          <div className="lg:col-span-8">
+            <div className="flex items-baseline justify-between border-b-2 border-ink-900 pb-3 mb-8">
+              <h2 className="font-display text-xl font-bold text-ink-900">Latest guidance</h2>
+              <Link href="/resources" className="link-arrow text-sm">All articles</Link>
             </div>
-            <div>
-              <p className="text-3xl font-display font-bold text-ink-900">50</p>
-              <p className="text-xs text-ink-500 mt-1 uppercase tracking-wide">States Served</p>
+            <div className="grid sm:grid-cols-2 gap-x-10 gap-y-9">
+              {recent.map((article) => (
+                <Link key={article.slug} href={`/resources/${article.slug}`} className="group block">
+                  <p className="text-xs font-semibold text-brand-green">{article.category}</p>
+                  <h3 className="mt-1.5 font-display text-base font-bold text-ink-900 group-hover:text-brand-green transition-colors leading-snug">
+                    {article.title}
+                  </h3>
+                  <p className="text-sm text-ink-600 mt-2 line-clamp-2 leading-relaxed">{article.description}</p>
+                </Link>
+              ))}
             </div>
-            <div>
-              <p className="text-3xl font-display font-bold text-ink-900">2-500</p>
-              <p className="text-xs text-ink-500 mt-1 uppercase tracking-wide">Employees Per Member</p>
+          </div>
+
+          <aside className="lg:col-span-4">
+            <div className="border-b-2 border-ink-900 pb-3 mb-2">
+              <h2 className="font-display text-xl font-bold text-ink-900">Browse by topic</h2>
             </div>
-            <div>
-              <p className="text-3xl font-display font-bold text-ink-900">All</p>
-              <p className="text-xs text-ink-500 mt-1 uppercase tracking-wide">Industries Served</p>
+            <ul className="divide-y divide-ink-100">
+              {topicList.map((t) => (
+                <li key={t.category}>
+                  <Link
+                    href={`/resources#${anchorFor(t.category)}`}
+                    className="group flex items-center justify-between py-3 text-ink-800 hover:text-brand-green transition-colors"
+                  >
+                    <span className={t.category === 'Benefits' ? 'font-semibold' : ''}>{t.category}</span>
+                    <span className="text-xs text-ink-400 tabular-nums">{t.count}</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </aside>
+        </div>
+      </section>
+
+      {/* News + member tools */}
+      <section className="border-t border-ink-100 section-padding">
+        <div className="container-wide grid lg:grid-cols-12 gap-12 lg:gap-16">
+          {latestNews.length > 0 && (
+            <div className="lg:col-span-5">
+              <div className="flex items-baseline justify-between border-b-2 border-ink-900 pb-3">
+                <h2 className="font-display text-xl font-bold text-ink-900">Employer news</h2>
+                <Link href="/news" className="link-arrow text-sm">All news</Link>
+              </div>
+              <ul className="divide-y divide-ink-100">
+                {latestNews.map((item) => (
+                  <li key={item.slug}>
+                    <Link href={`/news/${item.slug}`} className="group block py-4">
+                      <p className="text-xs text-ink-500">
+                        {item.category}
+                        {formatDate(item.date) && <> &middot; {formatDate(item.date)}</>}
+                      </p>
+                      <h3 className="mt-1 text-sm font-semibold text-ink-900 group-hover:text-brand-green transition-colors leading-snug">
+                        {item.title}
+                      </h3>
+                    </Link>
+                  </li>
+                ))}
+              </ul>
             </div>
+          )}
+
+          <div className={latestNews.length > 0 ? 'lg:col-span-7' : 'lg:col-span-12'}>
+            <div className="flex items-baseline justify-between border-b-2 border-ink-900 pb-3">
+              <h2 className="font-display text-xl font-bold text-ink-900">Member tools</h2>
+              <Link href="/tools" className="link-arrow text-sm">Try a tool free</Link>
+            </div>
+            <ul className="grid sm:grid-cols-2 gap-x-10">
+              {tools.map((tool) => (
+                <li key={tool.name} className="border-b border-ink-100">
+                  <Link href={tool.href} className="group block py-5">
+                    <h3 className="text-sm font-semibold text-ink-900 group-hover:text-brand-green transition-colors">
+                      {tool.name}
+                    </h3>
+                    <p className="text-sm text-ink-600 mt-1 leading-relaxed">{tool.desc}</p>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+            <p className="mt-5 text-xs text-ink-500 leading-relaxed max-w-lg">
+              Tools provide general guidance, not legal advice. Try them free;
+              members get unlimited access.
+            </p>
           </div>
         </div>
       </section>
