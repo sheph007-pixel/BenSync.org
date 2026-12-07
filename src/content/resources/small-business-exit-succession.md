@@ -4,7 +4,7 @@ description: "How small business owners can prepare for ownership transitions by
 category: "Small Business"
 date: "2019-06-10"
 tags: ["succession planning", "small business", "leadership transition", "business continuity"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## Why Small Businesses Need Transition Plans

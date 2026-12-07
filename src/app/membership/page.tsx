@@ -7,7 +7,7 @@ import MembershipForm from '@/components/MembershipForm';
 export const metadata: Metadata = {
   title: 'Membership',
   description:
-    'AEA membership gives employers access to compliance guidance, HR resources, employer tools, and cost-saving programs.',
+    'BenSync Association membership gives employers access to compliance guidance, HR resources, employer tools, and cost-saving programs.',
 };
 
 export default function MembershipPage() {
@@ -28,7 +28,7 @@ export default function MembershipPage() {
                 Become a member
               </h2>
               <p className="text-ink-500 mb-6">
-                Complete the form below and we will be in touch to discuss how AEA
+                Complete the form below and we will be in touch to discuss how BenSync Association
                 can support your organization.
               </p>
               <MembershipForm />
@@ -37,7 +37,7 @@ export default function MembershipPage() {
             {/* Info sidebar */}
             <div>
               <h2 className="text-xl font-bold text-ink-900 mb-6">
-                Why employers join AEA
+                Why employers join BenSync Association
               </h2>
               <div className="space-y-6">
                 {[
@@ -63,7 +63,7 @@ export default function MembershipPage() {
                   },
                 ].map((item) => (
                   <div key={item.title} className="flex gap-4">
-                    <svg className="w-5 h-5 text-brand-red mt-0.5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <svg className="w-5 h-5 text-brand-green mt-0.5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
                     </svg>
                     <div>
@@ -75,9 +75,9 @@ export default function MembershipPage() {
               </div>
 
               <div className="mt-8 bg-ink-900 rounded p-6 text-white">
-                <h3 className="font-semibold mb-2">Not sure if AEA is right for you?</h3>
+                <h3 className="font-semibold mb-2">Not sure if BenSync Association is right for you?</h3>
                 <p className="text-sm text-ink-400 leading-relaxed mb-3">
-                  We are happy to answer any questions about membership and how AEA
+                  We are happy to answer any questions about membership and how BenSync Association
                   supports employers of all sizes.
                 </p>
                 <Link

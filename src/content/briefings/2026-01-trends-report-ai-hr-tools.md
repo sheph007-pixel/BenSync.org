@@ -4,7 +4,7 @@ description: "An analysis of how small and mid-sized employers are adopting AI-d
 type: "trends-report"
 date: "2026-01-12"
 month: "2026-01"
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 tags: ["trends-report", "AI", "HR-technology", "compliance", "small-business", "2026"]
 ---
 
@@ -64,4 +64,4 @@ AI in HR is not a passing trend. It is becoming a standard component of how empl
 
 ---
 
-*This briefing is prepared by the AEA Editorial Team based on publicly available regulatory guidance, employment law developments, and employer-reported trends. Individual data from AEA members is never disclosed. All analysis reflects general observations and should not be treated as legal advice. Consult qualified counsel for guidance on specific situations.*
+*This briefing is prepared by the BenSync Association Editorial Team based on publicly available regulatory guidance, employment law developments, and employer-reported trends. Individual data from BenSync Association members is never disclosed. All analysis reflects general observations and should not be treated as legal advice. Consult qualified counsel for guidance on specific situations.*

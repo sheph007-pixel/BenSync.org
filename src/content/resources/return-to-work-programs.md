@@ -4,7 +4,7 @@ description: "How to design and implement a return-to-work program that reduces 
 category: "HR Management"
 date: "2017-01-25"
 tags: ["workers compensation", "return to work", "light duty", "disability management"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## Why Return-to-Work Programs Matter

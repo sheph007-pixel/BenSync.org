@@ -4,7 +4,7 @@ description: "Key Pennsylvania employment law requirements including wage paymen
 category: "Compliance"
 date: "2026-01-15"
 tags: ["pennsylvania", "employment law", "wages", "compliance"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## Pennsylvania Employment Law Overview

@@ -4,7 +4,7 @@ description: "Best practices for employers who hire seasonal workers, from recru
 category: "Operations"
 date: "2026-01-15"
 tags: ["seasonal employees", "hiring", "operations", "compliance"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 Seasonal employment is common in industries such as retail, hospitality, agriculture, tourism, and landscaping. While seasonal workers fill critical short-term needs, they are subject to the same employment laws as permanent employees. Effective management of seasonal staff requires planning, compliance awareness, and good practices.

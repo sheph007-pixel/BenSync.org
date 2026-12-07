@@ -4,7 +4,7 @@ description: "How to evaluate, select, and implement HR technology solutions tha
 category: "Technology"
 date: "2017-12-05"
 tags: ["HR technology", "HRIS", "payroll systems", "software selection"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## When It Is Time to Upgrade

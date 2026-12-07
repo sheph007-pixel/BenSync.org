@@ -4,7 +4,7 @@ description: "Practical strategies for maintaining employee handbooks that compl
 category: "HR Management"
 date: "2025-01-28"
 tags: ["employee handbook", "multi-state", "compliance", "policy", "HR"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## The Multi-State Handbook Challenge

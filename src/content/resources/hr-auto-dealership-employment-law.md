@@ -4,7 +4,7 @@ description: "Industry-specific employment law considerations for automobile dea
 category: "Compliance"
 date: "2026-01-15"
 tags: ["auto dealership", "sales", "commissions", "FLSA"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## FLSA Auto Dealership Exemptions

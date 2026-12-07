@@ -4,7 +4,7 @@ description: "How expanding cannabis legalization affects employer drug testing 
 category: "HR Management"
 date: "2022-10-25"
 tags: ["marijuana", "drug testing", "workplace policy", "legalization", "HR"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 As more states legalize recreational and medical marijuana, employers face increasing complexity in maintaining workplace drug policies. The patchwork of state laws, the disconnect between federal and state legal status, and evolving employee protections require employers to regularly review and update their approach.

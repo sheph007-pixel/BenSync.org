@@ -4,7 +4,7 @@ description: "A step-by-step guide for employers on responding to an EEOC charge
 category: "Compliance"
 date: "2026-01-15"
 tags: ["EEOC", "discrimination charge", "compliance", "employment law"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 Receiving a charge of discrimination from the Equal Employment Opportunity Commission can be alarming, but it does not mean you have been found guilty of anything. A charge is an allegation that triggers an investigation process. How you respond can significantly affect the outcome. Prompt, thorough, and strategic action is essential.

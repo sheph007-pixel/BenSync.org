@@ -4,7 +4,7 @@ description: "Practical tips for crafting job postings that appeal to qualified 
 category: "Hiring"
 date: "2019-01-14"
 tags: ["job descriptions", "recruiting", "hiring", "talent acquisition"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## The Job Description as a Marketing Tool

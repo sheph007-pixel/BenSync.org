@@ -4,7 +4,7 @@ description: "A practical framework for handling employee leave requests that co
 category: "HR Management"
 date: "2016-10-03"
 tags: ["FMLA", "ADA", "leave management", "compliance"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## The Complexity of Leave Management

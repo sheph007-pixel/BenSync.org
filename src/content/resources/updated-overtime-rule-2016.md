@@ -4,7 +4,7 @@ description: "Guidance on the Department of Labor's changes to FLSA overtime exe
 category: "Compliance"
 date: "2016-02-10"
 tags: ["FLSA", "overtime", "DOL", "salary threshold"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## The Changing Overtime Landscape

@@ -4,7 +4,7 @@ description: "OSHA requirements and best practices for maintaining safe warehous
 category: "Safety"
 date: "2026-01-15"
 tags: ["warehouse", "safety", "OSHA", "operations"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## Warehouse Safety Overview

@@ -4,7 +4,7 @@ description: "February 2026 employer briefing covering ACA 1095-C distribution, 
 type: "monthly-briefing"
 date: "2026-02-03"
 month: "2026-02"
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 tags: ["monthly-briefing", "ACA", "OSHA", "paid-leave", "non-compete", "February-2026"]
 ---
 
@@ -47,7 +47,7 @@ Employers should be particularly attentive to:
 - **Interaction with employer-provided leave.** Many state programs may allow employers to apply for private plan exemptions if their employer-provided leave benefits meet or exceed the state program's standards. Employers with robust leave policies should evaluate whether applying for an exemption is advantageous.
 - **Multi-state complexity.** Employers with employees in multiple states must navigate differing eligibility criteria, benefit amounts, leave durations, and contribution structures. There is no federal standard that harmonizes these programs. Requirements vary by state.
 
-AEA will publish a detailed Compliance Alert on state paid leave program developments later this month.
+BenSync Association will publish a detailed Compliance Alert on state paid leave program developments later this month.
 
 ## The Non-Compete Landscape in 2026
 
@@ -64,8 +64,8 @@ Employers relying on non-compete agreements should:
 
 ## Looking Ahead to March
 
-March may bring ACA electronic filing deadlines, EEO-1 reporting preparation, and the beginning of spring hiring season for many employers. State legislatures will generally be in session across the country, and new employment-related bills may be moving through committees. AEA will continue to track these developments and publish timely guidance for employers. Employers should verify all applicable deadlines with the relevant agencies.
+March may bring ACA electronic filing deadlines, EEO-1 reporting preparation, and the beginning of spring hiring season for many employers. State legislatures will generally be in session across the country, and new employment-related bills may be moving through committees. BenSync Association will continue to track these developments and publish timely guidance for employers. Employers should verify all applicable deadlines with the relevant agencies.
 
 ---
 
-*This briefing is prepared by the AEA Editorial Team based on publicly available regulatory guidance, employment law developments, and employer-reported trends. Individual data from AEA members is never disclosed. All analysis reflects general observations and should not be treated as legal advice. Consult qualified counsel for guidance on specific situations.*
+*This briefing is prepared by the BenSync Association Editorial Team based on publicly available regulatory guidance, employment law developments, and employer-reported trends. Individual data from BenSync Association members is never disclosed. All analysis reflects general observations and should not be treated as legal advice. Consult qualified counsel for guidance on specific situations.*

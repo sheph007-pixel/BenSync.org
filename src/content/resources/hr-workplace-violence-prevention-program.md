@@ -4,7 +4,7 @@ description: "How employers can develop and implement effective workplace violen
 category: "Safety"
 date: "2026-01-15"
 tags: ["workplace violence", "safety", "prevention", "California"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## The Growing Focus on Workplace Violence Prevention

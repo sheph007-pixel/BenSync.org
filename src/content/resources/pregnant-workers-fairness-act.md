@@ -4,7 +4,7 @@ description: "What employers need to know about the Pregnant Workers Fairness Ac
 category: "Compliance"
 date: "2023-07-28"
 tags: ["PWFA", "pregnancy", "accommodation", "compliance", "federal law"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## A New Federal Mandate

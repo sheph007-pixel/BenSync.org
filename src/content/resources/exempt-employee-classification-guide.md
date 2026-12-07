@@ -4,7 +4,7 @@ description: "A detailed guide to the FLSA duties tests for white-collar overtim
 category: "Compliance"
 date: "2025-01-22"
 tags: ["FLSA", "exempt classification", "overtime", "duties test", "compliance"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## The Duties Test Is Where Classification Goes Wrong

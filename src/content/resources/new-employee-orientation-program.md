@@ -4,7 +4,7 @@ description: "How to design and implement an effective orientation program that 
 category: "Hiring"
 date: "2026-01-15"
 tags: ["onboarding", "orientation", "new hires", "employee engagement"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 A well-structured orientation program reduces early turnover, accelerates productivity, and creates a positive first impression that shapes the entire employment relationship. Research consistently shows that employees who experience a strong onboarding process are significantly more likely to remain with the organization long-term.

@@ -4,7 +4,7 @@ description: "Understanding what prompts federal and state classification audits
 category: "Compliance"
 date: "2018-03-07"
 tags: ["classification", "audits", "independent contractors", "IRS", "DOL"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## What Classification Audits Examine

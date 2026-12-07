@@ -4,7 +4,7 @@ description: "Essential information for employers on New York's Paid Family Leav
 category: "Compliance"
 date: "2026-01-15"
 tags: ["new york", "paid family leave", "benefits", "compliance"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## Understanding New York Paid Family Leave

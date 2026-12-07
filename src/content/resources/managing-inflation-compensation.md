@@ -4,7 +4,7 @@ description: "Practical strategies for adjusting compensation practices when inf
 category: "Benefits"
 date: "2022-03-22"
 tags: ["inflation", "compensation", "salary", "cost of living", "total rewards"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 When inflation runs well above historical norms, employees feel the pinch in their daily lives and look to their employers for relief. Traditional annual raise budgets of 3-4% fall short when the cost of living increases by 7-9%. Employers must balance legitimate employee expectations with business financial realities.

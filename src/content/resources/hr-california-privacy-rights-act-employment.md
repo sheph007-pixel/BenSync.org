@@ -4,7 +4,7 @@ description: "How the California Privacy Rights Act affects employer handling of
 category: "Technology"
 date: "2026-01-15"
 tags: ["california", "CPRA", "data privacy", "employment"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## CPRA Employment Data Provisions

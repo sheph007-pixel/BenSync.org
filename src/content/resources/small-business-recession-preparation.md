@@ -4,7 +4,7 @@ description: "Practical steps small employers can take to build financial resili
 category: "Small Business"
 date: "2022-12-05"
 tags: ["recession", "small business", "financial planning", "workforce", "cost management"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 Economic uncertainty creates anxiety for small business owners, but proactive preparation significantly reduces the impact of a downturn. The employers who survive and even thrive during recessions are those who plan ahead, manage costs intelligently, and retain their core team.

@@ -5,7 +5,7 @@ import ContactForm from '@/components/ContactForm';
 export const metadata: Metadata = {
   title: 'Contact Us',
   description:
-    'Get in touch with the American Employers Alliance. Complete our contact form and we will respond within one business day.',
+    'Get in touch with the BenSync Association. Complete our contact form and we will respond within one business day.',
 };
 
 export default function ContactPage() {

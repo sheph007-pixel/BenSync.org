@@ -4,7 +4,7 @@ description: "A guide for restaurant employers on lawful tip pooling arrangement
 category: "Compliance"
 date: "2026-01-15"
 tags: ["restaurants", "tip pooling", "FLSA", "wages"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## Federal Tip Pooling Rules Under the FLSA

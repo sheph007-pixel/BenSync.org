@@ -4,7 +4,7 @@ description: "A step-by-step guide to implementing direct deposit payroll for sm
 category: "Small Business"
 date: "2026-01-15"
 tags: ["payroll", "direct deposit", "small business", "operations"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 Direct deposit is the most common method of paying employees in the United States, and for good reason. It reduces administrative costs, eliminates lost or stolen checks, and gives employees faster access to their wages. Setting it up is straightforward, even for the smallest employers.

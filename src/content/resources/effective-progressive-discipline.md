@@ -4,7 +4,7 @@ description: "How to design and apply a progressive discipline system that is fa
 category: "HR Management"
 date: "2016-08-15"
 tags: ["discipline", "HR management", "documentation", "employment law"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## What Progressive Discipline Means

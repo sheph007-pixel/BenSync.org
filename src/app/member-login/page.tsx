@@ -39,7 +39,7 @@ export default function MemberLoginPage() {
             Member Login
           </h1>
           <p className="mt-3 text-ink-500 max-w-xl">
-            Enter your AEA member code to unlock members-only employer tools.
+            Enter your BenSync Association member code to unlock members-only employer tools.
           </p>
         </div>
       </section>
@@ -80,8 +80,8 @@ export default function MemberLoginPage() {
             <p className="text-sm text-ink-500 mb-3">
               Not a member yet?
             </p>
-            <Link href="/membership" className="text-sm font-semibold text-brand-red hover:text-brand-red-dark">
-              Learn about AEA membership &rarr;
+            <Link href="/membership" className="text-sm font-semibold text-brand-green hover:text-brand-green-dark">
+              Learn about BenSync Association membership &rarr;
             </Link>
           </div>
         </div>

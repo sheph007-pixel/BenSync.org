@@ -4,7 +4,7 @@ description: "An updated overview of AI-related compliance obligations for emplo
 category: "Technology"
 date: "Current Year-02-10"
 tags: ["AI", "compliance", "regulation", "Current Year", "technology policy"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 featured: false
 ---
 

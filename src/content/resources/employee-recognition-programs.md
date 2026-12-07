@@ -4,7 +4,7 @@ description: "How to build a recognition program that meaningfully reinforces de
 category: "Workplace Culture"
 date: "2017-05-22"
 tags: ["employee recognition", "engagement", "retention", "workplace culture"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## Why Recognition Matters

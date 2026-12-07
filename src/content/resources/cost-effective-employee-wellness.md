@@ -4,7 +4,7 @@ description: "Practical wellness program ideas that improve employee health and 
 category: "Benefits"
 date: "2024-08-05"
 tags: ["wellness", "benefits", "small business", "employee health", "engagement"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## Wellness Without the Big Budget

@@ -4,7 +4,7 @@ description: "How to design, administer, and act on employee engagement surveys 
 category: "Workplace Culture"
 date: "2024-01-10"
 tags: ["engagement", "surveys", "workplace culture", "retention", "employee feedback"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## The Problem with Most Engagement Surveys

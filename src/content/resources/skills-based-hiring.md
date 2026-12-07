@@ -4,7 +4,7 @@ description: "How employers can implement skills-based hiring practices that exp
 category: "Hiring"
 date: "2024-03-05"
 tags: ["skills-based hiring", "degree requirements", "talent acquisition", "hiring practices"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## The Shift Away from Degrees

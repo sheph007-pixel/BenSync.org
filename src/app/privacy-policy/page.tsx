@@ -3,7 +3,7 @@ import PageHero from '@/components/PageHero';
 
 export const metadata: Metadata = {
   title: 'Privacy Policy',
-  description: 'Privacy policy for the American Employers Alliance website and services.',
+  description: 'Privacy policy for the BenSync Association website and services.',
 };
 
 export default function PrivacyPolicyPage() {
@@ -17,7 +17,7 @@ export default function PrivacyPolicyPage() {
             <strong>Effective Date:</strong> January 1, 2024
           </p>
           <p>
-            The American Employers Alliance (&quot;AEA,&quot; &quot;we,&quot; &quot;our,&quot; or &quot;us&quot;) is
+            BenSync Association (&quot;we,&quot; &quot;our,&quot; or &quot;us&quot;) is
             committed to protecting the privacy of our members, website visitors,
             and users. This Privacy Policy explains how we collect, use, and
             protect your information.
@@ -105,7 +105,7 @@ export default function PrivacyPolicyPage() {
             through our <a href="/contact">contact page</a>.
           </p>
           <p>
-            American Employers Alliance<br />
+            BenSync Association<br />
             159 Bank Street, Fourth Floor<br />
             Burlington, VT 05401
           </p>

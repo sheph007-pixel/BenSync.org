@@ -4,7 +4,7 @@ description: "A month-by-month guide to critical compliance deadlines and requir
 category: "Compliance"
 date: "Current Year-01-02"
 tags: ["compliance", "deadlines", "Current Year", "calendar", "federal requirements"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## Staying Ahead of Deadlines

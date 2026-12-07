@@ -4,7 +4,7 @@ description: "A comprehensive roundup of state and local minimum wage changes ef
 category: "Compliance"
 date: "Current Year-01-08"
 tags: ["minimum wage", "state law", "compliance", "Current Year", "payroll"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 featured: false
 ---
 

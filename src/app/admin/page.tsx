@@ -292,7 +292,7 @@ export default function AdminPage() {
                     <div key={t.issue_type} className="flex items-center gap-3">
                       <span className="text-sm text-ink-700 w-40">{t.issue_type}</span>
                       <div className="flex-1 bg-ink-100 rounded-full h-4">
-                        <div className="bg-brand-red rounded-full h-4" style={{ width: `${Math.min(100, (parseInt(t.count) / stats.totalCases) * 100)}%` }} />
+                        <div className="bg-brand-green rounded-full h-4" style={{ width: `${Math.min(100, (parseInt(t.count) / stats.totalCases) * 100)}%` }} />
                       </div>
                       <span className="text-xs text-ink-500 w-8">{t.count}</span>
                     </div>

@@ -4,7 +4,7 @@ description: "Understanding nexus, withholding, and registration obligations whe
 category: "Operations"
 date: "2023-02-08"
 tags: ["remote work", "tax", "nexus", "multi-state", "payroll"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## Remote Work Created Tax Complexity

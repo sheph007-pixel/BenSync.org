@@ -4,7 +4,7 @@ description: "Why anti-harassment training alone is insufficient and what employ
 category: "Workplace Culture"
 date: "2018-11-22"
 tags: ["harassment prevention", "workplace culture", "compliance", "leadership"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## Training Is Necessary But Not Sufficient

@@ -4,7 +4,7 @@ description: "An introduction to federal and state payroll tax obligations for b
 category: "Small Business"
 date: "2026-01-15"
 tags: ["payroll taxes", "small business", "IRS", "new employer"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 Hiring your first employee is an exciting milestone, but it comes with significant payroll tax responsibilities. Failing to withhold, deposit, and report payroll taxes correctly can result in substantial IRS penalties. Understanding the basics is essential for every new employer.

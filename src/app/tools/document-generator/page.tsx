@@ -38,7 +38,7 @@ export default function DocumentGeneratorPage() {
     <>
       <section className="border-b border-ink-100">
         <div className="container-wide py-10">
-          <Link href="/tools" className="category-tag hover:text-brand-red-dark transition-colors">
+          <Link href="/tools" className="category-tag hover:text-brand-green-dark transition-colors">
             AI Tools
           </Link>
           <h1 className="font-serif text-3xl md:text-4.5xl font-bold text-ink-900 mt-2">
@@ -130,7 +130,7 @@ export default function DocumentGeneratorPage() {
                   <div className="mt-6 pt-4 border-t border-ink-100">
                     <button
                       onClick={() => navigator.clipboard.writeText(result)}
-                      className="text-sm font-semibold text-brand-red hover:text-brand-red-dark"
+                      className="text-sm font-semibold text-brand-green hover:text-brand-green-dark"
                     >
                       Copy to clipboard
                     </button>

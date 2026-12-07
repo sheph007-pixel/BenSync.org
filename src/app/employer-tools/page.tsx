@@ -103,7 +103,7 @@ export default function EmployerToolsPage() {
             Tools built for real employer needs
           </h2>
           <p className="text-ink-500 leading-relaxed mb-6">
-            Every tool in the AEA library is designed based on the actual questions,
+            Every tool in the BenSync Association library is designed based on the actual questions,
             challenges, and processes that employers deal with every day. No filler,
             no theory - just practical resources you can use immediately.
           </p>

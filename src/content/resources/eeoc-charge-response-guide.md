@@ -4,7 +4,7 @@ description: "Step-by-step guidance for employers on handling an EEOC charge, fr
 category: "Compliance"
 date: "2015-05-12"
 tags: ["EEOC", "discrimination", "compliance", "employment law"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## Receiving the Charge

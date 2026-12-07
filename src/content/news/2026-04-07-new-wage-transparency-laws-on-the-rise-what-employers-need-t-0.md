@@ -3,7 +3,7 @@ title: "New Wage Transparency Laws on the Rise: What Employers Need to Know"
 description: "As wage transparency laws gain traction, employers must adapt their practices to comply and foster equitable workplaces."
 category: "Employment Law"
 date: "2026-04-07"
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## Understanding the Shift Toward Wage Transparency

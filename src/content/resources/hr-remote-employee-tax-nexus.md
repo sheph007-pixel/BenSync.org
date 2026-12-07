@@ -4,7 +4,7 @@ description: "Understanding how remote employees create state tax obligations fo
 category: "Operations"
 date: "2026-01-15"
 tags: ["remote work", "tax nexus", "multistate", "payroll"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## How Remote Employees Create State Tax Nexus

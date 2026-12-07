@@ -4,7 +4,7 @@ description: "A comprehensive overview of employment law and compliance developm
 type: "monthly-briefing"
 date: "2026-01-05"
 month: "2026-01"
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 tags: ["monthly-briefing", "minimum-wage", "ACA", "federal-contractors", "AI-policy", "Q1-2026"]
 ---
 
@@ -64,8 +64,8 @@ Employers adopting AI tools in 2026 should consider the following steps:
 
 ## Looking Ahead
 
-January sets the tone for the compliance year. Employers who invest time now in reviewing wage rates, updating policies, preparing ACA filings, and assessing AI tool usage will generally be better positioned to navigate the months ahead. AEA will continue to publish timely alerts and analysis as new developments emerge throughout Q1 2026.
+January sets the tone for the compliance year. Employers who invest time now in reviewing wage rates, updating policies, preparing ACA filings, and assessing AI tool usage will generally be better positioned to navigate the months ahead. BenSync Association will continue to publish timely alerts and analysis as new developments emerge throughout Q1 2026.
 
 ---
 
-*This briefing is prepared by the AEA Editorial Team based on publicly available regulatory guidance, employment law developments, and employer-reported trends. Individual data from AEA members is never disclosed. All analysis reflects general observations and should not be treated as legal advice. Consult qualified counsel for guidance on specific situations.*
+*This briefing is prepared by the BenSync Association Editorial Team based on publicly available regulatory guidance, employment law developments, and employer-reported trends. Individual data from BenSync Association members is never disclosed. All analysis reflects general observations and should not be treated as legal advice. Consult qualified counsel for guidance on specific situations.*

@@ -53,7 +53,7 @@ export default function AdvisorPage() {
         <div className="container-wide py-10">
           <div className="flex items-start justify-between">
             <div>
-              <Link href="/tools" className="category-tag hover:text-brand-red-dark transition-colors">AI Tools</Link>
+              <Link href="/tools" className="category-tag hover:text-brand-green-dark transition-colors">AI Tools</Link>
               <h1 className="font-serif text-3xl md:text-4.5xl font-bold text-ink-900 mt-2">HR & Compliance Advisor</h1>
               <p className="mt-3 text-ink-500 max-w-2xl">Ask any HR or employment law question and get instant, practical guidance powered by AI.</p>
             </div>
@@ -72,7 +72,7 @@ export default function AdvisorPage() {
           {isGated ? (
             <div className="bg-ink-50 border border-ink-100 rounded p-8 text-center">
               <h3 className="font-serif text-xl font-bold text-ink-900 mb-3">Free questions used</h3>
-              <p className="text-ink-500 mb-6">Log in with your member code for unlimited access to the HR Advisor and all AEA tools.</p>
+              <p className="text-ink-500 mb-6">Log in with your member code for unlimited access to the HR Advisor and all BenSync Association tools.</p>
               <div className="flex gap-3 justify-center">
                 <Link href="/member-login" className="btn-primary">Member Login</Link>
                 <Link href="/membership" className="btn-secondary">Learn About Membership</Link>
@@ -94,13 +94,13 @@ export default function AdvisorPage() {
                 )}
                 {messages.map((msg, i) => (
                   <div key={i} className={`mb-6 ${msg.role === 'user' ? 'text-right' : ''}`}>
-                    <p className="text-xs font-bold uppercase tracking-widest text-ink-400 mb-1">{msg.role === 'user' ? 'You' : 'AEA Advisor'}</p>
+                    <p className="text-xs font-bold uppercase tracking-widest text-ink-400 mb-1">{msg.role === 'user' ? 'You' : 'BenSync Association Advisor'}</p>
                     <div className={`inline-block text-left max-w-[90%] text-sm leading-relaxed whitespace-pre-wrap ${msg.role === 'user' ? 'bg-ink-900 text-white p-4 rounded' : 'bg-ink-50 text-ink-700 p-4 rounded'}`}>{msg.content}</div>
                   </div>
                 ))}
                 {loading && (
                   <div className="mb-6">
-                    <p className="text-xs font-bold uppercase tracking-widest text-ink-400 mb-1">AEA Advisor</p>
+                    <p className="text-xs font-bold uppercase tracking-widest text-ink-400 mb-1">BenSync Association Advisor</p>
                     <div className="inline-block bg-ink-50 text-ink-400 p-4 rounded text-sm">Analyzing your question...</div>
                   </div>
                 )}

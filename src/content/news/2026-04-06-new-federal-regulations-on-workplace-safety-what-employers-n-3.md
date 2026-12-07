@@ -3,7 +3,7 @@ title: "New Federal Regulations on Workplace Safety: What Employers Need to Know
 description: "Employers must prepare for upcoming federal regulations aimed at enhancing workplace safety standards."
 category: "Business Operations"
 date: "2026-04-06"
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## Understanding Evolving Federal Safety Regulations

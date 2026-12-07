@@ -4,7 +4,7 @@ description: "Common payroll errors that lead to penalties, lawsuits, and back-w
 category: "Operations"
 date: "2025-03-05"
 tags: ["payroll", "compliance", "wage and hour", "mistakes", "best practices"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## Payroll Errors Are Expensive

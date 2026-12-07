@@ -7,7 +7,7 @@ import CTASection from '@/components/CTASection';
 export const metadata: Metadata = {
   title: 'Programs & Savings',
   description:
-    'AEA group purchasing programs help members reduce costs on insurance, supplies, technology, and professional services.',
+    'BenSync Association group purchasing programs help members reduce costs on insurance, supplies, technology, and professional services.',
 };
 
 const programs = [
@@ -92,7 +92,7 @@ export default function ProgramsSavingsPage() {
         <div className="container-wide">
           <SectionHeading
             title="Group purchasing programs for members"
-            description="AEA negotiates preferred rates and programs on behalf of our members. These programs are available at no additional cost beyond membership."
+            description="BenSync Association negotiates preferred rates and programs on behalf of our members. These programs are available at no additional cost beyond membership."
             centered
           />
 
@@ -109,7 +109,7 @@ export default function ProgramsSavingsPage() {
                   {program.features.map((feature) => (
                     <li key={feature} className="flex items-start gap-2 text-sm text-ink-700">
                       <svg
-                        className="w-4 h-4 text-brand-red mt-0.5 shrink-0"
+                        className="w-4 h-4 text-brand-green mt-0.5 shrink-0"
                         fill="none"
                         viewBox="0 0 24 24"
                         stroke="currentColor"
@@ -134,7 +134,7 @@ export default function ProgramsSavingsPage() {
           <p className="text-ink-500 leading-relaxed max-w-xl mx-auto mb-8">
             Most members find that the savings from even one or two programs more
             than cover the cost of their annual membership. And programs are just
-            one part of the value AEA delivers.
+            one part of the value BenSync Association delivers.
           </p>
           <Link href="/contact" className="btn-primary">
             Learn About Pricing

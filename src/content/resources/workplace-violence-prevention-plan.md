@@ -4,7 +4,7 @@ description: "How employers can create and implement an effective workplace viol
 category: "Safety"
 date: "2026-01-15"
 tags: ["workplace violence", "safety", "prevention", "OSHA"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 Workplace violence is a serious occupational hazard. OSHA's General Duty Clause requires employers to provide a workplace free from recognized hazards likely to cause death or serious physical harm, and workplace violence can fall under this obligation. A written prevention plan is essential for identifying risks, training employees, and responding effectively to threats.

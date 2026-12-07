@@ -4,7 +4,7 @@ description: "How to protect outdoor and indoor workers from heat-related illnes
 category: "Safety"
 date: "2022-08-30"
 tags: ["heat illness", "OSHA", "workplace safety", "outdoor workers", "prevention"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 Heat-related illness is a significant workplace hazard that affects outdoor workers, warehouse and manufacturing employees, and anyone working in hot environments. With OSHA pursuing a federal heat illness prevention standard, employers should implement protective measures now rather than waiting for regulatory mandates.

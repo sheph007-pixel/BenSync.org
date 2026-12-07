@@ -4,7 +4,7 @@ description: "How to offer compressed workweeks, flextime, and hybrid schedules 
 category: "Operations"
 date: "2019-04-22"
 tags: ["flexible work", "work-life balance", "scheduling", "workplace flexibility"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## Types of Flexible Arrangements

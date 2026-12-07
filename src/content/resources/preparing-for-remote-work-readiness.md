@@ -4,7 +4,7 @@ description: "How to build the infrastructure, policies, and management practice
 category: "Operations"
 date: "2019-10-30"
 tags: ["remote work", "distributed teams", "workplace flexibility", "technology", "business continuity"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## Why Remote Readiness Matters

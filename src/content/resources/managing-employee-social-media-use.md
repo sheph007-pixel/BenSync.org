@@ -4,7 +4,7 @@ description: "How to create a social media policy that protects your business wh
 category: "Technology"
 date: "2018-09-18"
 tags: ["social media", "NLRA", "workplace policy", "technology"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## Why You Need a Social Media Policy

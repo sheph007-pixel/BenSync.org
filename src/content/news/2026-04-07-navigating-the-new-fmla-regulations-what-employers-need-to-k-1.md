@@ -3,7 +3,7 @@ title: "Navigating the New FMLA Regulations: What Employers Need to Know"
 description: "Recent updates to FMLA regulations require employers to adapt their policies to ensure compliance and support employees."
 category: "HR Trends"
 date: "2023-10-07"
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## Understanding the Updated FMLA Regulations

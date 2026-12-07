@@ -4,16 +4,16 @@ import PageHero from '@/components/PageHero';
 import CTASection from '@/components/CTASection';
 
 export const metadata: Metadata = {
-  title: 'Why Join AEA',
+  title: 'Why Join BenSync Association',
   description:
-    'See why employers across the country rely on AEA for compliance support, HR resources, cost savings, and practical tools.',
+    'See why employers across the country rely on BenSync Association for compliance support, HR resources, cost savings, and practical tools.',
 };
 
 const reasons = [
   {
     title: 'Stay compliant without a legal department',
     description:
-      'Employment law changes constantly at the federal, state, and local level. AEA monitors those changes and delivers plain-language guidance so you can stay current without hiring a team of lawyers.',
+      'Employment law changes constantly at the federal, state, and local level. BenSync Association monitors those changes and delivers plain-language guidance so you can stay current without hiring a team of lawyers.',
     details: [
       'Regulatory change alerts delivered as they happen',
       'Plain-language compliance guides for complex topics',
@@ -24,7 +24,7 @@ const reasons = [
   {
     title: 'Access resources built for your size',
     description:
-      'Most HR resources are written for large enterprises or for HR professionals. AEA resources are designed specifically for businesses with 2-500 employees - practical, actionable, and written for employers.',
+      'Most HR resources are written for large enterprises or for HR professionals. BenSync Association resources are designed specifically for businesses with 2-500 employees - practical, actionable, and written for employers.',
     details: [
       'Employee handbook templates and policy guides',
       'Hiring and onboarding checklists',
@@ -35,7 +35,7 @@ const reasons = [
   {
     title: 'Reduce costs through group purchasing',
     description:
-      'As an individual employer, you lack the purchasing power of larger organizations. Through AEA, members access group rates on insurance, supplies, professional services, and technology.',
+      'As an individual employer, you lack the purchasing power of larger organizations. Through BenSync Association, members access group rates on insurance, supplies, professional services, and technology.',
     details: [
       'Insurance programs with group pricing',
       'Discounted professional services',
@@ -46,7 +46,7 @@ const reasons = [
   {
     title: 'Operate more efficiently',
     description:
-      'Running a business with employees involves hundreds of administrative and operational tasks. AEA provides the tools and templates that make those tasks faster, easier, and less error-prone.',
+      'Running a business with employees involves hundreds of administrative and operational tasks. BenSync Association provides the tools and templates that make those tasks faster, easier, and less error-prone.',
     details: [
       'Payroll and tax compliance guides',
       'Record-keeping requirements and retention schedules',
@@ -57,7 +57,7 @@ const reasons = [
   {
     title: 'Join a national employer community',
     description:
-      'Being an employer can be isolating, especially for smaller organizations. AEA connects you with a national network of employers who face the same challenges you do.',
+      'Being an employer can be isolating, especially for smaller organizations. BenSync Association connects you with a national network of employers who face the same challenges you do.',
     details: [
       'Peer networking opportunities',
       'Shared knowledge and best practices',
@@ -68,7 +68,7 @@ const reasons = [
   {
     title: 'Access benefits programs (if you choose)',
     description:
-      'AEA members can access competitive employee benefits and risk management programs through our partners and private programs. These are optional - members receive full value even if they never participate in benefits programs.',
+      'BenSync Association members can access competitive employee benefits and risk management programs through our partners and private programs. These are optional - members receive full value even if they never participate in benefits programs.',
     details: [
       'Competitive health coverage options',
       'Preferred partner rates and programs',
@@ -82,7 +82,7 @@ export default function WhyJoinPage() {
   return (
     <>
       <PageHero
-        title="Why Employers Join AEA"
+        title="Why Employers Join BenSync Association"
         subtitle="Membership is designed to deliver immediate, practical value - regardless of your industry, location, or size."
         breadcrumb="Why Join"
       />
@@ -98,7 +98,7 @@ export default function WhyJoinPage() {
                 }`}
               >
                 <div>
-                  <span className="inline-block text-xs font-semibold text-brand-red bg-ink-50 px-3 py-1 rounded mb-4">
+                  <span className="inline-block text-xs font-semibold text-brand-green bg-ink-50 px-3 py-1 rounded mb-4">
                     {String(i + 1).padStart(2, '0')}
                   </span>
                   <h2 className="text-2xl font-bold text-ink-900 mb-3">
@@ -116,7 +116,7 @@ export default function WhyJoinPage() {
                     {reason.details.map((detail) => (
                       <li key={detail} className="flex items-start gap-3 text-sm">
                         <svg
-                          className="w-4 h-4 text-brand-red mt-0.5 shrink-0"
+                          className="w-4 h-4 text-brand-green mt-0.5 shrink-0"
                           fill="none"
                           viewBox="0 0 24 24"
                           stroke="currentColor"
@@ -148,7 +148,7 @@ export default function WhyJoinPage() {
           <p className="text-ink-500 leading-relaxed max-w-2xl mx-auto mb-8">
             Between compliance resources that help you avoid costly mistakes,
             operational tools that save you time, and cost-saving programs that
-            reduce your expenses, most members find that AEA membership pays for
+            reduce your expenses, most members find that BenSync Association membership pays for
             itself many times over.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">

@@ -4,7 +4,7 @@ description: "A guide to conducting workforce reductions lawfully, compassionate
 category: "HR Management"
 date: "2020-07-28"
 tags: ["furloughs", "layoffs", "WARN Act", "workforce reduction", "HR"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 Workforce reductions are among the most difficult decisions an employer faces. Whether implementing furloughs, temporary layoffs, or permanent reductions in force, employers must navigate legal requirements carefully while treating affected employees with dignity.

@@ -4,7 +4,7 @@ description: "Key employment law considerations for Georgia employers, including
 category: "Compliance"
 date: "2026-01-15"
 tags: ["georgia", "employment law", "state law", "compliance"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## Georgia's Employment Law Landscape

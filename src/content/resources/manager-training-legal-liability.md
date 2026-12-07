@@ -4,7 +4,7 @@ description: "How investing in front-line manager training reduces legal exposur
 category: "Leadership"
 date: "2023-11-08"
 tags: ["manager training", "leadership", "legal liability", "discrimination", "retaliation"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## Managers Are Your Biggest Risk and Your Best Asset

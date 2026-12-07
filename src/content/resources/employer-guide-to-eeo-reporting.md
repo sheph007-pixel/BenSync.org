@@ -4,7 +4,7 @@ description: "What employers need to know about filing the annual EEO-1 report w
 category: "Compliance"
 date: "2026-01-15"
 tags: ["EEO-1", "EEOC", "reporting", "compliance"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 The EEO-1 report is an annual filing required by the EEOC that collects workforce demographic data from covered employers. The data helps the EEOC and the Office of Federal Contract Compliance Programs (OFCCP) monitor employment patterns and enforce federal anti-discrimination laws. Failure to file can result in enforcement actions.

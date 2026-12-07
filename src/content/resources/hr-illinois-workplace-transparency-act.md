@@ -4,7 +4,7 @@ description: "Compliance requirements under the Illinois Workplace Transparency 
 category: "Compliance"
 date: "2026-01-15"
 tags: ["illinois", "workplace transparency", "arbitration", "compliance"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## Overview of the Workplace Transparency Act

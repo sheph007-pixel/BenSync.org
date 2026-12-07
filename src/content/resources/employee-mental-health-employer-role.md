@@ -4,7 +4,7 @@ description: "Practical steps employers can take to support employee mental heal
 category: "Workplace Culture"
 date: "2019-11-12"
 tags: ["mental health", "ADA", "employee wellness", "EAP", "workplace culture"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## Why This Matters for Employers

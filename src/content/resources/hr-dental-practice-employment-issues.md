@@ -4,7 +4,7 @@ description: "Key employment compliance considerations for dental practice emplo
 category: "HR Management"
 date: "2026-01-15"
 tags: ["dental", "healthcare", "employment law", "small business"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## Employment Structure in Dental Practices

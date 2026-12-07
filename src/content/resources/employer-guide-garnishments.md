@@ -4,7 +4,7 @@ description: "How to properly handle wage garnishment orders, including child su
 category: "Operations"
 date: "2018-06-14"
 tags: ["garnishments", "payroll", "child support", "CCPA", "compliance"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## Employer Obligations

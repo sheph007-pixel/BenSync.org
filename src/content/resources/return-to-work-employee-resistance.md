@@ -4,7 +4,7 @@ description: "Practical approaches for managing pushback when requiring employee
 category: "Leadership"
 date: "2021-07-12"
 tags: ["return to work", "leadership", "employee relations", "change management", "workplace"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 As employers implement return-to-work mandates, many face significant employee resistance. Some employees prefer remote work for lifestyle reasons, others have legitimate safety or health concerns, and some have restructured their lives around remote arrangements. Effective leaders address this resistance with a combination of empathy, clarity, and consistency.

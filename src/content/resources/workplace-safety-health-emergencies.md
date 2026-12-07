@@ -4,7 +4,7 @@ description: "How to develop and implement safety protocols that protect employe
 category: "Safety"
 date: "2020-06-08"
 tags: ["workplace safety", "health emergency", "OSHA", "infectious disease", "protocols"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 Public health emergencies demand rapid action from employers. Developing clear safety protocols protects your workforce, maintains operations, and demonstrates compliance with OSHA's General Duty Clause, which requires employers to provide a workplace free from recognized hazards likely to cause death or serious harm.

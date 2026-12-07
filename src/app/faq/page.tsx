@@ -5,24 +5,24 @@ import CTASection from '@/components/CTASection';
 
 export const metadata: Metadata = {
   title: 'FAQ',
-  description: 'Frequently asked questions about AEA membership, resources, programs, and employer support.',
+  description: 'Frequently asked questions about BenSync Association membership, resources, programs, and employer support.',
 };
 
 const faqs = [
   {
-    category: 'About AEA',
+    category: 'About BenSync Association',
     items: [
       {
-        q: 'What is the American Employers Alliance?',
-        a: 'AEA is a national employer association founded in 2013 in Vermont. We help employers across the United States operate more efficiently, stay compliant, reduce costs, and access practical tools and support. Our headquarters is at 159 Bank Street, Fourth Floor, Burlington, VT 05401, with a member services office in Vestavia Hills, Alabama.',
+        q: 'What is the BenSync Association?',
+        a: 'BenSync Association is a national employer association founded in 2013 in Vermont. We help employers across the United States operate more efficiently, stay compliant, reduce costs, and access practical tools and support. Our headquarters is at 159 Bank Street, Fourth Floor, Burlington, VT 05401, with a member services office in Vestavia Hills, Alabama.',
       },
       {
-        q: 'Who is AEA for?',
-        a: 'AEA serves employer groups with approximately 2-500 employees across all industries. Our members include small businesses, growing companies, and established organizations that need practical, reliable resources for managing their workforce.',
+        q: 'Who is BenSync Association for?',
+        a: 'BenSync Association serves employer groups with approximately 2-500 employees across all industries. Our members include small businesses, growing companies, and established organizations that need practical, reliable resources for managing their workforce.',
       },
       {
-        q: 'Is AEA an insurance company?',
-        a: 'No. AEA is an employer association. While we do offer access to insurance and benefits programs as part of our membership, these are optional. Most of our value comes from compliance resources, employer tools, and cost-saving programs that have nothing to do with insurance.',
+        q: 'Is BenSync Association an insurance company?',
+        a: 'No. BenSync Association is an employer association. While we do offer access to insurance and benefits programs as part of our membership, these are optional. Most of our value comes from compliance resources, employer tools, and cost-saving programs that have nothing to do with insurance.',
       },
     ],
   },
@@ -30,7 +30,7 @@ const faqs = [
     category: 'Membership',
     items: [
       {
-        q: 'What does AEA membership include?',
+        q: 'What does BenSync Association membership include?',
         a: 'All members receive access to the Resource Center, compliance alerts and updates, HR templates and checklists, employer tools, and group purchasing programs.',
       },
       {
@@ -39,11 +39,11 @@ const faqs = [
       },
       {
         q: 'Is membership annual?',
-        a: 'Yes. AEA membership is on an annual basis. All memberships include a satisfaction guarantee.',
+        a: 'Yes. BenSync Association membership is on an annual basis. All memberships include a satisfaction guarantee.',
       },
       {
         q: 'Do I need to buy insurance to be a member?',
-        a: 'No. Benefits and insurance programs are entirely optional. Many members join AEA solely for the compliance resources, employer tools, and cost-saving programs. You receive full membership value without ever participating in a benefits program.',
+        a: 'No. Benefits and insurance programs are entirely optional. Many members join BenSync Association solely for the compliance resources, employer tools, and cost-saving programs. You receive full membership value without ever participating in a benefits program.',
       },
     ],
   },
@@ -51,7 +51,7 @@ const faqs = [
     category: 'Resources & Tools',
     items: [
       {
-        q: 'What kind of resources does AEA provide?',
+        q: 'What kind of resources does BenSync Association provide?',
         a: 'Our Resource Center includes guides on HR management, compliance checklists, hiring best practices, operational frameworks, policy templates, and more. We also publish regular insights and compliance updates. Resources are written specifically for employers - practical and actionable.',
       },
       {
@@ -59,7 +59,7 @@ const faqs = [
         a: 'Resources are reviewed and updated regularly, especially when employment laws change. We publish new resources and insights on an ongoing basis.',
       },
       {
-        q: 'Can I use AEA templates and tools in my business?',
+        q: 'Can I use BenSync Association templates and tools in my business?',
         a: 'Yes. All resources in the member library are designed to be used directly in your business. Templates are customizable to your organization\'s needs. We always recommend having final documents reviewed by legal counsel for your specific state.',
       },
     ],
@@ -72,8 +72,8 @@ const faqs = [
         a: 'Members can access group purchasing programs for workers\' compensation, business insurance, payroll and HR technology, office supplies, professional services, and employee perks. These programs leverage our collective membership size to negotiate better rates.',
       },
       {
-        q: 'What benefits programs does AEA offer?',
-        a: 'AEA members can access competitive employee benefits options through our network of partners and private programs. We also offer supplemental benefits such as dental, vision, life, and disability coverage. These programs are optional and available to eligible members.',
+        q: 'What benefits programs does BenSync Association offer?',
+        a: 'BenSync Association members can access competitive employee benefits options through our network of partners and private programs. We also offer supplemental benefits such as dental, vision, life, and disability coverage. These programs are optional and available to eligible members.',
       },
       {
         q: 'Are benefits programs available in all states?',
@@ -88,7 +88,7 @@ export default function FAQPage() {
     <>
       <PageHero
         title="Frequently Asked Questions"
-        subtitle="Common questions about AEA, membership, resources, and programs."
+        subtitle="Common questions about BenSync Association, membership, resources, and programs."
         breadcrumb="FAQ"
       />
 

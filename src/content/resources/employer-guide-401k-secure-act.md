@@ -4,7 +4,7 @@ description: "Key provisions of the SECURE 2.0 Act that affect employer-sponsore
 category: "Benefits"
 date: "2024-02-22"
 tags: ["SECURE 2.0", "401k", "retirement", "benefits", "compliance"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## Overview of SECURE 2.0

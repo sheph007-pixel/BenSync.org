@@ -4,7 +4,7 @@ description: "A practical checklist of federal and state HR compliance requireme
 category: "Small Business"
 date: "2024-12-10"
 tags: ["small business", "compliance", "HR", "checklist", "federal law"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 featured: true
 ---
 

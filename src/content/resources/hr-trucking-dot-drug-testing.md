@@ -4,7 +4,7 @@ description: "Mandatory drug and alcohol testing requirements for trucking compa
 category: "Compliance"
 date: "2026-01-15"
 tags: ["trucking", "DOT", "drug testing", "FMCSA"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## DOT Drug Testing Framework

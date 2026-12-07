@@ -4,7 +4,7 @@ description: "A comprehensive offboarding process that protects your organizatio
 category: "HR Management"
 date: "2024-10-05"
 tags: ["offboarding", "termination", "compliance", "HR process", "exit"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## Why Offboarding Matters

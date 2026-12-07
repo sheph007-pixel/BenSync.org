@@ -4,7 +4,7 @@ description: "How to structure and deliver performance reviews that drive employ
 category: "HR Management"
 date: "2018-05-23"
 tags: ["performance reviews", "employee development", "management", "feedback"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## Why Most Reviews Fall Short

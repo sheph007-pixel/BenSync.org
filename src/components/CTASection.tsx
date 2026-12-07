@@ -11,7 +11,7 @@ interface CTASectionProps {
 
 export default function CTASection({
   title = 'Built for employers who want to do things right',
-  description = 'AEA members get access to practical tools, compliance support, and cost-saving programs designed for businesses with 2-500 employees.',
+  description = 'BenSync Association members get access to practical tools, compliance support, and cost-saving programs designed for businesses with 2-500 employees.',
   primaryLabel = 'Become a Member',
   primaryHref = '/membership',
   secondaryLabel = 'Learn More',

@@ -4,7 +4,7 @@ description: "How to correctly classify employees under the FLSA salary and duti
 category: "Compliance"
 date: "2015-07-22"
 tags: ["FLSA", "classification", "overtime", "exempt employees"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## Why Classification Matters

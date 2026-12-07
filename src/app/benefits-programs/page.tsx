@@ -7,7 +7,7 @@ import CTASection from '@/components/CTASection';
 export const metadata: Metadata = {
   title: 'Benefits and Risk Programs',
   description:
-    'AEA members can access competitive employee benefits options and risk management programs through our network of partners and private programs.',
+    'BenSync Association members can access competitive employee benefits options and risk management programs through our network of partners and private programs.',
 };
 
 export default function BenefitsProgramsPage() {
@@ -15,7 +15,7 @@ export default function BenefitsProgramsPage() {
     <>
       <PageHero
         title="Benefits and Risk Programs"
-        subtitle="Access competitive employee benefits and risk management options through AEA's network of partners and private programs."
+        subtitle="Access competitive employee benefits and risk management options through BenSync Association's network of partners and private programs."
         breadcrumb="Benefits and Risk Programs"
       />
 
@@ -23,14 +23,14 @@ export default function BenefitsProgramsPage() {
         <div className="container-wide">
           <div className="max-w-3xl mb-16">
             <p className="text-ink-500 leading-relaxed mb-4">
-              AEA members can access employee benefits and risk management programs
+              BenSync Association members can access employee benefits and risk management programs
               that leverage our network of partners and the collective scale of our
               membership. These programs give smaller employers access to options and
               pricing that are typically only available to larger organizations.
             </p>
             <p className="text-ink-500 leading-relaxed">
               <strong className="text-ink-900">These programs are entirely optional.</strong>{' '}
-              AEA membership provides substantial value through compliance resources,
+              BenSync Association membership provides substantial value through compliance resources,
               employer tools, and cost-saving programs even for members who never
               participate in benefits programs.
             </p>
@@ -41,7 +41,7 @@ export default function BenefitsProgramsPage() {
             <div>
               <SectionHeading
                 title="Employee Benefits"
-                description="Access competitive benefits options through AEA's partnerships and programs, designed to help you attract and retain talent."
+                description="Access competitive benefits options through BenSync Association's partnerships and programs, designed to help you attract and retain talent."
               />
               <div className="mt-8 grid sm:grid-cols-2 gap-6">
                 {[
@@ -55,7 +55,7 @@ export default function BenefitsProgramsPage() {
                   },
                   {
                     title: 'Private Programs',
-                    desc: 'Exclusive programs available only to AEA members, designed to provide competitive advantages in benefits and coverage.',
+                    desc: 'Exclusive programs available only to BenSync Association members, designed to provide competitive advantages in benefits and coverage.',
                   },
                   {
                     title: 'Benefits Administration Support',
@@ -107,7 +107,7 @@ export default function BenefitsProgramsPage() {
             <div>
               <SectionHeading
                 title="Supplemental Benefits"
-                description="Round out your benefits package with additional options available through AEA."
+                description="Round out your benefits package with additional options available through BenSync Association."
               />
               <div className="mt-8 grid sm:grid-cols-3 gap-6">
                 {[

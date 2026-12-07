@@ -4,7 +4,7 @@ description: "What the at-will employment doctrine means in practice and the imp
 category: "Compliance"
 date: "2026-01-15"
 tags: ["at-will employment", "wrongful termination", "employment law", "compliance"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 Employment at-will is the default rule in every U.S. state except Montana. Under this doctrine, either the employer or the employee may end the employment relationship at any time, for any reason, with or without notice. However, the at-will doctrine has significant exceptions that employers must understand to avoid wrongful termination claims.

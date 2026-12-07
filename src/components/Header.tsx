@@ -63,7 +63,7 @@ export default function Header() {
                 </Link>
                 <Link
                   href="/membership"
-                  className="text-xs font-semibold text-white hover:text-brand-red transition-colors"
+                  className="text-xs font-semibold text-white hover:text-brand-green transition-colors"
                 >
                   Become a Member
                 </Link>
@@ -78,10 +78,10 @@ export default function Header() {
         <div className="flex items-center justify-between h-16">
           <Link href="/" className="flex items-center gap-2 shrink-0">
             <span className="text-2xl font-serif font-bold text-ink-900 tracking-tight">
-              AEA
+              BenSync
             </span>
             <span className="hidden md:block text-xs text-ink-400 leading-tight border-l border-ink-200 pl-2 ml-1">
-              American<br />Employers Alliance
+              Association
             </span>
           </Link>
 
@@ -93,7 +93,7 @@ export default function Header() {
                 href={link.href}
                 className={`px-3 py-2 text-sm font-medium transition-colors ${
                   (link.name === 'AI Tools' && !isMember) || link.name === 'Member Portal'
-                    ? 'text-brand-red hover:text-brand-red-dark font-semibold'
+                    ? 'text-brand-green hover:text-brand-green-dark font-semibold'
                     : 'text-ink-600 hover:text-ink-900'
                 }`}
               >

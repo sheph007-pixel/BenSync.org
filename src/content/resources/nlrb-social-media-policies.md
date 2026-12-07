@@ -4,7 +4,7 @@ description: "How recent National Labor Relations Board decisions affect employe
 category: "Compliance"
 date: "2023-01-25"
 tags: ["NLRB", "social media", "employee rights", "policy", "Section 7"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## The NLRB's Renewed Focus on Workplace Rules

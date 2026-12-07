@@ -45,7 +45,7 @@ function loadFromDirectory(directory: string): ContentItem[] {
         category: data.category || 'General',
         date: data.date || '2024-01-01',
         tags: data.tags || [],
-        author: data.author || 'AEA Editorial Team',
+        author: data.author || 'BenSync Association Editorial Team',
         readTime: data.readTime || estimateReadTime(content),
         featured: data.featured || false,
       };
@@ -87,7 +87,7 @@ async function loadSingleItem(slug: string): Promise<ContentItem | null> {
         category: data.category || 'General',
         date: data.date || '2024-01-01',
         tags: data.tags || [],
-        author: data.author || 'AEA Editorial Team',
+        author: data.author || 'BenSync Association Editorial Team',
         readTime: data.readTime || estimateReadTime(content),
         featured: data.featured || false,
         contentHtml: processedContent.toString(),

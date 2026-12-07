@@ -12,7 +12,7 @@ export default function LiveAgent() {
   const [messages, setMessages] = useState<Message[]>([
     {
       role: 'agent',
-      text: "Hi there! I'm with the AEA team. How can I help you today?",
+      text: "Hi there! I'm with the BenSync Association team. How can I help you today?",
     },
   ]);
   const [input, setInput] = useState('');
@@ -90,7 +90,7 @@ export default function LiveAgent() {
         ...prev,
         {
           role: 'agent',
-          text: `Thanks, ${contactForm.name}! I've passed your info to the team. Someone from AEA will follow up with you shortly. Is there anything else I can help with in the meantime?`,
+          text: `Thanks, ${contactForm.name}! I've passed your info to the team. Someone from BenSync Association will follow up with you shortly. Is there anything else I can help with in the meantime?`,
         },
       ]);
     } catch {
@@ -107,7 +107,7 @@ export default function LiveAgent() {
       <button
         onClick={() => setOpen(!open)}
         className="fixed bottom-4 right-4 z-50 flex items-center gap-2 bg-white text-ink-900 border-2 border-ink-900 pl-3 pr-4 py-2.5 sm:pl-4 sm:pr-5 sm:py-3 rounded-full shadow-lg hover:bg-ink-900 hover:text-white transition-colors"
-        aria-label="Chat with AEA"
+        aria-label="Chat with BenSync Association"
       >
         {open ? (
           <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -119,7 +119,7 @@ export default function LiveAgent() {
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-500 opacity-75" />
               <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-green-600" />
             </span>
-            <span className="text-sm font-medium">Chat with AEA</span>
+            <span className="text-sm font-medium">Chat with BenSync Association</span>
           </>
         )}
       </button>
@@ -134,7 +134,7 @@ export default function LiveAgent() {
               <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-green-500" />
             </span>
             <div>
-              <p className="text-sm font-semibold">AEA Team</p>
+              <p className="text-sm font-semibold">BenSync Association Team</p>
               <p className="text-xs text-ink-400">We&apos;re here to help</p>
             </div>
           </div>
@@ -201,7 +201,7 @@ export default function LiveAgent() {
               />
               {formError && <p className="text-xs text-red-600">{formError}</p>}
               <button onClick={handleContactSubmit} className="btn-primary w-full text-xs py-2">
-                Connect Me with AEA
+                Connect Me with BenSync Association
               </button>
             </div>
           )}

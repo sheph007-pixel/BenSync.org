@@ -4,7 +4,7 @@ description: "A legal framework for designing diversity, equity, and inclusion i
 category: "Workplace Culture"
 date: "2023-07-14"
 tags: ["DEI", "diversity", "Title VII", "compliance", "workplace culture"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## The Current Legal Landscape

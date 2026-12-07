@@ -4,7 +4,7 @@ description: "How to design a paid time off policy that balances employee flexib
 category: "Benefits"
 date: "2018-04-19"
 tags: ["PTO", "benefits", "paid time off", "vacation policy"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## Traditional Leave vs. PTO Banks

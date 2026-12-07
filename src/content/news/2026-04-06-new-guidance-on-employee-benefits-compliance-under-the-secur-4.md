@@ -3,7 +3,7 @@ title: "New Guidance on Employee Benefits Compliance Under the SECURE 2.0 Act"
 description: "Employers must adapt to new rules under the SECURE 2.0 Act affecting retirement plans and benefits."
 category: "Benefits & Compensation"
 date: "2026-04-06"
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## Understanding the SECURE 2.0 Act's Impact on Employee Benefits

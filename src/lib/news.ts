@@ -30,7 +30,7 @@ export function getAllNews(): NewsItem[] {
         description: data.description || '',
         category: data.category || 'Industry News',
         date: data.date || '2025-01-01',
-        author: data.author || 'AEA Editorial Team',
+        author: data.author || 'BenSync Association Editorial Team',
       };
     })
     .sort((a, b) => (a.date > b.date ? -1 : 1));
@@ -54,7 +54,7 @@ export async function getNewsBySlug(slug: string): Promise<NewsItem | null> {
     description: data.description || '',
     category: data.category || 'Industry News',
     date: data.date || '2025-01-01',
-    author: data.author || 'AEA Editorial Team',
+    author: data.author || 'BenSync Association Editorial Team',
     contentHtml: processed.toString(),
   };
 }

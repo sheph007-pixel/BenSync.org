@@ -4,7 +4,7 @@ description: "Guide to fair workweek and predictive scheduling laws affecting re
 category: "Compliance"
 date: "2026-01-15"
 tags: ["retail", "scheduling", "predictive scheduling", "compliance"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## The Rise of Predictive Scheduling Laws

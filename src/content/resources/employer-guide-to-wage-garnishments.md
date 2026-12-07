@@ -4,7 +4,7 @@ description: "How to comply with wage garnishment orders while protecting both t
 category: "Compliance"
 date: "2026-01-15"
 tags: ["wage garnishment", "payroll", "compliance", "CCPA"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 Wage garnishments are court-ordered or government-ordered deductions from an employee's pay to satisfy a debt. Employers are legally required to comply with garnishment orders and can face penalties for failing to do so. Understanding the process and limits protects your organization from liability.

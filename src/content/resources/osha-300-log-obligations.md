@@ -4,7 +4,7 @@ description: "A practical guide for employers on maintaining OSHA injury and ill
 category: "Safety"
 date: "2015-02-18"
 tags: ["OSHA", "recordkeeping", "workplace safety", "compliance"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## Who Needs to Keep OSHA Records?

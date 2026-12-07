@@ -4,16 +4,16 @@ import PageHero from '@/components/PageHero';
 import CTASection from '@/components/CTASection';
 
 export const metadata: Metadata = {
-  title: 'About AEA',
+  title: 'About BenSync Association',
   description:
-    'Learn about the American Employers Alliance, a national employer association founded in 2013 to help businesses operate efficiently and stay compliant.',
+    'Learn about the BenSync Association, a national employer association founded in 2013 to help businesses operate efficiently and stay compliant.',
 };
 
 export default function AboutPage() {
   return (
     <>
       <PageHero
-        title="About American Employers Alliance"
+        title="About BenSync Association"
         subtitle="A national employer association dedicated to helping businesses operate with confidence."
         breadcrumb="About"
       />
@@ -23,7 +23,7 @@ export default function AboutPage() {
           <div className="prose-content">
             <h2>Our Mission</h2>
             <p>
-              The American Employers Alliance (AEA) exists to help employers across
+              The BenSync Association exists to help employers across
               the United States operate more efficiently, stay compliant with
               employment regulations, reduce costs, and access practical tools and
               support. We serve businesses with approximately 2-500 employees across
@@ -32,7 +32,7 @@ export default function AboutPage() {
 
             <h2>Who We Are</h2>
             <p>
-              Founded in 2013, AEA is a national employer association
+              Founded in 2013, BenSync Association is a national employer association
               incorporated in the State of Vermont. Our
               headquarters is located at 159 Bank Street, Fourth Floor,
               Burlington, VT 05401, with a member services office at 2828 Old
@@ -50,14 +50,14 @@ export default function AboutPage() {
 
             <h2>What We Do</h2>
             <p>
-              AEA provides a comprehensive set of tools and resources that help
+              BenSync Association provides a comprehensive set of tools and resources that help
               employers manage their operations:
             </p>
             <ul>
               <li>
                 <strong>Compliance guidance</strong> - Keeping up with federal,
                 state, and local employment laws is a significant challenge for
-                employers of all sizes. AEA provides timely updates, plain-language
+                employers of all sizes. BenSync Association provides timely updates, plain-language
                 guides, and practical checklists to help members stay informed.
               </li>
               <li>
@@ -84,7 +84,7 @@ export default function AboutPage() {
             <h2>Our Approach</h2>
             <p>
               We believe employers deserve straightforward, practical support - not
-              sales pitches. AEA membership is designed to deliver value through the
+              sales pitches. BenSync Association membership is designed to deliver value through the
               resources, tools, and programs themselves. Benefits and insurance
               programs are available to members who want them, but they are not the
               primary reason most employers join.
@@ -92,7 +92,7 @@ export default function AboutPage() {
 
             <h2>National Reach</h2>
             <p>
-              AEA serves employers in all 50 states. Employment law is complex and
+              BenSync Association serves employers in all 50 states. Employment law is complex and
               varies significantly from state to state. Our resources are designed to
               address both federal requirements and the state-level variations that
               create the most confusion and risk for employers.

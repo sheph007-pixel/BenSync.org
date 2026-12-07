@@ -4,7 +4,7 @@ description: "How employers can create effective ergonomics programs to reduce m
 category: "Safety"
 date: "2026-01-15"
 tags: ["ergonomics", "safety", "workers compensation", "workplace health"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## The Business Case for Ergonomics

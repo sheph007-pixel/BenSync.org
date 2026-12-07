@@ -4,7 +4,7 @@ description: "Strategies for small employers to design competitive benefits pack
 category: "Benefits"
 date: "2023-11-22"
 tags: ["benefits", "small business", "talent", "compensation", "benchmarking"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## The Small Employer Benefits Challenge

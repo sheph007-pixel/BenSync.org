@@ -4,7 +4,7 @@ description: "Essential OSHA safety standards and compliance obligations for con
 category: "Safety"
 date: "2026-01-15"
 tags: ["construction", "OSHA", "safety", "industry-specific"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## OSHA Construction Standards Overview

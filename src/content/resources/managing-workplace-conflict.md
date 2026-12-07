@@ -4,7 +4,7 @@ description: "Practical strategies for managers to address interpersonal conflic
 category: "Leadership"
 date: "2017-08-17"
 tags: ["conflict resolution", "management", "workplace culture", "employee relations"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## Why Managers Must Address Conflict

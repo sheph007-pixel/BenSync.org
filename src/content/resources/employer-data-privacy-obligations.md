@@ -4,7 +4,7 @@ description: "Understanding employer obligations to protect employee personal in
 category: "Technology"
 date: "2019-10-09"
 tags: ["data privacy", "employee data", "cybersecurity", "compliance"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## The Data You Hold

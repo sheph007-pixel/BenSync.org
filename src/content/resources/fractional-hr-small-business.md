@@ -4,7 +4,7 @@ description: "Understanding the fractional HR model and how small employers can 
 category: "Small Business"
 date: "2025-02-28"
 tags: ["fractional HR", "small business", "HR strategy", "outsourcing", "staffing"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## What Is Fractional HR?

@@ -4,7 +4,7 @@ description: "Step-by-step guidance for employers developing a comprehensive men
 category: "Workplace Culture"
 date: "2023-05-10"
 tags: ["mental health", "workplace culture", "policy", "employee wellness", "EAP"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## Why Employers Need a Mental Health Policy

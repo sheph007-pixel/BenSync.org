@@ -4,7 +4,7 @@ description: "Legal considerations and best practices for implementing employee 
 category: "Technology"
 date: "2023-03-28"
 tags: ["employee monitoring", "privacy", "technology", "remote work", "surveillance"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## The Monitoring Landscape

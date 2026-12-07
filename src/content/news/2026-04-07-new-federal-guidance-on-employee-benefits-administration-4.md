@@ -3,7 +3,7 @@ title: "New Federal Guidance on Employee Benefits Administration"
 description: "Employers must adapt to updated federal regulations on employee benefits administration."
 category: "Benefits & Compensation"
 date: "2026-04-07"
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## New Federal Guidance on Employee Benefits Administration

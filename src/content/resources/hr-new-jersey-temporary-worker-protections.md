@@ -4,7 +4,7 @@ description: "Compliance requirements under New Jersey's Temporary Workers' Bill
 category: "Compliance"
 date: "2026-01-15"
 tags: ["new jersey", "temporary workers", "staffing", "compliance"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## Overview of the Temporary Workers' Bill of Rights

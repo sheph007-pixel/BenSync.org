@@ -4,7 +4,7 @@ description: "How to identify, develop, and prepare future leaders within your o
 category: "Leadership"
 date: "2026-01-15"
 tags: ["leadership development", "succession planning", "talent management", "leadership"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 A leadership pipeline ensures your organization has a continuous supply of prepared leaders ready to fill critical roles as they become available. Without deliberate development, organizations face leadership gaps that disrupt operations, lower morale, and lead to costly external hires.

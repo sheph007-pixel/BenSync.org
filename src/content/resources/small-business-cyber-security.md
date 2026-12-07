@@ -4,7 +4,7 @@ description: "Practical cybersecurity measures every small business should imple
 category: "Technology"
 date: "2023-08-05"
 tags: ["cybersecurity", "small business", "data protection", "technology", "employee data"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## Small Businesses Are Prime Targets

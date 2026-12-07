@@ -4,7 +4,7 @@ description: "How to create job descriptions that accurately define essential fu
 category: "Hiring"
 date: "2017-03-14"
 tags: ["job descriptions", "ADA", "hiring", "essential functions"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## Why Job Descriptions Matter Legally

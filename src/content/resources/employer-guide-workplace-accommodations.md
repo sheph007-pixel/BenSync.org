@@ -4,7 +4,7 @@ description: "A step-by-step guide for employers on conducting the ADA interacti
 category: "Compliance"
 date: "2018-08-30"
 tags: ["ADA", "accommodations", "interactive process", "disability"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## The Interactive Process Requirement

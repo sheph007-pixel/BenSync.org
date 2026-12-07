@@ -4,7 +4,7 @@ description: "Practical steps employers can take to broaden their candidate pool
 category: "Workplace Culture"
 date: "2018-07-25"
 tags: ["diversity", "inclusive hiring", "recruitment", "workplace culture"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## Beyond Good Intentions

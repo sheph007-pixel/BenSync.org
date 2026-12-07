@@ -3,7 +3,7 @@ title: "Navigating the New Federal Overtime Rule: What Employers Need to Know"
 description: "The Department of Labor's new overtime regulations may impact your payroll and employee classifications."
 category: "Business Operations"
 date: "2023-04-07"
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## Understanding the Updated Overtime Regulations

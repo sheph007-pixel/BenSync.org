@@ -4,7 +4,7 @@ description: "Employer obligations for religious accommodations under Title VII,
 category: "HR Management"
 date: "2026-01-15"
 tags: ["religious accommodation", "Title VII", "diversity", "compliance"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## Title VII Religious Accommodation Requirements

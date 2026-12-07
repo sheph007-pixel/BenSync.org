@@ -4,7 +4,7 @@ description: "A practical guide for employers on engaging in the interactive pro
 category: "Compliance"
 date: "2026-01-15"
 tags: ["ADA", "disability accommodation", "interactive process", "compliance"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 The Americans with Disabilities Act requires employers with 15 or more employees to provide reasonable accommodations to qualified individuals with disabilities unless doing so would cause undue hardship. The interactive process is the collaborative dialogue between employer and employee that determines appropriate accommodations. Failing to engage in this process in good faith is itself a violation of the ADA.

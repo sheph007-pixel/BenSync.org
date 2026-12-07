@@ -4,7 +4,7 @@ description: "A look at the unique compliance and workforce challenges facing he
 type: "industry-snapshot"
 date: "2026-02-12"
 month: "2026-02"
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 tags: ["industry-snapshot", "healthcare", "staffing", "burnout", "OSHA", "scheduling", "2026"]
 ---
 
@@ -63,4 +63,4 @@ Healthcare employers face a uniquely demanding compliance and workforce environm
 
 ---
 
-*This briefing is prepared by the AEA Editorial Team based on publicly available regulatory guidance, employment law developments, and employer-reported trends. Individual data from AEA members is never disclosed. All analysis reflects general observations and should not be treated as legal advice. Consult qualified counsel for guidance on specific situations.*
+*This briefing is prepared by the BenSync Association Editorial Team based on publicly available regulatory guidance, employment law developments, and employer-reported trends. Individual data from BenSync Association members is never disclosed. All analysis reflects general observations and should not be treated as legal advice. Consult qualified counsel for guidance on specific situations.*

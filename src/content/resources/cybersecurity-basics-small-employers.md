@@ -4,7 +4,7 @@ description: "Essential cybersecurity practices for small businesses to protect 
 category: "Technology"
 date: "2016-11-18"
 tags: ["cybersecurity", "data protection", "technology", "small business"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## Why Small Businesses Are Targets

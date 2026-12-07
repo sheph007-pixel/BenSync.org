@@ -4,7 +4,7 @@ description: "How to implement an ergonomics program that reduces injuries and i
 category: "Safety"
 date: "2026-01-15"
 tags: ["ergonomics", "workplace safety", "OSHA", "injury prevention"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 Musculoskeletal disorders (MSDs) are among the most frequently reported causes of lost work time. They include conditions such as carpal tunnel syndrome, tendinitis, rotator cuff injuries, and lower back pain. An effective ergonomics program identifies and mitigates the risk factors that contribute to these injuries, reducing both human suffering and employer costs.

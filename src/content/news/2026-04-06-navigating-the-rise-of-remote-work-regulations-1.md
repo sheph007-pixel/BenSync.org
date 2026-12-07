@@ -3,7 +3,7 @@ title: "Navigating the Rise of Remote Work Regulations"
 description: "Employers must adapt to evolving remote work regulations to ensure compliance and support their workforce effectively."
 category: "HR Trends"
 date: "2026-04-06"
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## Remote Work Regulations Are Evolving

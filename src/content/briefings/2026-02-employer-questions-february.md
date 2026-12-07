@@ -4,7 +4,7 @@ description: "Answers to common employer questions in February 2026, including O
 type: "employer-questions"
 date: "2026-02-18"
 month: "2026-02"
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 tags: ["employer-questions", "OSHA", "ACA", "AI-hiring", "pay-transparency", "February-2026"]
 ---
 
@@ -54,4 +54,4 @@ Employers should review their job posting practices, ensure compliance with ever
 
 ---
 
-*This briefing is prepared by the AEA Editorial Team based on publicly available regulatory guidance, employment law developments, and employer-reported trends. Individual data from AEA members is never disclosed. All analysis reflects general observations and should not be treated as legal advice. Consult qualified counsel for guidance on specific situations.*
+*This briefing is prepared by the BenSync Association Editorial Team based on publicly available regulatory guidance, employment law developments, and employer-reported trends. Individual data from BenSync Association members is never disclosed. All analysis reflects general observations and should not be treated as legal advice. Consult qualified counsel for guidance on specific situations.*

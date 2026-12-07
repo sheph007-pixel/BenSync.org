@@ -3,7 +3,7 @@ title: "New Federal Guidance on Remote Work Policies: What Employers Need to Kno
 description: "The DOL has issued updated guidance on remote work, impacting workplace policies for employers across the country."
 category: "Workplace Policy"
 date: "2026-04-06"
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## New Federal Guidance on Remote Work Policies: What Employers Need to Know

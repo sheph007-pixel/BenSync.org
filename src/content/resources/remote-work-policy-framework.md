@@ -4,7 +4,7 @@ description: "Key legal, operational, and management issues to address when allo
 category: "Operations"
 date: "2019-03-18"
 tags: ["remote work", "telecommuting", "workplace flexibility", "policy"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## Remote Work Is an Operational Decision

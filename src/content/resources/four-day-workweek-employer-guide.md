@@ -4,7 +4,7 @@ description: "An honest assessment of the four-day workweek model, including ben
 category: "Operations"
 date: "2024-04-10"
 tags: ["four-day workweek", "productivity", "operations", "retention", "flexibility"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## Beyond the Headlines

@@ -4,7 +4,7 @@ description: "A practical guide for employers on evaluating and responding to re
 category: "Compliance"
 date: "2026-01-15"
 tags: ["religious accommodation", "Title VII", "compliance", "employee rights"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 Religious accommodation requests are a reality for employers of all sizes. Title VII of the Civil Rights Act of 1964 requires employers with 15 or more employees to reasonably accommodate sincerely held religious beliefs, practices, and observances unless doing so would cause undue hardship on the business.

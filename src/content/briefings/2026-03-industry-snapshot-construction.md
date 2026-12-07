@@ -4,7 +4,7 @@ description: "A review of the key compliance challenges facing construction indu
 type: "industry-snapshot"
 date: "2026-03-18"
 month: "2026-03"
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 tags: ["industry-snapshot", "construction", "OSHA", "prevailing-wage", "I-9", "safety-training", "2026"]
 ---
 
@@ -74,4 +74,4 @@ Construction employers who maintain disciplined compliance programs across these
 
 ---
 
-*This briefing is prepared by the AEA Editorial Team based on publicly available regulatory guidance, employment law developments, and employer-reported trends. Individual data from AEA members is never disclosed. All analysis reflects general observations and should not be treated as legal advice. Consult qualified counsel for guidance on specific situations.*
+*This briefing is prepared by the BenSync Association Editorial Team based on publicly available regulatory guidance, employment law developments, and employer-reported trends. Individual data from BenSync Association members is never disclosed. All analysis reflects general observations and should not be treated as legal advice. Consult qualified counsel for guidance on specific situations.*

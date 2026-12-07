@@ -9,18 +9,18 @@ export const viewport: Viewport = {
   width: 'device-width',
   initialScale: 1,
   maximumScale: 5,
-  themeColor: '#111111',
+  themeColor: '#0b2138',
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://www.americanemployers.org'),
+  metadataBase: new URL('https://www.bensync.org'),
   title: {
     default:
-      'American Employers Alliance | HR Compliance, Risk Management & Employer Tools',
-    template: '%s | American Employers Alliance',
+      'BenSync Association | HR Compliance, Risk Management & Employer Tools',
+    template: '%s | BenSync Association',
   },
   description:
-    'AEA is a national employer association providing AI-powered HR tools, compliance guidance, risk management, and cost-saving programs for businesses with 2-500 employees.',
+    'BenSync Association is a national employer association providing AI-powered HR tools, compliance guidance, risk management, and cost-saving programs for businesses with 2-500 employees.',
   keywords: [
     'employer association',
     'HR compliance',
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
   },
   appleWebApp: {
     capable: true,
-    title: 'AEA',
+    title: 'BenSync',
     statusBarStyle: 'black-translucent',
   },
   // Keep this site out of every search engine and AI/LLM index.
@@ -58,11 +58,11 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: 'website',
-    siteName: 'American Employers Alliance',
+    siteName: 'BenSync Association',
     title:
-      'American Employers Alliance | HR Compliance, Risk Management & Employer Tools',
+      'BenSync Association | HR Compliance, Risk Management & Employer Tools',
     description:
-      'AEA is a national employer association providing AI-powered HR tools, compliance guidance, risk management, and cost-saving programs for businesses with 2-500 employees.',
+      'BenSync Association is a national employer association providing AI-powered HR tools, compliance guidance, risk management, and cost-saving programs for businesses with 2-500 employees.',
   },
 };
 

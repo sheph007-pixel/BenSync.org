@@ -4,7 +4,7 @@ description: "Navigating ban-the-box laws and fair chance hiring requirements ac
 category: "Hiring"
 date: "2023-11-15"
 tags: ["ban the box", "fair chance hiring", "background checks", "criminal history", "state law"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## The Fair Chance Hiring Movement

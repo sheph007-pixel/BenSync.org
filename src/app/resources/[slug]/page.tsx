@@ -41,7 +41,7 @@ export default async function ResourcePage({ params }: Props) {
           <div className="container-article py-10 md:py-14">
             <Link
               href={`/resources?category=${encodeURIComponent(resource.category)}`}
-              className="category-tag hover:text-brand-red-dark transition-colors"
+              className="category-tag hover:text-brand-green-dark transition-colors"
             >
               {resource.category}
             </Link>
@@ -100,7 +100,7 @@ export default async function ResourcePage({ params }: Props) {
                   href={`/resources/${article.slug}`}
                   className="article-card"
                 >
-                  <h3 className="font-serif text-base font-bold text-ink-900 group-hover:text-brand-red transition-colors leading-snug">
+                  <h3 className="font-serif text-base font-bold text-ink-900 group-hover:text-brand-green transition-colors leading-snug">
                     {article.title}
                   </h3>
                   <p className="article-card-meta mt-2">
@@ -125,7 +125,7 @@ export default async function ResourcePage({ params }: Props) {
                 className="article-card"
               >
                 <p className="category-tag text-[10px] mb-1">{article.category}</p>
-                <h3 className="text-sm font-semibold text-ink-900 group-hover:text-brand-red transition-colors leading-snug">
+                <h3 className="text-sm font-semibold text-ink-900 group-hover:text-brand-green transition-colors leading-snug">
                   {article.title}
                 </h3>
               </Link>
@@ -138,11 +138,11 @@ export default async function ResourcePage({ params }: Props) {
       <section className="bg-ink-900">
         <div className="container-wide py-12 text-center">
           <p className="text-ink-400 text-sm">
-            AEA members get access to compliance tools, employer resources, and cost-saving programs.
+            BenSync Association members get access to compliance tools, employer resources, and cost-saving programs.
           </p>
           <Link
             href="/membership"
-            className="inline-flex items-center mt-4 text-sm font-semibold text-white hover:text-brand-red-light transition-colors"
+            className="inline-flex items-center mt-4 text-sm font-semibold text-white hover:text-brand-accent transition-colors"
           >
             Become a Member &rarr;
           </Link>

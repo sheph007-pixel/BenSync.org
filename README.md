@@ -1,6 +1,6 @@
-# American Employers Alliance (AEA) Website
+# BenSync Association Website
 
-Professional website for the American Employers Alliance, a national nonprofit employer association founded in 2013.
+Professional website for the BenSync Association, a national nonprofit employer association founded in 2013.
 
 ## Tech Stack
 
@@ -140,4 +140,4 @@ The site uses Inter from Google Fonts. Change the font in `src/app/layout.tsx`.
 
 ## License
 
-All rights reserved. American Employers Alliance.
+All rights reserved. BenSync Association.

@@ -4,7 +4,7 @@ description: "Practical conflict resolution strategies for managers dealing with
 category: "Leadership"
 date: "2024-11-02"
 tags: ["conflict resolution", "management", "leadership", "workplace culture", "HR"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## Conflict Is Inevitable; Mismanagement Is Not

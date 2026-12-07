@@ -4,7 +4,7 @@ description: "Understanding the quiet quitting phenomenon and addressing the und
 category: "Workplace Culture"
 date: "2022-04-15"
 tags: ["quiet quitting", "engagement", "burnout", "workplace culture", "management"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 The term "quiet quitting" entered mainstream discourse in 2022, describing employees who fulfill their job requirements but decline to go above and beyond. Before reacting defensively, employers should understand what quiet quitting actually signals and how to address it constructively.

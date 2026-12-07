@@ -34,7 +34,7 @@ export default async function InsightPage({ params }: Props) {
           <div className="container-article py-10 md:py-14">
             <Link
               href="/insights"
-              className="category-tag hover:text-brand-red-dark transition-colors"
+              className="category-tag hover:text-brand-green-dark transition-colors"
             >
               {insight.category}
             </Link>
@@ -75,7 +75,7 @@ export default async function InsightPage({ params }: Props) {
                 className="article-card"
               >
                 <p className="category-tag text-[10px] mb-1">{article.category}</p>
-                <h3 className="text-sm font-semibold text-ink-900 group-hover:text-brand-red transition-colors leading-snug">
+                <h3 className="text-sm font-semibold text-ink-900 group-hover:text-brand-green transition-colors leading-snug">
                   {article.title}
                 </h3>
               </Link>

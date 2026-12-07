@@ -4,7 +4,7 @@ description: "Practical guidance on conducting meaningful reference checks that 
 category: "Hiring"
 date: "2016-04-25"
 tags: ["reference checks", "hiring", "recruitment", "due diligence"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## Why Reference Checks Still Matter

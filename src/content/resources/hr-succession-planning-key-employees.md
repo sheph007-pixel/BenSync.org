@@ -4,7 +4,7 @@ description: "How to develop and implement succession plans for critical roles t
 category: "Leadership"
 date: "2026-01-15"
 tags: ["succession planning", "leadership", "talent management", "retention"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## The Importance of Succession Planning

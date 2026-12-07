@@ -4,7 +4,7 @@ description: "Current salary threshold requirements for exempt employee classifi
 category: "Compliance"
 date: "2026-01-15"
 tags: ["FLSA", "exempt employees", "salary threshold", "overtime"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## Federal Salary Threshold Overview

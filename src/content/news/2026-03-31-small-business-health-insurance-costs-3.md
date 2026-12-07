@@ -3,7 +3,7 @@ title: "Health Insurance Costs Remain Top Concern for Small Employers"
 description: "Rising premiums continue to challenge small businesses, but several strategies can help manage costs without cutting coverage."
 category: "Benefits & Compensation"
 date: "2026-03-31"
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## The Challenge
@@ -31,7 +31,7 @@ Employers have several options for controlling health insurance expenses:
 
 ## The Role of Employer Associations
 
-Employer associations like AEA can help small businesses access benefits programs and group purchasing arrangements that may otherwise be available only to larger organizations. By pooling purchasing power across many small employers, associations may be able to negotiate more competitive rates and plan options.
+Employer associations like BenSync Association can help small businesses access benefits programs and group purchasing arrangements that may otherwise be available only to larger organizations. By pooling purchasing power across many small employers, associations may be able to negotiate more competitive rates and plan options.
 
 ## What to Do Now
 

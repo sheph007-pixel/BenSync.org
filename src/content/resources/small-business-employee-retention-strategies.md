@@ -4,7 +4,7 @@ description: "Cost-effective approaches small businesses can use to retain top t
 category: "Small Business"
 date: "2015-11-14"
 tags: ["retention", "small business", "employee engagement", "compensation"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## The Small Business Retention Challenge

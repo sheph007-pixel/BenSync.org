@@ -4,7 +4,7 @@ description: "Strategic workforce planning approaches tailored for small and mid
 category: "Small Business"
 date: "2026-01-15"
 tags: ["workforce planning", "small business", "talent strategy", "labor market", "Current Year"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 featured: false
 ---
 

@@ -4,7 +4,7 @@ description: "A guide for employers on handling involuntary termination meetings
 category: "HR Management"
 date: "2026-01-15"
 tags: ["termination", "employee relations", "HR", "management"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 Terminating an employee is one of the most difficult tasks a manager faces. How you conduct the termination meeting affects the departing employee's dignity, the remaining team's morale, and your organization's legal exposure. Preparation and professionalism are essential.

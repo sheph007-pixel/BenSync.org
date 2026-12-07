@@ -4,7 +4,7 @@ description: "How to prepare your compensation practices for the growing movemen
 category: "HR Management"
 date: "2019-07-08"
 tags: ["salary transparency", "compensation", "pay equity", "compliance"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## The Transparency Trend

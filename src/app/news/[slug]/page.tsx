@@ -28,7 +28,7 @@ export default async function NewsArticlePage({ params }: Props) {
       <article>
         <header className="border-b border-ink-100">
           <div className="container-article py-10 md:py-14">
-            <Link href="/news" className="category-tag hover:text-brand-red-dark transition-colors">
+            <Link href="/news" className="category-tag hover:text-brand-green-dark transition-colors">
               {item.category}
             </Link>
             <h1 className="font-serif text-3xl md:text-5xl font-bold text-ink-900 mt-3 leading-tight">
@@ -59,7 +59,7 @@ export default async function NewsArticlePage({ params }: Props) {
               {allNews.map((n) => (
                 <Link key={n.slug} href={`/news/${n.slug}`} className="block group">
                   <p className="category-tag text-[10px] mb-1">{n.category}</p>
-                  <h3 className="text-sm font-semibold text-ink-900 group-hover:text-brand-red transition-colors leading-snug">
+                  <h3 className="text-sm font-semibold text-ink-900 group-hover:text-brand-green transition-colors leading-snug">
                     {n.title}
                   </h3>
                 </Link>

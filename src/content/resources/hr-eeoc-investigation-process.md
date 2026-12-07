@@ -4,7 +4,7 @@ description: "Step-by-step guidance for employers facing an EEOC charge of discr
 category: "HR Management"
 date: "2026-01-15"
 tags: ["EEOC", "discrimination", "investigation", "compliance"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## Receiving an EEOC Charge

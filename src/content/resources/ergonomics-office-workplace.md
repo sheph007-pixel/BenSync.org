@@ -4,7 +4,7 @@ description: "How employers can implement cost-effective ergonomic improvements 
 category: "Safety"
 date: "2017-10-30"
 tags: ["ergonomics", "workplace safety", "workers compensation", "office safety"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## The Business Case for Ergonomics

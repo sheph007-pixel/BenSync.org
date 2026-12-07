@@ -35,7 +35,7 @@ export function getAllBriefings(): BriefingItem[] {
         type: data.type || 'monthly-briefing',
         date: data.date || '2025-01-01',
         month: data.month || data.date?.substring(0, 7) || '2025-01',
-        author: data.author || 'AEA Editorial Team',
+        author: data.author || 'BenSync Association Editorial Team',
         tags: data.tags || [],
       };
     })
@@ -55,7 +55,7 @@ export async function getBriefingBySlug(slug: string): Promise<BriefingItem | nu
     type: data.type || 'monthly-briefing',
     date: data.date || '2025-01-01',
     month: data.month || data.date?.substring(0, 7) || '2025-01',
-    author: data.author || 'AEA Editorial Team',
+    author: data.author || 'BenSync Association Editorial Team',
     tags: data.tags || [],
     contentHtml: processedContent.toString(),
   };

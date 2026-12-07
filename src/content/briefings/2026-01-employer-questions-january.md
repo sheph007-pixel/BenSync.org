@@ -4,13 +4,13 @@ description: "Answers to the most common employer questions in January 2026, cov
 type: "employer-questions"
 date: "2026-01-15"
 month: "2026-01"
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 tags: ["employer-questions", "compliance", "AI-policy", "wage-thresholds", "remote-work", "taxes", "Q1-2026"]
 ---
 
 # What Employers Are Asking: January 2026
 
-Each month, AEA compiles the most frequently raised questions from employers navigating the current regulatory environment. Here are the topics generating the most discussion as we enter Q1 2026.
+Each month, BenSync Association compiles the most frequently raised questions from employers navigating the current regulatory environment. Here are the topics generating the most discussion as we enter Q1 2026.
 
 ## 1. What are the key compliance deadlines I should have on my calendar for Q1 2026?
 
@@ -69,4 +69,4 @@ Employers offering remote or hybrid arrangements should review their policies at
 
 ---
 
-*This briefing is prepared by the AEA Editorial Team based on publicly available regulatory guidance, employment law developments, and employer-reported trends. Individual data from AEA members is never disclosed. All analysis reflects general observations and should not be treated as legal advice. Consult qualified counsel for guidance on specific situations.*
+*This briefing is prepared by the BenSync Association Editorial Team based on publicly available regulatory guidance, employment law developments, and employer-reported trends. Individual data from BenSync Association members is never disclosed. All analysis reflects general observations and should not be treated as legal advice. Consult qualified counsel for guidance on specific situations.*

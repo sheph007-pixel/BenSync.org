@@ -4,7 +4,7 @@ description: "How to create a genuine safety culture where employees actively pa
 category: "Safety"
 date: "2025-03-20"
 tags: ["safety culture", "OSHA", "workplace safety", "injury prevention", "leadership"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## Compliance Is Not Culture

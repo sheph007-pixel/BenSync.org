@@ -4,7 +4,7 @@ description: "How Oregon employers in retail, hospitality, and food service must
 category: "Compliance"
 date: "2026-01-15"
 tags: ["oregon", "predictive scheduling", "fair workweek", "compliance"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## Oregon's Fair Work Week Act

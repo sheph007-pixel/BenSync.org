@@ -4,7 +4,7 @@ description: "What employers need to know about the Uniformed Services Employmen
 category: "Compliance"
 date: "2019-12-16"
 tags: ["USERRA", "military leave", "compliance", "veterans"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## What USERRA Covers

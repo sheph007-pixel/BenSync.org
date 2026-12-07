@@ -4,7 +4,7 @@ description: "Practical approaches for small and mid-sized employers to develop 
 category: "Leadership"
 date: "2017-06-28"
 tags: ["leadership development", "management training", "succession planning", "small business"]
-author: "AEA Editorial Team"
+author: "BenSync Association Editorial Team"
 ---
 
 ## The Leadership Gap in Smaller Organizations
