@@ -2,7 +2,6 @@ import type { Metadata, Viewport } from 'next';
 import './globals.css';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
-import LiveAgent from '@/components/LiveAgent';
 import ClientProviders from '@/components/ClientProviders';
 
 export const viewport: Viewport = {
@@ -33,9 +32,9 @@ export const metadata: Metadata = {
     'AI HR tools',
   ],
   icons: {
-    icon: '/favicon.svg',
-    shortcut: '/favicon.svg',
-    apple: '/icon.svg',
+    icon: '/favicon-32.png',
+    shortcut: '/favicon-32.png',
+    apple: '/apple-touch-icon.png',
   },
   appleWebApp: {
     capable: true,
@@ -73,12 +72,19 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
+      <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
+        <link
+          rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:wght@400;500;600;700;800&display=swap"
+        />
+      </head>
       <body className="font-sans antialiased">
         <ClientProviders>
           <Header />
           <main className="min-h-screen">{children}</main>
           <Footer />
-          <LiveAgent />
         </ClientProviders>
       </body>
     </html>

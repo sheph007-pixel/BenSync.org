@@ -41,7 +41,7 @@ export default function ComplianceCheckerPage() {
           <Link href="/tools" className="category-tag hover:text-brand-green-dark transition-colors">
             AI Tools
           </Link>
-          <h1 className="font-serif text-3xl md:text-4.5xl font-bold text-ink-900 mt-2">
+          <h1 className="font-display text-3xl md:text-4.5xl font-bold text-ink-900 mt-2">
             Compliance Checker
           </h1>
           <p className="mt-3 text-ink-500 max-w-2xl">
@@ -119,7 +119,7 @@ export default function ComplianceCheckerPage() {
               )}
               {!result && !loading && (
                 <div className="bg-ink-50 border border-ink-100 rounded p-8 text-center">
-                  <p className="font-serif text-lg font-bold text-ink-900 mb-2">Your compliance checklist</p>
+                  <p className="font-display text-lg font-bold text-ink-900 mb-2">Your compliance checklist</p>
                   <p className="text-sm text-ink-400">
                     Select your state, employee count, and industry to generate a personalized compliance checklist covering federal, state, and industry-specific requirements.
                   </p>

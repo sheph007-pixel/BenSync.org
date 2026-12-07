@@ -29,7 +29,7 @@ export default function NewsPage() {
                 className="block py-6 first:pt-0 group"
               >
                 <p className="category-tag text-[10px] mb-1.5">{item.category}</p>
-                <h2 className="font-serif text-lg font-bold text-ink-900 group-hover:text-brand-green transition-colors leading-snug">
+                <h2 className="font-display text-lg font-bold text-ink-900 group-hover:text-brand-green transition-colors leading-snug">
                   {item.title}
                 </h2>
                 <p className="text-sm text-ink-500 mt-2 leading-relaxed">

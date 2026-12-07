@@ -18,7 +18,7 @@ export default function BriefingsPage() {
     <>
       <section className="border-b border-ink-100">
         <div className="container-wide py-8 md:py-12">
-          <h1 className="font-serif text-3xl md:text-4.5xl font-bold text-ink-900">
+          <h1 className="font-display text-3xl md:text-4.5xl font-bold text-ink-900">
             Employer Briefings & Insights
           </h1>
           <p className="mt-3 text-ink-500 max-w-2xl">
@@ -63,7 +63,7 @@ export default function BriefingsPage() {
               className="block max-w-3xl group"
             >
               <p className="category-tag mb-2">{getTypeLabel(featured.type)}</p>
-              <h2 className="font-serif text-2xl md:text-4xl font-bold text-ink-900 group-hover:text-brand-green transition-colors leading-tight">
+              <h2 className="font-display text-2xl md:text-4xl font-bold text-ink-900 group-hover:text-brand-green transition-colors leading-tight">
                 {featured.title}
               </h2>
               <p className="mt-3 text-ink-500 text-lg leading-relaxed">
@@ -95,7 +95,7 @@ export default function BriefingsPage() {
                     >
                       <div className="flex items-start justify-between gap-4">
                         <div className="flex-1 min-w-0">
-                          <h3 className="font-serif text-base font-bold text-ink-900 group-hover:text-brand-green transition-colors leading-snug">
+                          <h3 className="font-display text-base font-bold text-ink-900 group-hover:text-brand-green transition-colors leading-snug">
                             {item.title}
                           </h3>
                           <p className="text-sm text-ink-500 mt-1 line-clamp-2">

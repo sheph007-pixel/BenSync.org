@@ -11,7 +11,7 @@ export default function PageHero({ title, subtitle, breadcrumb }: PageHeroProps)
         {breadcrumb && (
           <p className="category-tag mb-3">{breadcrumb}</p>
         )}
-        <h1 className="font-serif text-3xl md:text-5xl font-bold text-ink-900 max-w-3xl leading-tight">
+        <h1 className="font-display text-3xl md:text-5xl font-bold text-ink-900 max-w-3xl leading-tight">
           {title}
         </h1>
         {subtitle && (

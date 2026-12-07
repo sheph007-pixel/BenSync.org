@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import VerifiedBadge from '@/components/VerifiedBadge';
+import Logo from '@/components/Logo';
 
 const topics = [
   'Compliance',
@@ -45,10 +46,8 @@ export default function Footer() {
         <div className="grid grid-cols-2 md:grid-cols-5 gap-8 lg:gap-12">
           {/* Brand */}
           <div className="col-span-2 md:col-span-2">
-            <Link href="/" className="inline-block">
-              <span className="text-2xl font-serif font-bold tracking-tight">
-                BenSync Association
-              </span>
+            <Link href="/" className="inline-block" aria-label="BenSync Association home">
+              <Logo variant="dark" height={30} />
             </Link>
             <p className="mt-3 text-sm text-ink-400 leading-relaxed max-w-xs">
               BenSync Association is a national employer association

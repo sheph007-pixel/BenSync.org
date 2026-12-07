@@ -35,7 +35,7 @@ export default function MemberLoginPage() {
     <>
       <section className="border-b border-ink-100">
         <div className="container-wide py-12 md:py-16">
-          <h1 className="font-serif text-3xl md:text-4.5xl font-bold text-ink-900">
+          <h1 className="font-display text-3xl md:text-4.5xl font-bold text-ink-900">
             Member Login
           </h1>
           <p className="mt-3 text-ink-500 max-w-xl">

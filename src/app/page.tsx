@@ -20,7 +20,7 @@ export default function HomePage() {
             <p className="text-xs font-bold uppercase tracking-widest text-brand-green mb-4">
               National Employer Association - Est. 2013
             </p>
-            <h1 className="font-serif text-4xl md:text-5.5xl font-bold text-white leading-tight">
+            <h1 className="font-display text-4xl md:text-5.5xl font-bold text-white leading-tight">
               Helping employers operate with confidence
             </h1>
             <p className="mt-6 text-lg text-ink-300 leading-relaxed max-w-2xl">
@@ -50,7 +50,7 @@ export default function HomePage() {
       <section className="section-padding">
         <div className="container-wide">
           <div className="text-center mb-12">
-            <h2 className="font-serif text-2xl md:text-3xl font-bold text-ink-900">
+            <h2 className="font-display text-2xl md:text-3xl font-bold text-ink-900">
               What BenSync Association provides for employers
             </h2>
             <p className="mt-3 text-ink-500 max-w-xl mx-auto">
@@ -86,7 +86,7 @@ export default function HomePage() {
                 href={pillar.href}
                 className="block border border-ink-100 rounded p-6 hover:border-ink-300 hover:shadow-md transition-all duration-200 group"
               >
-                <h3 className="font-serif text-lg font-bold text-ink-900 group-hover:text-brand-green transition-colors">
+                <h3 className="font-display text-lg font-bold text-ink-900 group-hover:text-brand-green transition-colors">
                   {pillar.title}
                 </h3>
                 <p className="mt-2 text-sm text-ink-500 leading-relaxed">
@@ -106,7 +106,7 @@ export default function HomePage() {
               <p className="text-xs font-bold uppercase tracking-widest text-brand-green mb-3">
                 AI-Powered
               </p>
-              <h2 className="font-serif text-2xl md:text-3xl font-bold text-white">
+              <h2 className="font-display text-2xl md:text-3xl font-bold text-white">
                 Employer tools that work as hard as you do
               </h2>
               <p className="mt-4 text-ink-400 leading-relaxed">
@@ -152,7 +152,7 @@ export default function HomePage() {
         <div className="container-wide">
           <div className="grid lg:grid-cols-2 gap-12">
             <div>
-              <h2 className="font-serif text-2xl md:text-3xl font-bold text-ink-900">
+              <h2 className="font-display text-2xl md:text-3xl font-bold text-ink-900">
                 Why employers join BenSync Association
               </h2>
               <p className="mt-3 text-ink-500 leading-relaxed">
@@ -183,7 +183,7 @@ export default function HomePage() {
               </div>
             </div>
             <div className="bg-ink-50 border border-ink-100 rounded p-8">
-              <h3 className="font-serif text-xl font-bold text-ink-900 mb-6">
+              <h3 className="font-display text-xl font-bold text-ink-900 mb-6">
                 Resources for every employer need
               </h3>
               <div className="space-y-5">
@@ -215,7 +215,7 @@ export default function HomePage() {
                 <p className="text-xs font-bold uppercase tracking-widest text-brand-green mb-1">
                   Institutional Research
                 </p>
-                <h2 className="font-serif text-2xl font-bold text-ink-900">
+                <h2 className="font-display text-2xl font-bold text-ink-900">
                   Employer Briefings & Outlook
                 </h2>
               </div>
@@ -237,7 +237,7 @@ export default function HomePage() {
                     <p className="category-tag text-[10px] mb-2">
                       {getTypeLabel(latestBriefing.type)}
                     </p>
-                    <h3 className="font-serif text-xl md:text-2xl font-bold text-ink-900 group-hover:text-brand-green transition-colors leading-snug">
+                    <h3 className="font-display text-xl md:text-2xl font-bold text-ink-900 group-hover:text-brand-green transition-colors leading-snug">
                       {latestBriefing.title}
                     </h3>
                     <p className="text-ink-500 mt-2 leading-relaxed">
@@ -289,7 +289,7 @@ export default function HomePage() {
         <section className="border-t border-ink-100 section-padding">
           <div className="container-wide">
             <div className="flex items-center justify-between mb-8">
-              <h2 className="font-serif text-2xl font-bold text-ink-900">
+              <h2 className="font-display text-2xl font-bold text-ink-900">
                 Employer News
               </h2>
               <Link href="/news" className="text-sm font-semibold text-brand-green hover:text-brand-green-dark">
@@ -318,7 +318,7 @@ export default function HomePage() {
       <section className="border-t border-ink-100 section-padding">
         <div className="container-wide">
           <div className="flex items-center justify-between mb-8">
-            <h2 className="font-serif text-2xl font-bold text-ink-900">
+            <h2 className="font-display text-2xl font-bold text-ink-900">
               Latest from BenSync Association
             </h2>
             <Link href="/resources" className="text-sm font-semibold text-brand-green hover:text-brand-green-dark">
@@ -333,7 +333,7 @@ export default function HomePage() {
                 className="block group"
               >
                 <p className="category-tag text-[10px] mb-1.5">{article.category}</p>
-                <h3 className="font-serif text-base font-bold text-ink-900 group-hover:text-brand-green transition-colors leading-snug">
+                <h3 className="font-display text-base font-bold text-ink-900 group-hover:text-brand-green transition-colors leading-snug">
                   {article.title}
                 </h3>
                 <p className="text-sm text-ink-500 mt-2 line-clamp-2 leading-relaxed">
@@ -350,19 +350,19 @@ export default function HomePage() {
         <div className="container-wide py-12">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
             <div>
-              <p className="text-3xl font-serif font-bold text-ink-900">2013</p>
+              <p className="text-3xl font-display font-bold text-ink-900">2013</p>
               <p className="text-xs text-ink-500 mt-1 uppercase tracking-wide">Established</p>
             </div>
             <div>
-              <p className="text-3xl font-serif font-bold text-ink-900">50</p>
+              <p className="text-3xl font-display font-bold text-ink-900">50</p>
               <p className="text-xs text-ink-500 mt-1 uppercase tracking-wide">States Served</p>
             </div>
             <div>
-              <p className="text-3xl font-serif font-bold text-ink-900">2-500</p>
+              <p className="text-3xl font-display font-bold text-ink-900">2-500</p>
               <p className="text-xs text-ink-500 mt-1 uppercase tracking-wide">Employees Per Member</p>
             </div>
             <div>
-              <p className="text-3xl font-serif font-bold text-ink-900">All</p>
+              <p className="text-3xl font-display font-bold text-ink-900">All</p>
               <p className="text-xs text-ink-500 mt-1 uppercase tracking-wide">Industries Served</p>
             </div>
           </div>

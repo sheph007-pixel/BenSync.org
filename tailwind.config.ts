@@ -33,9 +33,13 @@ const config: Config = {
         },
       },
       fontFamily: {
-        serif: ['Georgia', '"Times New Roman"', 'Times', 'serif'],
+        // Google Sans Flex, matching bensync.com (loaded in app/layout.tsx)
         sans: [
-          '-apple-system', 'BlinkMacSystemFont', '"Segoe UI"', 'Roboto',
+          '"Google Sans Flex"', '-apple-system', 'BlinkMacSystemFont', '"Segoe UI"', 'Roboto',
+          '"Helvetica Neue"', 'Arial', 'sans-serif',
+        ],
+        display: [
+          '"Google Sans Flex"', '-apple-system', 'BlinkMacSystemFont', '"Segoe UI"', 'Roboto',
           '"Helvetica Neue"', 'Arial', 'sans-serif',
         ],
       },
