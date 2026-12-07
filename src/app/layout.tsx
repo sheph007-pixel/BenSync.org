@@ -15,13 +15,15 @@ export const metadata: Metadata = {
   metadataBase: new URL('https://www.bensync.org'),
   title: {
     default:
-      'BenSync Association | HR Compliance, Risk Management & Employer Tools',
+      'BenSync Association | The Employee Benefits Association for Employers',
     template: '%s | BenSync Association',
   },
   description:
-    'BenSync Association is a national employer association providing AI-powered HR tools, compliance guidance, risk management, and cost-saving programs for businesses with 2-500 employees.',
+    'BenSync Association is a national association for employers and benefits professionals, providing benefits compliance guidance, education, AI-powered tools, and access to group benefits programs for organizations with 2-500 employees.',
   keywords: [
+    'employee benefits association',
     'employer association',
+    'benefits compliance',
     'HR compliance',
     'employer resources',
     'small business support',
@@ -59,9 +61,9 @@ export const metadata: Metadata = {
     type: 'website',
     siteName: 'BenSync Association',
     title:
-      'BenSync Association | HR Compliance, Risk Management & Employer Tools',
+      'BenSync Association | The Employee Benefits Association for Employers',
     description:
-      'BenSync Association is a national employer association providing AI-powered HR tools, compliance guidance, risk management, and cost-saving programs for businesses with 2-500 employees.',
+      'BenSync Association is a national association for employers and benefits professionals, providing benefits compliance guidance, education, AI-powered tools, and access to group benefits programs for organizations with 2-500 employees.',
   },
 };
 

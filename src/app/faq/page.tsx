@@ -5,7 +5,7 @@ import CTASection from '@/components/CTASection';
 
 export const metadata: Metadata = {
   title: 'FAQ',
-  description: 'Frequently asked questions about BenSync Association membership, resources, programs, and employer support.',
+  description: 'Frequently asked questions about BenSync Association membership, benefits programs, compliance resources, and tools.',
 };
 
 const faqs = [
@@ -14,15 +14,19 @@ const faqs = [
     items: [
       {
         q: 'What is the BenSync Association?',
-        a: 'BenSync Association is a national employer association founded in 2013 in Vermont. We help employers across the United States operate more efficiently, stay compliant, reduce costs, and access practical tools and support. Our headquarters is at 159 Bank Street, Fourth Floor, Burlington, VT 05401, with a member services office in Vestavia Hills, Alabama.',
+        a: 'BenSync Association is a national association for employers and benefits professionals, founded in 2013 in Vermont. We help members offer competitive employee benefits, manage them with confidence, and stay compliant, with education, practical tools, and group programs. Our headquarters is at 159 Bank Street, Fourth Floor, Burlington, VT 05401, with a member services office in Vestavia Hills, Alabama.',
       },
       {
         q: 'Who is BenSync Association for?',
-        a: 'BenSync Association serves employer groups with approximately 2-500 employees across all industries. Our members include small businesses, growing companies, and established organizations that need practical, reliable resources for managing their workforce.',
+        a: 'BenSync Association serves employer groups with approximately 2-500 employees across all industries, and the professionals who run their benefits: owners, HR and benefits leaders, and the brokers and advisors who support them.',
+      },
+      {
+        q: 'Is BenSync Association the same organization as American Employers Alliance?',
+        a: 'Yes. American Employers Alliance is now BenSync Association. The organization, its members, and its 2013 founding are the same; the new name reflects our focus on employee benefits.',
       },
       {
         q: 'Is BenSync Association an insurance company?',
-        a: 'No. BenSync Association is an employer association. While we do offer access to insurance and benefits programs as part of our membership, these are optional. Most of our value comes from compliance resources, employer tools, and cost-saving programs that have nothing to do with insurance.',
+        a: 'No. BenSync Association is an association, not an insurance company or carrier. Employee benefits are our focus: we provide benefits compliance guidance, education, and tools, and members can access group benefits programs through our partners and private programs.',
       },
     ],
   },
@@ -31,11 +35,11 @@ const faqs = [
     items: [
       {
         q: 'What does BenSync Association membership include?',
-        a: 'All members receive access to the Resource Center, compliance alerts and updates, HR templates and checklists, employer tools, and group purchasing programs.',
+        a: 'All members receive access to group benefits programs, benefits and employment compliance alerts, employer briefings, the Resource Center, HR templates and checklists, employer tools, and group purchasing programs.',
       },
       {
         q: 'How much does membership cost?',
-        a: 'Contact us for current membership details. Most members find that the savings from cost-reduction programs and the value of compliance resources more than cover the annual membership fee.',
+        a: 'Contact us for current membership details. Most members find that the value of group programs and compliance resources more than covers the annual membership fee.',
       },
       {
         q: 'Is membership annual?',
@@ -43,7 +47,7 @@ const faqs = [
       },
       {
         q: 'Do I need to buy insurance to be a member?',
-        a: 'No. Benefits and insurance programs are entirely optional. Many members join BenSync Association solely for the compliance resources, employer tools, and cost-saving programs. You receive full membership value without ever participating in a benefits program.',
+        a: 'No. Membership never requires you to enroll in a benefits or insurance program. Members receive our compliance guidance, education, and tools whether or not they participate, and our group programs are there for members who want them.',
       },
     ],
   },
@@ -52,7 +56,7 @@ const faqs = [
     items: [
       {
         q: 'What kind of resources does BenSync Association provide?',
-        a: 'Our Resource Center includes guides on HR management, compliance checklists, hiring best practices, operational frameworks, policy templates, and more. We also publish regular insights and compliance updates. Resources are written specifically for employers - practical and actionable.',
+        a: 'Our Resource Center includes guides on employee benefits, benefits compliance, HR management, compliance checklists, hiring best practices, operational frameworks, policy templates, and more. We also publish regular insights and compliance updates. Resources are written specifically for employers - practical and actionable.',
       },
       {
         q: 'How often are resources updated?',
@@ -65,15 +69,15 @@ const faqs = [
     ],
   },
   {
-    category: 'Programs & Benefits',
+    category: 'Benefits & Programs',
     items: [
+      {
+        q: 'What benefits programs does BenSync Association offer?',
+        a: 'BenSync Association members can access competitive employee benefits options through our network of partners and private programs. We also offer supplemental benefits such as dental, vision, life, and disability coverage, available to eligible members.',
+      },
       {
         q: 'What cost-saving programs are available?',
         a: 'Members can access group purchasing programs for workers\' compensation, business insurance, payroll and HR technology, office supplies, professional services, and employee perks. These programs leverage our collective membership size to negotiate better rates.',
-      },
-      {
-        q: 'What benefits programs does BenSync Association offer?',
-        a: 'BenSync Association members can access competitive employee benefits options through our network of partners and private programs. We also offer supplemental benefits such as dental, vision, life, and disability coverage. These programs are optional and available to eligible members.',
       },
       {
         q: 'Are benefits programs available in all states?',

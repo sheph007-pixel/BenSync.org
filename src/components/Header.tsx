@@ -2,17 +2,18 @@
 
 import Link from 'next/link';
 import { useState } from 'react';
+import { usePathname } from 'next/navigation';
 import { useMember } from '@/components/MemberContext';
 import SearchDialog from '@/components/SearchDialog';
 import Logo from '@/components/Logo';
 
 const publicNavLinks = [
-  { name: 'About', href: '/about' },
+  { name: 'Benefits', href: '/benefits-programs' },
   { name: 'Membership', href: '/membership' },
   { name: 'Resources', href: '/resources' },
   { name: 'Briefings', href: '/briefings' },
   { name: 'AI Tools', href: '/tools' },
-  { name: 'Outlook', href: '/outlook' },
+  { name: 'About', href: '/about' },
   { name: 'Contact', href: '/contact' },
 ];
 
@@ -29,6 +30,8 @@ export default function Header() {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
   const { member, isMember, logout } = useMember();
+  const pathname = usePathname();
+  const isActive = (href: string) => pathname === href || pathname.startsWith(`${href}/`);
 
   const navLinks = isMember ? memberNavLinks : publicNavLinks;
 
@@ -39,7 +42,7 @@ export default function Header() {
       <div className="bg-ink-900">
         <div className="container-wide flex items-center justify-between h-8">
           <p className="text-xs text-ink-400 hidden sm:block">
-            National Employer Association - Est. 2013
+            National Employee Benefits Association - Est. 2013
           </p>
           <div className="flex items-center gap-4 ml-auto">
             {isMember ? (
@@ -64,7 +67,7 @@ export default function Header() {
                 </Link>
                 <Link
                   href="/membership"
-                  className="text-xs font-semibold text-white hover:text-brand-green transition-colors"
+                  className="text-xs font-semibold text-brand-accent hover:text-white transition-colors"
                 >
                   Become a Member
                 </Link>
@@ -76,21 +79,22 @@ export default function Header() {
 
       {/* Main nav */}
       <div className="container-wide">
-        <div className="flex items-center justify-between h-16">
+        <div className="flex items-center justify-between h-[4.5rem]">
           <Link href="/" className="flex items-center shrink-0" aria-label="BenSync Association home">
             <Logo variant="light" height={26} />
           </Link>
 
           {/* Desktop Nav */}
-          <nav className="hidden lg:flex items-center gap-1">
+          <nav className="hidden lg:flex items-center gap-1 self-stretch" aria-label="Main">
             {navLinks.map((link) => (
               <Link
                 key={link.name}
                 href={link.href}
-                className={`px-3 py-2 text-sm font-medium transition-colors ${
-                  (link.name === 'AI Tools' && !isMember) || link.name === 'Member Portal'
-                    ? 'text-brand-green hover:text-brand-green-dark font-semibold'
-                    : 'text-ink-600 hover:text-ink-900'
+                aria-current={isActive(link.href) ? 'page' : undefined}
+                className={`relative flex items-center self-stretch px-3 text-sm font-medium transition-colors after:absolute after:inset-x-3 after:bottom-0 after:h-[3px] ${
+                  isActive(link.href)
+                    ? 'text-ink-900 after:bg-brand-green'
+                    : 'text-ink-600 hover:text-ink-900 after:bg-transparent hover:after:bg-ink-200'
                 }`}
               >
                 {link.name}

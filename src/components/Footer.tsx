@@ -3,12 +3,12 @@ import VerifiedBadge from '@/components/VerifiedBadge';
 import Logo from '@/components/Logo';
 
 const topics = [
+  'Benefits',
   'Compliance',
   'HR Management',
   'Hiring',
   'Operations',
   'Workplace Culture',
-  'Benefits',
   'Leadership',
   'Safety',
   'Technology',
@@ -24,6 +24,7 @@ const footerLinks = {
     { name: 'FAQ', href: '/faq' },
   ],
   'For Employers': [
+    { name: 'Benefits Programs', href: '/benefits-programs' },
     { name: 'All Articles', href: '/resources' },
     { name: 'Employer Briefings', href: '/briefings' },
     { name: 'Employer Outlook', href: '/outlook' },
@@ -31,7 +32,6 @@ const footerLinks = {
     { name: 'HR & Compliance', href: '/hr-compliance' },
     { name: 'Employer Tools', href: '/employer-tools' },
     { name: 'Programs & Savings', href: '/programs-savings' },
-    { name: 'Benefits Programs', href: '/benefits-programs' },
   ],
   Legal: [
     { name: 'Privacy Policy', href: '/privacy-policy' },
@@ -50,13 +50,13 @@ export default function Footer() {
               <Logo variant="dark" height={30} />
             </Link>
             <p className="mt-3 text-sm text-ink-400 leading-relaxed max-w-xs">
-              BenSync Association is a national employer association
-              helping businesses with 2-500 employees operate efficiently, stay
-              compliant, and reduce costs.
+              BenSync Association is a national association helping employers
+              and benefits professionals build, manage, and stay compliant with
+              employee benefits for organizations with 2-500 employees.
             </p>
             <div className="mt-4 text-xs text-ink-500 space-y-1">
               <p>159 Bank Street, Fourth Floor, Burlington, VT 05401</p>
-              <p>Founded 2013</p>
+              <p>Founded 2013 &middot; Formerly American Employers Alliance</p>
             </div>
           </div>
 
@@ -91,7 +91,7 @@ export default function Footer() {
             {topics.map((topic) => (
               <Link
                 key={topic}
-                href={`/resources?category=${encodeURIComponent(topic)}`}
+                href={`/resources#${topic.toLowerCase().replace(/\s+/g, '-')}`}
                 className="text-sm text-ink-400 hover:text-white transition-colors"
               >
                 {topic}
@@ -105,7 +105,7 @@ export default function Footer() {
           <p>&copy; {new Date().getFullYear()} BenSync Association. All rights reserved.</p>
           <VerifiedBadge />
           <p className="mt-2 md:mt-0">
-            A national employer association
+            The employee benefits association
           </p>
         </div>
       </div>

@@ -29,10 +29,10 @@ export default function BenefitsProgramsPage() {
               pricing that are typically only available to larger organizations.
             </p>
             <p className="text-ink-500 leading-relaxed">
-              <strong className="text-ink-900">These programs are entirely optional.</strong>{' '}
-              BenSync Association membership provides substantial value through compliance resources,
-              employer tools, and cost-saving programs even for members who never
-              participate in benefits programs.
+              <strong className="text-ink-900">Enrolling is always your choice.</strong>{' '}
+              Every member receives BenSync Association&apos;s benefits compliance
+              guidance, education, and tools, whether they use these programs or
+              manage benefits on their own.
             </p>
           </div>
 

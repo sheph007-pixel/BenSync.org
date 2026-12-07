@@ -5,7 +5,7 @@ import { getAllResources, getCategories, getFeaturedContent } from '@/lib/conten
 export const metadata: Metadata = {
   title: 'Articles & Resources',
   description:
-    'Practical guides, compliance updates, and employer resources covering HR, hiring, operations, workplace culture, and more.',
+    'Practical guides and compliance updates on employee benefits, HR, hiring, operations, and more, for employers and benefits professionals.',
 };
 
 export default function ResourcesPage() {

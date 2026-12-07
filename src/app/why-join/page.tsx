@@ -6,74 +6,74 @@ import CTASection from '@/components/CTASection';
 export const metadata: Metadata = {
   title: 'Why Join BenSync Association',
   description:
-    'See why employers across the country rely on BenSync Association for compliance support, HR resources, cost savings, and practical tools.',
+    'Why employers and benefits professionals join BenSync Association: group benefits programs, benefits compliance support, education, and practical tools.',
 };
 
 const reasons = [
   {
-    title: 'Stay compliant without a legal department',
+    title: 'Offer better benefits through group programs',
     description:
-      'Employment law changes constantly at the federal, state, and local level. BenSync Association monitors those changes and delivers plain-language guidance so you can stay current without hiring a team of lawyers.',
+      'Smaller employers rarely get the plan options or pricing that larger organizations do. Through BenSync Association\'s partners and private programs, members can access competitive health coverage and supplemental benefits with the scale of a group. Enrolling is always your choice.',
     details: [
-      'Regulatory change alerts delivered as they happen',
-      'Plain-language compliance guides for complex topics',
+      'Competitive group health coverage options',
+      'Dental, vision, life, and disability coverage',
+      'Voluntary and supplemental benefits',
+      'Benefits administration support',
+    ],
+  },
+  {
+    title: 'Stay compliant with benefits and employment law',
+    description:
+      'Benefits rules change constantly, and so do the employment laws around them. BenSync Association monitors federal and state developments and turns them into plain-language guidance you can act on.',
+    details: [
+      'Alerts on ACA, ERISA, COBRA, HIPAA, and parity rules',
+      'Plain-language guides for complex compliance topics',
       'State-by-state comparisons for multi-state employers',
       'Checklists and audit tools for self-assessment',
     ],
   },
   {
-    title: 'Access resources built for your size',
+    title: 'Plan with better information',
     description:
-      'Most HR resources are written for large enterprises or for HR professionals. BenSync Association resources are designed specifically for businesses with 2-500 employees - practical, actionable, and written for employers.',
+      'Good benefits decisions start with knowing what is changing. Members receive regular briefings and analysis prepared by the BenSync Association Editorial Team.',
     details: [
+      'Monthly employer briefings',
+      'Compliance alerts and trend reports',
+      'Industry snapshots',
+      'The Employer Outlook dashboard',
+    ],
+  },
+  {
+    title: 'Get tools built for your size',
+    description:
+      'Most benefits and HR resources are written for large enterprises. BenSync Association tools and templates are designed for organizations with 2-500 employees and the professionals who support them.',
+    details: [
+      'AI-powered advisor and compliance checker',
+      'Policy reviewer and document generator',
       'Employee handbook templates and policy guides',
-      'Hiring and onboarding checklists',
-      'Performance management frameworks',
-      'Termination procedures and documentation guides',
+      'Calculators, checklists, and planning worksheets',
     ],
   },
   {
-    title: 'Reduce costs through group purchasing',
+    title: 'Reduce costs beyond benefits',
     description:
-      'As an individual employer, you lack the purchasing power of larger organizations. Through BenSync Association, members access group rates on insurance, supplies, professional services, and technology.',
+      'Group buying power doesn\'t stop at benefits. Members also access group rates on business insurance, professional services, and technology.',
     details: [
-      'Insurance programs with group pricing',
+      'Workers\' compensation and risk management programs',
+      'Business insurance with group pricing',
       'Discounted professional services',
-      'Technology and office supply programs',
-      'Workers\' compensation and risk management solutions',
+      'Payroll, HR technology, and office supply programs',
     ],
   },
   {
-    title: 'Operate more efficiently',
+    title: 'Join a national benefits community',
     description:
-      'Running a business with employees involves hundreds of administrative and operational tasks. BenSync Association provides the tools and templates that make those tasks faster, easier, and less error-prone.',
-    details: [
-      'Payroll and tax compliance guides',
-      'Record-keeping requirements and retention schedules',
-      'Workplace safety program templates',
-      'Business continuity planning resources',
-    ],
-  },
-  {
-    title: 'Join a national employer community',
-    description:
-      'Being an employer can be isolating, especially for smaller organizations. BenSync Association connects you with a national network of employers who face the same challenges you do.',
+      'BenSync Association connects employers with each other and with the benefits professionals who serve them, so members can compare notes and learn what is working.',
     details: [
       'Peer networking opportunities',
       'Shared knowledge and best practices',
-      'Advocacy for employer-friendly policies',
-      'A voice in the national conversation about employment',
-    ],
-  },
-  {
-    title: 'Access benefits programs (if you choose)',
-    description:
-      'BenSync Association members can access competitive employee benefits and risk management programs through our partners and private programs. These are optional - members receive full value even if they never participate in benefits programs.',
-    details: [
-      'Competitive health coverage options',
-      'Preferred partner rates and programs',
-      'Voluntary and supplemental benefits',
-      'Benefits administration support',
+      'Advocacy for employer-friendly benefits policy',
+      'A voice in the national conversation on benefits',
     ],
   },
 ];
@@ -82,8 +82,8 @@ export default function WhyJoinPage() {
   return (
     <>
       <PageHero
-        title="Why Employers Join BenSync Association"
-        subtitle="Membership is designed to deliver immediate, practical value - regardless of your industry, location, or size."
+        title="Why Join BenSync Association"
+        subtitle="Why employers and benefits professionals across the country rely on BenSync Association."
         breadcrumb="Why Join"
       />
 
@@ -146,10 +146,10 @@ export default function WhyJoinPage() {
             Membership pays for itself
           </h2>
           <p className="text-ink-500 leading-relaxed max-w-2xl mx-auto mb-8">
-            Between compliance resources that help you avoid costly mistakes,
-            operational tools that save you time, and cost-saving programs that
-            reduce your expenses, most members find that BenSync Association membership pays for
-            itself many times over.
+            Between group benefits programs, compliance guidance that helps you
+            avoid costly penalties, and tools that save your team time, most
+            members find that BenSync Association membership pays for itself
+            many times over.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link href="/membership" className="btn-primary">
