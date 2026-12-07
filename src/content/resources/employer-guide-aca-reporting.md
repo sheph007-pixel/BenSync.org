@@ -47,7 +47,11 @@ Each ALE member must furnish a Form 1095-C to every full-time employee. The form
 
 Forms 1095-C must be furnished to employees by the IRS-established deadline, typically in early March. The transmittal forms (1094-C) and copies of all 1095-C forms must be filed with the IRS by the applicable deadline, with a later date allowed for electronic filing. Always check the current year's deadlines, as the IRS has granted extensions in the past.
 
-Electronic filing is mandatory for employers filing 250 or more forms.
+Electronic filing is mandatory for employers filing 10 or more information returns in the aggregate (the threshold was lowered from 250 by IRS final regulations effective for returns required to be filed in 2024 and later).
+
+## Paperwork Burden Reduction Act
+
+The Paperwork Burden Reduction Act, signed December 23, 2024 (along with the companion Employer Reporting Improvement Act), made the automatic distribution of Forms 1095-B and 1095-C optional under certain conditions. Beginning with the 2024 reporting year, employers may satisfy the furnishing requirement by providing a clear, conspicuous, and accessible notice that employees may request a copy of their 1095, and then furnishing the form by the later of January 31 or 30 days after the request. Employers must still file the forms with the IRS; only the automatic furnishing to employees is now optional.
 
 ## Practical Steps
 

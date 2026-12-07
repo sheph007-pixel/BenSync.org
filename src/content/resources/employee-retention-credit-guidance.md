@@ -1,8 +1,8 @@
 ---
 title: "Employee Retention Credit: What Employers Need to Know Now"
-description: "Current guidance on the Employee Retention Credit, including IRS processing delays, withdrawal options, and fraud concerns."
+description: "Current guidance on the Employee Retention Credit, including IRS processing status, withdrawal options, and fraud concerns."
 category: "Small Business"
-date: "2023-08-20"
+date: "2026-05-06"
 tags: ["ERC", "tax credit", "IRS", "small business", "COVID relief"]
 author: "BenSync Association Editorial Team"
 ---
@@ -11,7 +11,7 @@ author: "BenSync Association Editorial Team"
 
 The Employee Retention Credit (ERC) was created as part of the CARES Act in 2020 to help employers retain employees during the COVID-19 pandemic. It was later expanded and extended through the end of 2021. The credit provided eligible employers up to $5,000 per employee for 2020 and up to $7,000 per employee per quarter for the first three quarters of 2021.
 
-By 2023, the ERC has become one of the most complicated and contentious tax provisions in recent memory. The IRS placed a moratorium on processing new claims in September 2023 due to a flood of questionable claims driven by aggressive third-party promoters. Employers need to understand where things stand.
+The IRS placed a moratorium on processing new claims in September 2023 due to a flood of questionable claims driven by aggressive third-party promoters. The IRS lifted the formal moratorium in August 2024 and resumed processing of claims filed before the moratorium, applying heightened scrutiny. The statutory window for filing ERC claims closed on April 15, 2025 (the last deadline applicable to 2021 quarters), so no new claims can be filed. As of 2026, the IRS continues to work through a substantial backlog of older claims, with processing times often exceeding a year and a high rate of full or partial disallowance for claims the IRS has identified as high-risk.
 
 ## Eligibility Basics
 
@@ -33,7 +33,7 @@ If you filed a claim based on a promoter's advice and are now uncertain about it
 
 ## If You Have a Pending Claim
 
-The IRS moratorium means that new claims filed after September 2023 face indefinite processing delays. Claims filed before the moratorium are being processed, but slowly, with the IRS applying additional scrutiny. If your claim is legitimate, you should retain all supporting documentation including:
+Claims that were filed within the statutory deadlines remain in the IRS processing queue, but processing is slow and many claims are receiving disallowance notices, particularly where the IRS has identified risk indicators. If your claim is legitimate, you should retain all supporting documentation including:
 
 - Quarterly gross receipts figures for 2019, 2020, and 2021
 - Documentation of any government orders that affected your operations
@@ -51,4 +51,4 @@ If you already received an ERC payment and later determined you were not eligibl
 
 ## Moving Forward
 
-The ERC remains a legitimate credit for employers who genuinely qualified, and many employers received it correctly. However, the aggressive promotion of the credit has created a landscape where the IRS is auditing claims heavily. If you are confident in your eligibility, ensure your documentation is in order. If you have doubts, explore the withdrawal or disclosure options before the IRS contacts you. The consequences of an erroneous claim that you voluntarily correct are far less severe than those of one the IRS identifies through audit.
+The ERC remains a legitimate credit for employers who genuinely qualified, and many employers received it correctly. However, the aggressive promotion of the credit has created a landscape where the IRS continues to audit and disallow claims at a high rate. If you are confident in your eligibility, ensure your documentation is in order and respond promptly to any IRS correspondence (including requests for additional information or proposed disallowances). If you received an ERC payment and have doubts about your eligibility, explore the IRS voluntary disclosure program before the IRS contacts you. The consequences of an erroneous claim that you voluntarily correct are far less severe than those of one the IRS identifies through audit. If you receive a disallowance notice, you generally have a limited window to file a protest or pursue judicial review; consult tax counsel promptly.

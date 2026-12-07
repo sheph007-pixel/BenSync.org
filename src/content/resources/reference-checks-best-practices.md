@@ -2,9 +2,11 @@
 title: "How to Conduct Reference Checks That Actually Tell You Something"
 description: "Practical guidance on conducting meaningful reference checks that go beyond confirming dates of employment."
 category: "Hiring"
-date: "2016-04-25"
+date: "2026-02-21"
 tags: ["reference checks", "hiring", "recruitment", "due diligence"]
 author: "BenSync Association Editorial Team"
+verified: true
+factCheckedAt: "2026-05-04T10:36:20.281Z"
 ---
 
 ## Why Reference Checks Still Matter

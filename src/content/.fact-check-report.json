@@ -1,245 +1,2752 @@
 {
-  "2026-03-31-ai-workplace-tools-raise-compliance-questions-2.md": {
-    "file": "2026-03-31-ai-workplace-tools-raise-compliance-questions-2.md",
-    "status": "pass",
-    "confidence": 1,
+  "2026-01-compliance-alert-minimum-wages-2026.md": {
+    "file": "2026-01-compliance-alert-minimum-wages-2026.md",
+    "status": "error",
+    "confidence": 0,
     "issues": [],
-    "summary": "The article presents accurate information regarding the regulatory landscape and employer obligations related to AI workplace tools.",
-    "checkedAt": "2026-04-07T07:02:26.077Z",
-    "hash": "f207f9a8508625c5500fe21bea19ffec",
-    "dir": "src/content/news"
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:47:45.887Z",
+    "hash": "0e5cd0fe92a17b15441573c3f2b484a9",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/briefings"
   },
-  "2026-03-31-dol-announces-updated-overtime-threshold-0.md": {
-    "file": "2026-03-31-dol-announces-updated-overtime-threshold-0.md",
-    "status": "pass",
-    "confidence": 1,
+  "2026-01-employer-questions-january.md": {
+    "file": "2026-01-employer-questions-january.md",
+    "status": "error",
+    "confidence": 0,
     "issues": [],
-    "summary": "The article accurately reflects the current state of overtime salary threshold requirements under the Fair Labor Standards Act.",
-    "checkedAt": "2026-04-07T07:02:29.045Z",
-    "hash": "c83d3b41d5c945b9deb84c967acb032c",
-    "dir": "src/content/news"
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:47:49.937Z",
+    "hash": "1c22a5987c07f3e43e300ed706b58824",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/briefings"
   },
-  "2026-03-31-small-business-health-insurance-costs-3.md": {
-    "file": "2026-03-31-small-business-health-insurance-costs-3.md",
-    "status": "pass",
-    "confidence": 1,
+  "2026-01-monthly-briefing-january.md": {
+    "file": "2026-01-monthly-briefing-january.md",
+    "status": "error",
+    "confidence": 0,
     "issues": [],
-    "summary": "The article presents accurate information regarding health insurance costs and strategies for small employers without any factual errors.",
-    "checkedAt": "2026-04-07T07:02:31.066Z",
-    "hash": "b94b01936f1d82b44a14b79e77c15998",
-    "dir": "src/content/news"
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:47:53.352Z",
+    "hash": "f05901304c6889ae74d183e03d8813f0",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/briefings"
   },
-  "2026-03-31-state-paid-leave-programs-expanding-1.md": {
-    "file": "2026-03-31-state-paid-leave-programs-expanding-1.md",
-    "status": "pass",
-    "confidence": 1,
+  "2026-01-trends-report-ai-hr-tools.md": {
+    "file": "2026-01-trends-report-ai-hr-tools.md",
+    "status": "error",
+    "confidence": 0,
     "issues": [],
-    "summary": "The article presents accurate information regarding state-level paid leave programs and employer obligations.",
-    "checkedAt": "2026-04-07T07:02:33.790Z",
-    "hash": "30f0f4d72624082cd8c8877b1c533f48",
-    "dir": "src/content/news"
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:47:55.779Z",
+    "hash": "8ad7d886c6f7ff6dc2d04757a92c9fdf",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/briefings"
   },
-  "2026-03-31-workplace-violence-prevention-gaining-attention-4.md": {
-    "file": "2026-03-31-workplace-violence-prevention-gaining-attention-4.md",
-    "status": "pass",
-    "confidence": 1,
+  "2026-02-compliance-alert-aca-reporting.md": {
+    "file": "2026-02-compliance-alert-aca-reporting.md",
+    "status": "error",
+    "confidence": 0,
     "issues": [],
-    "summary": "The article presents accurate information regarding workplace violence prevention standards and employer obligations.",
-    "checkedAt": "2026-04-07T07:02:35.491Z",
-    "hash": "57a7a13fb89f31bc69de7a94984b2147",
-    "dir": "src/content/news"
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:47:59.274Z",
+    "hash": "3e63433f84eeef99216726e2f072bc57",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/briefings"
   },
-  "2026-04-06-navigating-the-rise-of-remote-work-regulations-1.md": {
-    "file": "2026-04-06-navigating-the-rise-of-remote-work-regulations-1.md",
-    "status": "pass",
-    "confidence": 1,
+  "2026-02-employer-questions-february.md": {
+    "file": "2026-02-employer-questions-february.md",
+    "status": "error",
+    "confidence": 0,
     "issues": [],
-    "summary": "The article accurately discusses the evolving regulations surrounding remote work without any factual inaccuracies.",
-    "checkedAt": "2026-04-07T07:02:58.861Z",
-    "hash": "cddf8a00846e56dd6e91ee564aa4bfba",
-    "dir": "src/content/news",
-    "autoFixed": true
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:48:02.833Z",
+    "hash": "4ef3143d441fe69b843e273d0d2d3f0d",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/briefings"
   },
-  "2026-04-06-new-federal-guidance-on-remote-work-policies-what-employers--2.md": {
-    "file": "2026-04-06-new-federal-guidance-on-remote-work-policies-what-employers--2.md",
-    "status": "pass",
-    "confidence": 1,
+  "2026-02-industry-snapshot-healthcare.md": {
+    "file": "2026-02-industry-snapshot-healthcare.md",
+    "status": "error",
+    "confidence": 0,
     "issues": [],
-    "summary": "The article provides accurate information regarding DOL guidance on remote work policies without any factual issues.",
-    "checkedAt": "2026-04-07T07:03:01.299Z",
-    "hash": "d212b8ae333d99a5c25bfa64dbca6ee9",
-    "dir": "src/content/news"
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:48:06.135Z",
+    "hash": "8c3a7a9ad0c7d96b33e4a5bb3a9c3c4b",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/briefings"
   },
-  "2026-04-06-new-federal-regulations-on-workplace-safety-what-employers-n-3.md": {
-    "file": "2026-04-06-new-federal-regulations-on-workplace-safety-what-employers-n-3.md",
-    "status": "pass",
-    "confidence": 1,
+  "2026-02-monthly-briefing-february.md": {
+    "file": "2026-02-monthly-briefing-february.md",
+    "status": "error",
+    "confidence": 0,
     "issues": [],
-    "summary": "The article accurately discusses workplace safety regulations and employer obligations without any factual errors.",
-    "checkedAt": "2026-04-07T07:03:03.488Z",
-    "hash": "68b7248d695e1582337676a44dfac2f8",
-    "dir": "src/content/news"
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:48:10.467Z",
+    "hash": "153103fa61c3cf817953b4e8e2b98fe7",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/briefings"
   },
-  "2026-04-06-new-guidance-on-employee-benefits-compliance-under-the-secur-4.md": {
-    "file": "2026-04-06-new-guidance-on-employee-benefits-compliance-under-the-secur-4.md",
-    "status": "flag",
-    "confidence": 0.8,
-    "issues": [
-      {
-        "severity": "medium",
-        "text": "the law adjusted the RMD age to 73",
-        "issue": "The SECURE 2.0 Act actually adjusts the RMD age to 73 starting in 2023, but it is important to specify that this change is phased in, with the age increasing to 75 in 2033.",
-        "suggestion": "Clarify that the RMD age is 73 starting in 2023 and will increase to 75 in 2033."
-      },
-      {
-        "severity": "medium",
-        "text": "Employers should verify the specific hours and service requirements with their plan administrators.",
-        "issue": "The article does not specify the actual hours and service requirements for part-time workers under SECURE 2.0, which could mislead employers.",
-        "suggestion": "Include specific details about the hours and service requirements for part-time workers as outlined in SECURE 2.0."
-      },
-      {
-        "severity": "medium",
-        "text": "Employers may need to provide clearer disclosures regarding the fees associated with their retirement plans",
-        "issue": "The article does not specify the exact reporting and disclosure requirements that have changed under SECURE 2.0, which could lead to confusion.",
-        "suggestion": "Provide specific details about the updated reporting and disclosure requirements under SECURE 2.0."
-      }
-    ],
-    "summary": "The article contains some inaccuracies and lacks specific details that could mislead employers regarding compliance with the SECURE 2.0 Act.",
-    "checkedAt": "2026-04-07T07:03:39.528Z",
-    "hash": "15029deb9ec49d3e54c89f36647d76bf",
-    "dir": "src/content/news",
-    "autoFixed": true
+  "2026-03-compliance-alert-state-paid-leave.md": {
+    "file": "2026-03-compliance-alert-state-paid-leave.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:48:13.419Z",
+    "hash": "ff1305d3e3b6e6d9228db73933f89e67",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/briefings"
   },
-  "2026-04-07-navigating-the-new-federal-overtime-rule-what-employers-need-3.md": {
-    "file": "2026-04-07-navigating-the-new-federal-overtime-rule-what-employers-need-3.md",
-    "status": "flag",
-    "confidence": 0.8,
-    "issues": [
-      {
-        "severity": "medium",
-        "text": "the threshold will rise from $684 per week to $1,059 per week, making it approximately $55,000 annually.",
-        "issue": "The new salary threshold for exempt employees is actually $1,059 per week, which translates to approximately $55,000 annually, but the article does not clarify that this is based on a 52-week year calculation, which could be misleading.",
-        "suggestion": "Clarify that the annual figure is based on a standard 52-week year calculation."
-      },
-      {
-        "severity": "medium",
-        "text": "the DOL has indicated that the salary threshold may be reviewed and adjusted periodically.",
-        "issue": "While the DOL does review regulations, the article should specify that any adjustments are not guaranteed and depend on future regulatory actions.",
-        "suggestion": "Add a disclaimer that adjustments are subject to the DOL's discretion and not guaranteed."
-      }
-    ],
-    "summary": "The article contains some potentially misleading statements regarding the new overtime regulations that should be clarified for accuracy.",
-    "checkedAt": "2026-04-07T07:04:09.177Z",
-    "hash": "d461e380d1b9a19725d904746b1e17f7",
-    "dir": "src/content/news",
-    "autoFixed": true
+  "2026-03-industry-snapshot-construction.md": {
+    "file": "2026-03-industry-snapshot-construction.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:48:16.979Z",
+    "hash": "417be702091a2bd4ce84ce7e3fc4edcc",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/briefings"
   },
-  "2026-04-07-navigating-the-new-fmla-regulations-what-employers-need-to-k-1.md": {
-    "file": "2026-04-07-navigating-the-new-fmla-regulations-what-employers-need-to-k-1.md",
-    "status": "flag",
-    "confidence": 0.8,
-    "issues": [
-      {
-        "severity": "medium",
-        "text": "the DOL often looks to align state and federal regulations, which could influence local compliance.",
-        "issue": "This statement implies a direct influence of federal regulations on state laws without clarifying that state laws can vary significantly and may not always align with federal regulations.",
-        "suggestion": "Clarify that while the DOL may encourage alignment, state laws can differ and employers should consult state-specific regulations."
-      },
-      {
-        "severity": "medium",
-        "text": "expanded definition of 'serious health condition,' which now encompasses a broader range of health issues, including mental health conditions.",
-        "issue": "The article does not specify the exact changes to the definition of 'serious health condition' as per the latest regulations, which could mislead readers about the nature of the updates.",
-        "suggestion": "Provide specific details or examples of the changes to the definition to avoid ambiguity."
-      }
-    ],
-    "summary": "The article contains some ambiguous statements regarding the alignment of state and federal regulations and lacks specific details about the updated definition of 'serious health condition.'",
-    "checkedAt": "2026-04-07T07:04:38.201Z",
-    "hash": "5553cae2f3a46381fe8dfd72f64b71d1",
-    "dir": "src/content/news",
-    "autoFixed": true
+  "2026-03-monthly-briefing-march.md": {
+    "file": "2026-03-monthly-briefing-march.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:48:23.121Z",
+    "hash": "4542f15cfcec5b43afc544584b1ccf41",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/briefings"
   },
-  "2026-04-07-new-california-law-mandates-pay-transparency-for-employers-2.md": {
-    "file": "2026-04-07-new-california-law-mandates-pay-transparency-for-employers-2.md",
-    "status": "fail",
-    "confidence": 0.9,
-    "issues": [
-      {
-        "severity": "high",
-        "text": "This legislation, known as Assembly Bill 5 (AB 5)",
-        "issue": "AB 5 is not related to pay transparency; it pertains to independent contractor classification. The correct law for pay transparency in California is Assembly Bill 168.",
-        "suggestion": "Correct the reference to the appropriate law, Assembly Bill 168, which addresses pay transparency."
-      },
-      {
-        "severity": "high",
-        "text": "starting January 1, 2023",
-        "issue": "The article states that the law requires compliance starting January 1, 2023, which is incorrect. The law was enacted in 2022 and took effect on January 1, 2023, but the article does not clarify this distinction.",
-        "suggestion": "Clarify that the law was enacted in 2022 and took effect on January 1, 2023."
-      },
-      {
-        "severity": "medium",
-        "text": "employers with 100 or more employees must include the salary range",
-        "issue": "The threshold for employers required to disclose salary ranges is actually for employers with 15 or more employees, not 100.",
-        "suggestion": "Revise the threshold to state that it applies to employers with 15 or more employees."
-      }
-    ],
-    "summary": "The article contains significant factual inaccuracies regarding the legal references and compliance requirements of California's pay transparency law.",
-    "checkedAt": "2026-04-07T07:05:05.131Z",
-    "hash": "cc89a99642c2ccceeb3844f4fa803b77",
-    "dir": "src/content/news",
-    "autoFixed": true
+  "2026-03-trends-report-retention-2026.md": {
+    "file": "2026-03-trends-report-retention-2026.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:48:24.624Z",
+    "hash": "3b753f4c3c6194366e40ad93e9ad4ff4",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/briefings"
   },
-  "2026-04-07-new-federal-guidance-on-employee-benefits-administration-4.md": {
-    "file": "2026-04-07-new-federal-guidance-on-employee-benefits-administration-4.md",
-    "status": "flag",
-    "confidence": 0.8,
-    "issues": [
-      {
-        "severity": "medium",
-        "text": "Employers should also be aware that failure to comply with this advisory guidance may lead to increased scrutiny from regulators, although penalties are typically associated with violations of established laws rather than non-compliance with guidance.",
-        "issue": "The statement downplays the potential consequences of non-compliance with DOL guidance, which can lead to enforcement actions even if not directly tied to penalties.",
-        "suggestion": "Clarify that while advisory guidance may not carry penalties like laws do, non-compliance can still result in increased scrutiny and potential legal challenges."
-      },
-      {
-        "severity": "medium",
-        "text": "While the DOL suggests that employers may conduct periodic audits of their benefit plans as a best practice to ensure compliance with federal regulations and to identify any areas for improvement, it is important to note that such audits are not a legal requirement for all employers under ERISA.",
-        "issue": "The phrasing may mislead readers into thinking that audits are optional for all employers, while certain employers may have specific audit requirements under ERISA or other regulations.",
-        "suggestion": "Specify that while audits are not universally required, certain employers may have obligations under specific circumstances, and it is advisable for all to consider them as best practice."
-      }
-    ],
-    "summary": "The article contains some misleading claims regarding the implications of DOL guidance and the necessity of audits under ERISA.",
-    "checkedAt": "2026-04-07T07:05:34.501Z",
-    "hash": "159ce52092e22b1a5f831fec91b574fb",
-    "dir": "src/content/news",
-    "autoFixed": true
+  "2026-04-monthly-briefing-april.md": {
+    "file": "2026-04-monthly-briefing-april.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:48:27.186Z",
+    "hash": "051a7bd9b055e14d67d2c681fea52a33",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/briefings"
   },
-  "2026-04-07-new-wage-transparency-laws-on-the-rise-what-employers-need-t-0.md": {
-    "file": "2026-04-07-new-wage-transparency-laws-on-the-rise-what-employers-need-t-0.md",
-    "status": "flag",
-    "confidence": 0.8,
-    "issues": [
-      {
-        "severity": "medium",
-        "text": "California Equal Pay Act",
-        "issue": "The California Equal Pay Act does not specifically mandate salary range disclosure in job postings; this requirement is part of the California Pay Transparency Law, which is separate.",
-        "suggestion": "Clarify that the requirement to disclose salary ranges in job postings is part of the California Pay Transparency Law, not the Equal Pay Act."
-      },
-      {
-        "severity": "medium",
-        "text": "New York City Salary Transparency Law",
-        "issue": "The article does not specify that the New York City Salary Transparency Law applies only to employers with four or more employees, which is a critical threshold.",
-        "suggestion": "Include the threshold of four employees to clarify the applicability of the New York City Salary Transparency Law."
-      },
-      {
-        "severity": "low",
-        "text": "Certain states, such as California and Colorado, require employers to report salary data to state agencies.",
-        "issue": "While California and Colorado have reporting requirements, the article should specify that these requirements may vary and not all employers are subject to the same reporting obligations.",
-        "suggestion": "Add a note that reporting obligations can vary by employer size and specific local laws."
-      }
-    ],
-    "summary": "The article contains some inaccuracies regarding the specific laws governing wage transparency in California and New York, which should be clarified for accuracy.",
-    "checkedAt": "2026-04-07T07:06:04.081Z",
-    "hash": "91a8e0660e2343386387e6ca6fee031b",
-    "dir": "src/content/news",
-    "autoFixed": true
+  "2026-05-compliance-alert-form-5500.md": {
+    "file": "2026-05-compliance-alert-form-5500.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:48:29.753Z",
+    "hash": "db7f6db54b78356f70ff5f956160ae64",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/briefings"
+  },
+  "2026-05-employer-questions.md": {
+    "file": "2026-05-employer-questions.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:48:34.290Z",
+    "hash": "a96c712bba14803487b7394ecd526245",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/briefings"
+  },
+  "2026-05-industry-snapshot-technology.md": {
+    "file": "2026-05-industry-snapshot-technology.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:48:40.102Z",
+    "hash": "6dd7e9e29dcb5faaa0581a3ba99bb45b",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/briefings"
+  },
+  "2026-05-monthly-briefing.md": {
+    "file": "2026-05-monthly-briefing.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:48:44.115Z",
+    "hash": "3de24a6cca510daccedbc80180c32653",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/briefings"
+  },
+  "2026-05-trends-report-workplace-flexibility-mental-health.md": {
+    "file": "2026-05-trends-report-workplace-flexibility-mental-health.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:48:48.305Z",
+    "hash": "7ab3de151ac41fbbd17a373026746642",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/briefings"
+  },
+  "2026-06-compliance-alert-aca-form-720-filing-deadline.md": {
+    "file": "2026-06-compliance-alert-aca-form-720-filing-deadline.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:48:50.421Z",
+    "hash": "a780e39e45463da11610866482c172da",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/briefings"
+  },
+  "2026-06-employer-questions.md": {
+    "file": "2026-06-employer-questions.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:48:53.272Z",
+    "hash": "5583b47bf8cc2b941cf9426644cb0759",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/briefings"
+  },
+  "2026-06-industry-snapshot-hospitality-employer-considerations.md": {
+    "file": "2026-06-industry-snapshot-hospitality-employer-considerations.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:48:58.112Z",
+    "hash": "9a591feb28fe6564b81d33c5c0e80142",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/briefings"
+  },
+  "2026-06-monthly-briefing.md": {
+    "file": "2026-06-monthly-briefing.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:49:03.068Z",
+    "hash": "0a192c609c5b518d3b12b265097f1137",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/briefings"
+  },
+  "2026-06-trends-report-compliance-and-workforce-developments.md": {
+    "file": "2026-06-trends-report-compliance-and-workforce-developments.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:49:06.934Z",
+    "hash": "2c5eb31f3f457bb2127c132849802f0b",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/briefings"
+  },
+  "2026-07-compliance-alert-new-york-hero-act-airborne-infectious-disease-standard-plan-.md": {
+    "file": "2026-07-compliance-alert-new-york-hero-act-airborne-infectious-disease-standard-plan-.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:49:10.180Z",
+    "hash": "cbf032fdf970065fcf7fb613d98d0b54",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/briefings"
+  },
+  "2026-07-employer-questions.md": {
+    "file": "2026-07-employer-questions.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:49:11.525Z",
+    "hash": "9928a49193d0b65ff42b3b27ac5ea33f",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/briefings"
+  },
+  "2026-07-industry-snapshot-professional-services-employer-considerations.md": {
+    "file": "2026-07-industry-snapshot-professional-services-employer-considerations.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:49:14.909Z",
+    "hash": "68e1d08420810386ef91085aaa63ecca",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/briefings"
+  },
+  "2026-07-monthly-briefing.md": {
+    "file": "2026-07-monthly-briefing.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:49:18.782Z",
+    "hash": "6ba3450bafbe55e702fe4e06bae04322",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/briefings"
+  },
+  "2026-07-trends-report-key-developments-in-workplace-compliance.md": {
+    "file": "2026-07-trends-report-key-developments-in-workplace-compliance.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:49:21.611Z",
+    "hash": "cd4e4a090ba47081d9525b1b1ec748ce",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/briefings"
+  },
+  "2026-07-22-dol-proposes-rule-to-streamline-h-1b-visa-process-1.md": {
+    "file": "2026-07-22-dol-proposes-rule-to-streamline-h-1b-visa-process-1.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:49:26.633Z",
+    "hash": "4e6c16ff60ca6f684147ab24a92f1588",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/news"
+  },
+  "2026-07-22-new-federal-rule-on-remote-work-expense-reimbursements-3.md": {
+    "file": "2026-07-22-new-federal-rule-on-remote-work-expense-reimbursements-3.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:49:31.569Z",
+    "hash": "8b32d9649520a470c5ced548064d16c0",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/news"
+  },
+  "2026-07-22-new-flsa-rule-targets-tipped-employees-compliance-required-b-0.md": {
+    "file": "2026-07-22-new-flsa-rule-targets-tipped-employees-compliance-required-b-0.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:49:36.113Z",
+    "hash": "3c3411f746c4c9e31d9a225ebcd48c39",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/news"
+  },
+  "2026-07-22-new-irs-rule-on-remote-work-deductions-what-employers-need-t-4.md": {
+    "file": "2026-07-22-new-irs-rule-on-remote-work-deductions-what-employers-need-t-4.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:49:40.391Z",
+    "hash": "7507e6e86f3cf4be2ea05aaf20833150",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/news"
+  },
+  "2026-07-22-new-nlrb-rule-on-employee-break-times-compliance-required-by-2.md": {
+    "file": "2026-07-22-new-nlrb-rule-on-employee-break-times-compliance-required-by-2.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:49:45.264Z",
+    "hash": "e69351802193746bb0a608d7274b12de",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/news"
+  },
+  "2026-07-23-dol-proposes-rule-on-employee-wellness-program-incentives-1.md": {
+    "file": "2026-07-23-dol-proposes-rule-on-employee-wellness-program-incentives-1.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:49:49.693Z",
+    "hash": "9571a6a724ec1a1eec893d604550a2d7",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/news"
+  },
+  "2026-07-23-eeoc-releases-new-guidance-on-ai-bias-in-hiring-practices-0.md": {
+    "file": "2026-07-23-eeoc-releases-new-guidance-on-ai-bias-in-hiring-practices-0.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:49:53.277Z",
+    "hash": "d22a9c95f006560caa78b58d959ad236",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/news"
+  },
+  "2026-07-23-federal-minimum-wage-increase-proposal-key-details-for-emplo-3.md": {
+    "file": "2026-07-23-federal-minimum-wage-increase-proposal-key-details-for-emplo-3.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:49:56.419Z",
+    "hash": "e434be63c6896a80b7500c5ffab575c1",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/news"
+  },
+  "2026-07-23-irs-clarifies-tax-treatment-of-employer-provided-student-loa-4.md": {
+    "file": "2026-07-23-irs-clarifies-tax-treatment-of-employer-provided-student-loa-4.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:49:57.905Z",
+    "hash": "54c2cdd7b84dc76e39b518876555600f",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/news"
+  },
+  "2026-07-23-irs-issues-new-guidance-on-telework-fringe-benefits-2.md": {
+    "file": "2026-07-23-irs-issues-new-guidance-on-telework-fringe-benefits-2.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:50:01.692Z",
+    "hash": "432519afeb8276b2b040f2cd1acdc1f9",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/news"
+  },
+  "2026-07-24-california-privacy-rights-act-cpra-compliance-deadline-appro-0.md": {
+    "file": "2026-07-24-california-privacy-rights-act-cpra-compliance-deadline-appro-0.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:50:04.759Z",
+    "hash": "49a13655225b2f6cde8055db52bdecd8",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/news"
+  },
+  "2026-07-24-dol-issues-new-rule-on-employee-meal-and-rest-breaks-1.md": {
+    "file": "2026-07-24-dol-issues-new-rule-on-employee-meal-and-rest-breaks-1.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:50:08.738Z",
+    "hash": "ad7ca553184e7d1bf3f0a1d803ec964e",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/news"
+  },
+  "2026-07-24-irs-updates-guidance-on-fringe-benefits-for-remote-employees-4.md": {
+    "file": "2026-07-24-irs-updates-guidance-on-fringe-benefits-for-remote-employees-4.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:50:13.440Z",
+    "hash": "a557123f6909d03968af4c750437dc1f",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/news"
+  },
+  "2026-07-24-new-federal-rule-on-paid-family-leave-compliance-required-by-2.md": {
+    "file": "2026-07-24-new-federal-rule-on-paid-family-leave-compliance-required-by-2.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:50:18.375Z",
+    "hash": "a501e28bd6848407faac9d6facbeeacb",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/news"
+  },
+  "2026-07-24-nlrb-expands-joint-employer-standard-implications-for-small--3.md": {
+    "file": "2026-07-24-nlrb-expands-joint-employer-standard-implications-for-small--3.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:50:23.105Z",
+    "hash": "4a68fe29a35f5337532ddb93a4af057c",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/news"
+  },
+  "2026-07-25-dol-finalizes-rule-on-remote-work-overtime-calculations-3.md": {
+    "file": "2026-07-25-dol-finalizes-rule-on-remote-work-overtime-calculations-3.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:50:28.121Z",
+    "hash": "ac7ec8088d8c3a880490ed9aa1f27540",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/news"
+  },
+  "2026-07-25-eeoc-publishes-new-guidelines-on-religious-accommodations-in-1.md": {
+    "file": "2026-07-25-eeoc-publishes-new-guidelines-on-religious-accommodations-in-1.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:50:31.482Z",
+    "hash": "f5610d251ae4ee1915c54091208eb36c",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/news"
+  },
+  "2026-07-25-new-federal-rule-on-employee-data-breach-notifications-compl-2.md": {
+    "file": "2026-07-25-new-federal-rule-on-employee-data-breach-notifications-compl-2.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:50:38.230Z",
+    "hash": "f75e2d180633a53a082a092590a7df4e",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/news"
+  },
+  "2026-07-25-new-irs-guidance-on-employee-retention-credit-eligibility-an-0.md": {
+    "file": "2026-07-25-new-irs-guidance-on-employee-retention-credit-eligibility-an-0.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:50:42.576Z",
+    "hash": "463012ba66f2e1de4de5c4bf6eaf5191",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/news"
+  },
+  "2026-07-25-new-irs-guidance-on-fringe-benefits-for-electric-vehicle-cha-4.md": {
+    "file": "2026-07-25-new-irs-guidance-on-fringe-benefits-for-electric-vehicle-cha-4.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:50:46.854Z",
+    "hash": "f0e6e2319645a71b0bd076e18b7c990b",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/news"
+  },
+  "2026-07-26-dol-finalizes-rule-on-retirement-plan-fee-disclosures-4.md": {
+    "file": "2026-07-26-dol-finalizes-rule-on-retirement-plan-fee-disclosures-4.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:50:49.966Z",
+    "hash": "55b9a0a3161de6bf3ee74ba327afc8d4",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/news"
+  },
+  "2026-07-26-dol-proposes-rule-to-enhance-worker-classification-clarity-1.md": {
+    "file": "2026-07-26-dol-proposes-rule-to-enhance-worker-classification-clarity-1.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:50:53.325Z",
+    "hash": "77f390bf5d797a511844d943797093f4",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/news"
+  },
+  "2026-07-26-eeoc-issues-new-guidance-on-national-origin-discrimination-2.md": {
+    "file": "2026-07-26-eeoc-issues-new-guidance-on-national-origin-discrimination-2.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:50:56.627Z",
+    "hash": "fa2fc9d49940222b29d69a9a7951d691",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/news"
+  },
+  "2026-07-26-ftc-issues-new-guidelines-on-non-disparagement-clauses-in-em-0.md": {
+    "file": "2026-07-26-ftc-issues-new-guidelines-on-non-disparagement-clauses-in-em-0.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:51:00.824Z",
+    "hash": "3a2ea7d4cca5ffe62d799b35a4b3878f",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/news"
+  },
+  "2026-07-26-ftc-proposes-new-guidelines-on-employee-data-privacy-3.md": {
+    "file": "2026-07-26-ftc-proposes-new-guidelines-on-employee-data-privacy-3.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:51:03.147Z",
+    "hash": "61a60140c68ab02500bff6519cad37df",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/news"
+  },
+  "2026-07-27-dol-announces-new-rule-on-remote-work-safety-standards-0.md": {
+    "file": "2026-07-27-dol-announces-new-rule-on-remote-work-safety-standards-0.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:51:07.330Z",
+    "hash": "f1a77c310bcd8664b8590f8a86bc1b96",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/news"
+  },
+  "2026-07-27-dol-issues-final-rule-on-independent-contractor-status-effec-3.md": {
+    "file": "2026-07-27-dol-issues-final-rule-on-independent-contractor-status-effec-3.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:51:10.401Z",
+    "hash": "32ccb426dd24a20806ea2d825beabf8c",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/news"
+  },
+  "2026-07-27-dol-proposes-rule-to-simplify-fmla-eligibility-1.md": {
+    "file": "2026-07-27-dol-proposes-rule-to-simplify-fmla-eligibility-1.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:51:13.732Z",
+    "hash": "a955688b69ffe97edaac0b693cf29dce",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/news"
+  },
+  "2026-07-27-irs-clarifies-tax-implications-of-employer-provided-childcar-4.md": {
+    "file": "2026-07-27-irs-clarifies-tax-implications-of-employer-provided-childcar-4.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:51:16.754Z",
+    "hash": "74dd5ff9da935acbebc5a2cb777af708",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/news"
+  },
+  "2026-07-27-new-sec-rule-requires-disclosure-of-cybersecurity-incidents-2.md": {
+    "file": "2026-07-27-new-sec-rule-requires-disclosure-of-cybersecurity-incidents-2.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:51:18.711Z",
+    "hash": "f88b7b4c11b065ded5860a47194a0de3",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/news"
+  },
+  "2024-minimum-wage-updates.md": {
+    "file": "2024-minimum-wage-updates.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:51:21.119Z",
+    "hash": "d3b78b0cdd12afd4a94e199576853bf7",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/insights"
+  },
+  "aca-reporting-reminders.md": {
+    "file": "aca-reporting-reminders.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:51:24.759Z",
+    "hash": "130ed4372e43c818efb1c9744c42e5d6",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/insights"
+  },
+  "cyber-security-basics-employers.md": {
+    "file": "cyber-security-basics-employers.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:51:26.972Z",
+    "hash": "28bb45a723c6d883b77bb4e5edac7f37",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/insights"
+  },
+  "ftc-noncompete-developments.md": {
+    "file": "ftc-noncompete-developments.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:51:29.579Z",
+    "hash": "3b8d5545f715e54f58405b29346e3f41",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/insights"
+  },
+  "hiring-in-tight-labor-market.md": {
+    "file": "hiring-in-tight-labor-market.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:51:31.041Z",
+    "hash": "b32d7e7c6c54fb8726573d2ee38c8d56",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/insights"
+  },
+  "managing-employee-leave.md": {
+    "file": "managing-employee-leave.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:51:34.184Z",
+    "hash": "e07c13c222ce8460d4b3974d9d44822d",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/insights"
+  },
+  "remote-work-tax-implications.md": {
+    "file": "remote-work-tax-implications.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:51:37.408Z",
+    "hash": "56316c7aa1b26c52688173a4cd7b0479",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/insights"
+  },
+  "workplace-safety-seasonal-risks.md": {
+    "file": "workplace-safety-seasonal-risks.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:51:38.704Z",
+    "hash": "3840ef28230b9ac804a732b1c724d444",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/insights"
+  },
+  "ada-accommodation-guide.md": {
+    "file": "ada-accommodation-guide.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:51:39.920Z",
+    "hash": "8e4cc05be3dee18f70e150c743e9454d",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "ada-interactive-process-guide.md": {
+    "file": "ada-interactive-process-guide.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:51:41.147Z",
+    "hash": "fc486f45957386dcb8f4f786ebc738bb",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "ai-hiring-legal-risks.md": {
+    "file": "ai-hiring-legal-risks.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:51:44.122Z",
+    "hash": "13b7b5fd23392a84df3b7b71c2e42af3",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "ai-hiring-regulations-2024.md": {
+    "file": "ai-hiring-regulations-2024.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:51:48.591Z",
+    "hash": "8007737dc00b3f3ddcf592f5b1166037",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "ai-policy-compliance-2025.md": {
+    "file": "ai-policy-compliance-2025.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:51:52.891Z",
+    "hash": "da135fa330d9400118c8b724170b87fb",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "ai-workplace-policy-guide.md": {
+    "file": "ai-workplace-policy-guide.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:51:55.904Z",
+    "hash": "008a11bfde0e373aee038397959b311a",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "background-check-ban-the-box.md": {
+    "file": "background-check-ban-the-box.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:52:00.584Z",
+    "hash": "6e4af59bef38ce3e978b5072d1da961e",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "background-check-compliance.md": {
+    "file": "background-check-compliance.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:52:01.815Z",
+    "hash": "d8e894d6b5d65f3a98e18814500dca82",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "benefits-benchmarking-small-employers.md": {
+    "file": "benefits-benchmarking-small-employers.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:52:04.796Z",
+    "hash": "9b6f9e82ef6969cada766edb9f42980f",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "business-continuity-planning.md": {
+    "file": "business-continuity-planning.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:52:06.139Z",
+    "hash": "ed06aa93c0d73a0be39bf6f934e10687",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "cannabis-workplace-policies.md": {
+    "file": "cannabis-workplace-policies.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:52:09.264Z",
+    "hash": "9bdddd3d912f4ddf30c29a6b4984834c",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "cobra-administration-guide.md": {
+    "file": "cobra-administration-guide.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:52:13.682Z",
+    "hash": "95153be9797f8f3bbdef855ec6aa651d",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "compliance-calendar-2025.md": {
+    "file": "compliance-calendar-2025.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:52:18.195Z",
+    "hash": "66f2a8881475fd31d17289c8bdc39e5f",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "conducting-effective-exit-interviews.md": {
+    "file": "conducting-effective-exit-interviews.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:52:19.723Z",
+    "hash": "2fd9fc32c4e08cc9f2f4f9740dd9d73d",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "conducting-workplace-investigations.md": {
+    "file": "conducting-workplace-investigations.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:52:21.138Z",
+    "hash": "734a64f2eaa5414ca7b72b41b6b6e41c",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "conflict-resolution-strategies.md": {
+    "file": "conflict-resolution-strategies.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:52:22.580Z",
+    "hash": "3af05263a117bfc60a815496ab1fb90a",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "cost-effective-employee-wellness.md": {
+    "file": "cost-effective-employee-wellness.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:52:23.836Z",
+    "hash": "8ed6c1a87afe14166c0912ec0198d33e",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "creating-effective-job-postings.md": {
+    "file": "creating-effective-job-postings.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:52:26.388Z",
+    "hash": "f195ce8794522c5db35f363d2a7e9fa8",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "creating-effective-pto-policy.md": {
+    "file": "creating-effective-pto-policy.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:52:30.867Z",
+    "hash": "68a00d9ffe9ff6d36c12110d1a53a848",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "creating-employee-recognition-program.md": {
+    "file": "creating-employee-recognition-program.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:52:32.080Z",
+    "hash": "fa46b1f93ea69b58fd08a9813e9edf68",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "creating-workplace-safety-program.md": {
+    "file": "creating-workplace-safety-program.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:52:33.557Z",
+    "hash": "73be2880c4aebdc01265996909f27a38",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "data-privacy-employee-records.md": {
+    "file": "data-privacy-employee-records.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:52:38.019Z",
+    "hash": "747dbcb9b1664a26e972df8e62a39975",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "dei-program-legal-framework.md": {
+    "file": "dei-program-legal-framework.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:52:44.700Z",
+    "hash": "9d58903368803d7aab5e8ee40586dac0",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "developing-leadership-pipeline.md": {
+    "file": "developing-leadership-pipeline.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:52:46.426Z",
+    "hash": "4c66eb74098e8f6b754e23ffc0025314",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "employee-benefits-package-design.md": {
+    "file": "employee-benefits-package-design.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:52:47.860Z",
+    "hash": "6eaec930af3440f3193fff5d286c133d",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "employee-benefits-strategy.md": {
+    "file": "employee-benefits-strategy.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:52:52.270Z",
+    "hash": "bd70241b79353c0fd9a9366fffa51127",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "employee-classification-audit-guide.md": {
+    "file": "employee-classification-audit-guide.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:52:56.026Z",
+    "hash": "5a2f9a42ca2defa32f39689e20773936",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "employee-discipline-documentation.md": {
+    "file": "employee-discipline-documentation.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:52:57.583Z",
+    "hash": "9d4987e5819eb8a9172e9da9c02f52ac",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "employee-engagement-surveys.md": {
+    "file": "employee-engagement-surveys.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:52:58.856Z",
+    "hash": "63480540d8da8130925c7f80b3fba92e",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "employee-file-management-best-practices.md": {
+    "file": "employee-file-management-best-practices.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:53:02.921Z",
+    "hash": "bb5012ab03f81987227f6006c1c6c359",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "employee-handbook-essentials.md": {
+    "file": "employee-handbook-essentials.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:53:04.263Z",
+    "hash": "149db1768247b0acbb99776200963d23",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "employee-monitoring-privacy-balance.md": {
+    "file": "employee-monitoring-privacy-balance.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:53:10.311Z",
+    "hash": "bcd14f207b72ee6f476cb54ccfadfba0",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "employee-offboarding-checklist.md": {
+    "file": "employee-offboarding-checklist.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:53:13.825Z",
+    "hash": "7a8e26ac574f07d0f8388c90e082a4ed",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "employee-retention-credit-guidance.md": {
+    "file": "employee-retention-credit-guidance.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:53:19.413Z",
+    "hash": "31eae82eb4f9235d76666ed14efc945a",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "employee-retention-strategies.md": {
+    "file": "employee-retention-strategies.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:53:20.888Z",
+    "hash": "0aee7031fb57557e88ce9ab4d012403d",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "employee-scheduling-automation.md": {
+    "file": "employee-scheduling-automation.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:53:25.725Z",
+    "hash": "fb6ffea51623492a2f53df64d642b64c",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "employer-guide-401k-secure-act.md": {
+    "file": "employer-guide-401k-secure-act.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:53:29.269Z",
+    "hash": "5b05962bd751c7fb3344779037218133",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "employer-guide-aca-reporting.md": {
+    "file": "employer-guide-aca-reporting.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:53:32.791Z",
+    "hash": "f667e3392dfb419e64a70d82de9a25bd",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "employer-guide-eap-programs.md": {
+    "file": "employer-guide-eap-programs.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:53:34.236Z",
+    "hash": "28c7bafa6044afa789cad08b57805ac6",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "employer-guide-health-plans.md": {
+    "file": "employer-guide-health-plans.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:53:35.518Z",
+    "hash": "d021d1cb7f14abbd49a459cbdd1e4d3a",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "employer-guide-to-401k-plans.md": {
+    "file": "employer-guide-to-401k-plans.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:53:39.725Z",
+    "hash": "c0b2c9d03d5a84fac0c38468d9907aca",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "employer-guide-to-cobra.md": {
+    "file": "employer-guide-to-cobra.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:53:40.950Z",
+    "hash": "509db414bc05e47771702f9e6ccdace6",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "employer-guide-to-disability-insurance.md": {
+    "file": "employer-guide-to-disability-insurance.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:53:42.193Z",
+    "hash": "bb87b98cf1dd0c002661f324eeb0239d",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "employer-guide-to-eeo-reporting.md": {
+    "file": "employer-guide-to-eeo-reporting.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:53:45.577Z",
+    "hash": "0bc3647646cb9f037a9e4925a7842279",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "employer-guide-to-eeoc-charges.md": {
+    "file": "employer-guide-to-eeoc-charges.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:53:46.814Z",
+    "hash": "ffe83b2e35f6d0ce41011b960b3f8aae",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "employer-guide-to-employment-at-will.md": {
+    "file": "employer-guide-to-employment-at-will.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:53:48.151Z",
+    "hash": "ad0c5e328910f708956713adaf9ead1d",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "employer-guide-to-health-savings-accounts.md": {
+    "file": "employer-guide-to-health-savings-accounts.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:53:51.981Z",
+    "hash": "f30a282ac3ac85a6219028519187b2c7",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "employer-guide-to-jury-duty-leave.md": {
+    "file": "employer-guide-to-jury-duty-leave.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:53:53.826Z",
+    "hash": "71120859232673e5a1bf68afbb1c328b",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "employer-guide-to-military-leave.md": {
+    "file": "employer-guide-to-military-leave.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:53:59.135Z",
+    "hash": "07ff5ff21b6e6ce17d423b4275f98b9e",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "employer-guide-to-wage-garnishments.md": {
+    "file": "employer-guide-to-wage-garnishments.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:54:02.846Z",
+    "hash": "d9c7c845404f6d604bfa222a306fd621",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "employer-liability-social-media.md": {
+    "file": "employer-liability-social-media.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:54:05.654Z",
+    "hash": "5f1a9f05da14e39c290675a59bd4f1bc",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "employer-recordkeeping-requirements.md": {
+    "file": "employer-recordkeeping-requirements.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:54:10.965Z",
+    "hash": "85ff0dd916e791975a1fb51b27bf4427",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "employer-reference-check-guide.md": {
+    "file": "employer-reference-check-guide.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:54:14.099Z",
+    "hash": "6679f9d0fba34624d2c4d6142dd96f30",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "employer-response-to-data-breach.md": {
+    "file": "employer-response-to-data-breach.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:54:17.863Z",
+    "hash": "b2a557e697435d329537e47ee178ce6e",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "employer-social-media-policies.md": {
+    "file": "employer-social-media-policies.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:54:19.195Z",
+    "hash": "5cc909fe4e64b5a86693065c7bd16e2f",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "employment-law-multi-state.md": {
+    "file": "employment-law-multi-state.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:54:22.459Z",
+    "hash": "c00893fe1e27ca1d3adb586b6f6f09a4",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "eor-peo-guide-employers.md": {
+    "file": "eor-peo-guide-employers.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:54:28.159Z",
+    "hash": "46018b3a32575530dab6da14bdaa2f36",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "ergonomics-hybrid-workforce.md": {
+    "file": "ergonomics-hybrid-workforce.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:54:32.795Z",
+    "hash": "be619bba793826713f5be14bd95a94b8",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "exempt-employee-classification-guide.md": {
+    "file": "exempt-employee-classification-guide.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:54:37.055Z",
+    "hash": "d7837cb1140241f089e9d1cb306fc11d",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "exempt-vs-non-exempt-employees.md": {
+    "file": "exempt-vs-non-exempt-employees.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:54:39.936Z",
+    "hash": "c86cba34b08f1ba3bb7aa21b5c3ea035",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "flexible-work-arrangements-guide.md": {
+    "file": "flexible-work-arrangements-guide.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:54:43.850Z",
+    "hash": "822b7224dfb6778c6aa9e6aa7bf99cc5",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "flsa-overtime-final-rule-2024.md": {
+    "file": "flsa-overtime-final-rule-2024.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:54:49.050Z",
+    "hash": "5ee8fc958b0978e143bd1a2b7bf37b90",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "flsa-overtime-rule-changes-2023.md": {
+    "file": "flsa-overtime-rule-changes-2023.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:54:52.567Z",
+    "hash": "1f1eccaea237cb0fcffcd95bbed8e358",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "flsa-recordkeeping-requirements.md": {
+    "file": "flsa-recordkeeping-requirements.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:54:54.955Z",
+    "hash": "70498d7270ef8aa1783946663c2ffc55",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "four-day-workweek-employer-guide.md": {
+    "file": "four-day-workweek-employer-guide.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:54:58.874Z",
+    "hash": "303f57fcdfc9df01015908a55e69acbd",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "fractional-hr-small-business.md": {
+    "file": "fractional-hr-small-business.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:55:00.096Z",
+    "hash": "4681bd13732089fc0000658abeeb73f3",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "handling-employee-complaints-about-manager.md": {
+    "file": "handling-employee-complaints-about-manager.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:55:01.475Z",
+    "hash": "36e42dfa431f09a8406cfb4df77b74ea",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "handling-workplace-bullying.md": {
+    "file": "handling-workplace-bullying.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:55:02.943Z",
+    "hash": "89c4f4b2facb1f89f652a7f8c46ab322",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "hazard-communication-program.md": {
+    "file": "hazard-communication-program.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:55:04.208Z",
+    "hash": "e6a5b553ad5de124ae843a5af286f8ee",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "health-plan-cost-management.md": {
+    "file": "health-plan-cost-management.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:55:07.143Z",
+    "hash": "c0b7d9bd4db8e4806afea978b772bbfc",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "heat-illness-prevention-employers.md": {
+    "file": "heat-illness-prevention-employers.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:55:10.703Z",
+    "hash": "ece472ff3e6e54fd3f9c77008b023d4a",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "hiring-minors-youth-employment-laws.md": {
+    "file": "hiring-minors-youth-employment-laws.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:55:11.995Z",
+    "hash": "d3ff255a0f1ef5f54208edbb3d8eb9c1",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "hiring-process-legal-guide.md": {
+    "file": "hiring-process-legal-guide.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:55:14.105Z",
+    "hash": "76aafd75818aeeeabaafd7259a9c5367",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "hr-agricultural-employer-labor-laws.md": {
+    "file": "hr-agricultural-employer-labor-laws.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:55:19.068Z",
+    "hash": "55dba10ac0fd102d28272e785d75d1de",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "hr-arizona-employment-law-essentials.md": {
+    "file": "hr-arizona-employment-law-essentials.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:55:22.467Z",
+    "hash": "7213c638a3bf6c95524a9fbd801c4ed4",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "hr-auto-dealership-employment-law.md": {
+    "file": "hr-auto-dealership-employment-law.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:55:23.813Z",
+    "hash": "39c7cf4b3c5b47394f1c8ccd6d5fda36",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "hr-california-meal-break-requirements.md": {
+    "file": "hr-california-meal-break-requirements.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:55:25.085Z",
+    "hash": "d1034c175eba69ece433be78cdb673bd",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "hr-california-privacy-rights-act-employment.md": {
+    "file": "hr-california-privacy-rights-act-employment.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:55:29.322Z",
+    "hash": "ffe0fe20735bd4cd633cf246b65be488",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "hr-colorado-equal-pay-transparency.md": {
+    "file": "hr-colorado-equal-pay-transparency.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:55:31.562Z",
+    "hash": "8a1890cb2a7f60b22b563dfd94d9c448",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "hr-construction-industry-safety-requirements.md": {
+    "file": "hr-construction-industry-safety-requirements.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:55:33.085Z",
+    "hash": "9256b85c578b9e5de7cfe314dad220e6",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "hr-dental-practice-employment-issues.md": {
+    "file": "hr-dental-practice-employment-issues.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:55:36.576Z",
+    "hash": "ffeb6c2cfb4ad528639d1401ad361deb",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "hr-eeoc-investigation-process.md": {
+    "file": "hr-eeoc-investigation-process.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:55:39.445Z",
+    "hash": "97cf2bcca60e59831bb9d0c93b1676d0",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "hr-employee-handbook-multistate.md": {
+    "file": "hr-employee-handbook-multistate.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:55:41.544Z",
+    "hash": "c80d7147c25b0c2ec88ffd57ad5dac8a",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "hr-employee-privacy-workplace-monitoring.md": {
+    "file": "hr-employee-privacy-workplace-monitoring.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:55:45.908Z",
+    "hash": "9333b30501a175542c7b8972555a0cb1",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "hr-exempt-employee-salary-threshold.md": {
+    "file": "hr-exempt-employee-salary-threshold.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:55:48.933Z",
+    "hash": "33b18b828232a27e106c1845fb6c1882",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "hr-fitness-industry-employment-rules.md": {
+    "file": "hr-fitness-industry-employment-rules.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:55:52.615Z",
+    "hash": "17f39f16e14499337e29cb74fc41cabc",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "hr-florida-employment-law-overview.md": {
+    "file": "hr-florida-employment-law-overview.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:55:56.545Z",
+    "hash": "836cb4e283454beff4ac7f74efadc38a",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "hr-georgia-employment-regulations.md": {
+    "file": "hr-georgia-employment-regulations.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:55:59.301Z",
+    "hash": "4c80529f20838f3d22e22708a110c24f",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "hr-healthcare-employer-hipaa-obligations.md": {
+    "file": "hr-healthcare-employer-hipaa-obligations.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:56:01.239Z",
+    "hash": "a358fb7d2dbb927010f818d2bac3f6bb",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "hr-hiring-veterans-tax-credits.md": {
+    "file": "hr-hiring-veterans-tax-credits.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:56:04.326Z",
+    "hash": "f74f9d5fe3871ef33ec5fd5bc95bc565",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "hr-hospitality-overtime-rules.md": {
+    "file": "hr-hospitality-overtime-rules.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:56:07.661Z",
+    "hash": "2d5fae2bb0ca69b9ab77ef0465588614",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "hr-illinois-workplace-transparency-act.md": {
+    "file": "hr-illinois-workplace-transparency-act.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:56:11.367Z",
+    "hash": "41d9a0d3cf08c8a4215d3bb78f9aa521",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "hr-joint-employer-liability.md": {
+    "file": "hr-joint-employer-liability.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:56:14.690Z",
+    "hash": "a7a2bcb56f0d7452ae41b120aaa2a0c9",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "hr-law-firm-employment-practices.md": {
+    "file": "hr-law-firm-employment-practices.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:56:18.007Z",
+    "hash": "cb1e388a5fdab0a3eb93ff62769462f7",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "hr-managing-employee-leave-abuse.md": {
+    "file": "hr-managing-employee-leave-abuse.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:56:21.411Z",
+    "hash": "54983865cfc65a04e0f4a173e78d42df",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "hr-manufacturing-lockout-tagout-procedures.md": {
+    "file": "hr-manufacturing-lockout-tagout-procedures.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:56:23.215Z",
+    "hash": "acc550ff8eab1e232145711581956a9d",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "hr-massachusetts-noncompete-law.md": {
+    "file": "hr-massachusetts-noncompete-law.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:56:24.339Z",
+    "hash": "ba57d1d3cb0a346bed0d05973abd44f5",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "hr-michigan-paid-medical-leave.md": {
+    "file": "hr-michigan-paid-medical-leave.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:56:28.850Z",
+    "hash": "a61fb1192ae4f49140fe24258bbb2387",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "hr-minnesota-earned-sick-safe-time.md": {
+    "file": "hr-minnesota-earned-sick-safe-time.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:56:32.851Z",
+    "hash": "443fc700e918e38f1e75d7f76ffd7e61",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "hr-new-jersey-temporary-worker-protections.md": {
+    "file": "hr-new-jersey-temporary-worker-protections.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:56:37.130Z",
+    "hash": "b56fd46a4f67e930bd062364c434da71",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "hr-new-york-paid-family-leave-guide.md": {
+    "file": "hr-new-york-paid-family-leave-guide.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:56:41.278Z",
+    "hash": "db89d3ab00d1731635f0681e9d89c208",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "hr-nonprofit-volunteer-vs-employee.md": {
+    "file": "hr-nonprofit-volunteer-vs-employee.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:56:45.549Z",
+    "hash": "1f138fc2333219f79d4786bd678b8b4f",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "hr-oregon-predictive-scheduling-law.md": {
+    "file": "hr-oregon-predictive-scheduling-law.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:56:46.738Z",
+    "hash": "2b1a9820f3b8604ddd7fb7fda7dab0de",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "hr-osha-whistleblower-protections.md": {
+    "file": "hr-osha-whistleblower-protections.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:56:50.042Z",
+    "hash": "3a91df99dbabe712c418f74d9a26edee",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "hr-pennsylvania-employment-law-guide.md": {
+    "file": "hr-pennsylvania-employment-law-guide.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:56:53.668Z",
+    "hash": "1a2ec2e214c840dce2bd0edad213c8db",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "hr-prevailing-wage-compliance.md": {
+    "file": "hr-prevailing-wage-compliance.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:56:56.710Z",
+    "hash": "569b4035c93160628179cab51ad58583",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "hr-religious-accommodation-workplace.md": {
+    "file": "hr-religious-accommodation-workplace.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:56:58.006Z",
+    "hash": "6fe9eaed746634a9a67f5f050a5e3e38",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "hr-remote-employee-tax-nexus.md": {
+    "file": "hr-remote-employee-tax-nexus.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:57:01.543Z",
+    "hash": "e92fb5cdc117699ceb05feef0d7fad20",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "hr-restaurant-tip-pooling-rules.md": {
+    "file": "hr-restaurant-tip-pooling-rules.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:57:05.353Z",
+    "hash": "5622f0d51e95e5ed308bcbefebad39af",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "hr-retail-scheduling-laws.md": {
+    "file": "hr-retail-scheduling-laws.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:57:09.359Z",
+    "hash": "97672f7fa39014ca42fb3dc3cf7b5da8",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "hr-succession-planning-key-employees.md": {
+    "file": "hr-succession-planning-key-employees.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:57:10.685Z",
+    "hash": "af0cd3c77df5a160710181f7142b994b",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "hr-tech-company-noncompete-issues.md": {
+    "file": "hr-tech-company-noncompete-issues.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:57:14.460Z",
+    "hash": "2f78ae38f7f170d60c42db0a261ea75c",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "hr-technology-selection-guide.md": {
+    "file": "hr-technology-selection-guide.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:57:15.707Z",
+    "hash": "1100a07af9dd8de5ae6cccfd049c982e",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "hr-technology-stack-guide.md": {
+    "file": "hr-technology-stack-guide.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:57:17.044Z",
+    "hash": "6908e932e2b9bb2e3ba1b40298de628f",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "hr-texas-workers-compensation-overview.md": {
+    "file": "hr-texas-workers-compensation-overview.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:57:20.027Z",
+    "hash": "b943627de6783a21849e96100bcbe907",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "hr-trucking-dot-drug-testing.md": {
+    "file": "hr-trucking-dot-drug-testing.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:57:21.982Z",
+    "hash": "5ec95c183b50bb77767310a0a6705dbd",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "hr-warehouse-safety-compliance.md": {
+    "file": "hr-warehouse-safety-compliance.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:57:25.114Z",
+    "hash": "b57d4721a7e3ce368e201de256381cbc",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "hr-washington-state-paid-sick-leave.md": {
+    "file": "hr-washington-state-paid-sick-leave.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:57:26.355Z",
+    "hash": "ca4610fcd05735b3ed9776cd0551c36f",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "hr-workplace-violence-prevention-program.md": {
+    "file": "hr-workplace-violence-prevention-program.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:57:29.177Z",
+    "hash": "447812f231eedb291d029caf52825aa8",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "hybrid-work-policies.md": {
+    "file": "hybrid-work-policies.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:57:30.560Z",
+    "hash": "ed4c2f18ba0862faa3d9a022ed5d535e",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "i9-compliance-guide.md": {
+    "file": "i9-compliance-guide.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:57:34.315Z",
+    "hash": "35d39fc8b1ffe331b16e50ef2f4be312",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "i9-compliance-remote-verification.md": {
+    "file": "i9-compliance-remote-verification.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:57:38.587Z",
+    "hash": "e47feabda06d2fc82dd6685db61df32e",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "independent-contractor-rule-2024.md": {
+    "file": "independent-contractor-rule-2024.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:57:42.462Z",
+    "hash": "5716af765c4683d1424fd841417e8f29",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "independent-contractor-vs-employee.md": {
+    "file": "independent-contractor-vs-employee.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:57:44.156Z",
+    "hash": "927a1a784f0ce4cf619a705de971d00c",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "internship-program-legal-guide.md": {
+    "file": "internship-program-legal-guide.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:57:45.462Z",
+    "hash": "5b178c804ba19d6ab9cf2e706efad97b",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "leadership-development-small-companies.md": {
+    "file": "leadership-development-small-companies.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:57:46.918Z",
+    "hash": "d1fdaa5d87ec231d4090c2ce52190c25",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "leave-management-multistate.md": {
+    "file": "leave-management-multistate.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:57:51.457Z",
+    "hash": "3b3fb37da3def72af88ec4bc513208b3",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "legally-docking-employee-pay.md": {
+    "file": "legally-docking-employee-pay.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:57:54.804Z",
+    "hash": "a1383a02db962102e0c846ad642c1615",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "manager-training-legal-liability.md": {
+    "file": "manager-training-legal-liability.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:57:56.135Z",
+    "hash": "2086c5eec7b4fbd9ec631f2a4aee420f",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "managing-difficult-employee-conversations.md": {
+    "file": "managing-difficult-employee-conversations.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:57:57.458Z",
+    "hash": "878690ff0490aa2515803c0136daec0f",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "managing-employee-leaves-of-absence.md": {
+    "file": "managing-employee-leaves-of-absence.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:57:58.816Z",
+    "hash": "2c04941a5257aac4fc30d36a8c3a7081",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "managing-employee-performance-reviews.md": {
+    "file": "managing-employee-performance-reviews.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:58:00.169Z",
+    "hash": "464c238683b974868e3b6206ab0cd967",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "managing-fmla-intermittent-leave.md": {
+    "file": "managing-fmla-intermittent-leave.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:58:03.178Z",
+    "hash": "35e4ea0f63015058c1f79eb205a49715",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "managing-furloughs-layoffs.md": {
+    "file": "managing-furloughs-layoffs.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:58:07.326Z",
+    "hash": "731ccd19d145168e873cd5ef25b99fb8",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "managing-inflation-compensation.md": {
+    "file": "managing-inflation-compensation.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:58:08.638Z",
+    "hash": "336c3f9cb693849fe944da8a8c9e06dc",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "managing-multi-generational-workforce.md": {
+    "file": "managing-multi-generational-workforce.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:58:10.020Z",
+    "hash": "dd72f0f6ebc7ce71f9f9f904de759e8a",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "managing-payroll-for-tipped-employees.md": {
+    "file": "managing-payroll-for-tipped-employees.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:58:13.457Z",
+    "hash": "e6d4ec191da787b89b77cf67d7dc928c",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "managing-performance-remote-employees.md": {
+    "file": "managing-performance-remote-employees.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:58:15.333Z",
+    "hash": "5aa2f8a3f20b7eb56d4cb5d9768b9724",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "managing-remote-workforce.md": {
+    "file": "managing-remote-workforce.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:58:18.240Z",
+    "hash": "d8dc0ff8c2c0a8ea92c21f91bad558b0",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "managing-seasonal-employees.md": {
+    "file": "managing-seasonal-employees.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:58:22.663Z",
+    "hash": "3f63dc46198dd5a192a101a261bfd538",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "managing-workplace-conflict.md": {
+    "file": "managing-workplace-conflict.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:58:23.980Z",
+    "hash": "99cc548bc99ea7d7142f9f4a26b648a8",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "multi-state-handbook-management.md": {
+    "file": "multi-state-handbook-management.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:58:25.243Z",
+    "hash": "9b858b9281c8fa6d48e3b0a3125e711c",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "multistate-employer-tax-obligations.md": {
+    "file": "multistate-employer-tax-obligations.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:58:28.152Z",
+    "hash": "77ebcd1b8eaa3ee8cea62418b243f8c9",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "multistate-employment-compliance.md": {
+    "file": "multistate-employment-compliance.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:58:31.724Z",
+    "hash": "9fdc90c0ba563e724b465ff79f3464ce",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "new-manager-training-program.md": {
+    "file": "new-manager-training-program.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:58:33.139Z",
+    "hash": "533c52606dadd6bc4bcdd0301594dc1b",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "nlrb-social-media-policies.md": {
+    "file": "nlrb-social-media-policies.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:58:35.674Z",
+    "hash": "f634a5d9e5e14ac6ba4b766c7c66f483",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "non-compete-agreement-enforceability.md": {
+    "file": "non-compete-agreement-enforceability.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:58:38.930Z",
+    "hash": "ac4a3a4de026d7656b2fd90c4000657b",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "osha-300-log-obligations.md": {
+    "file": "osha-300-log-obligations.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:58:41.570Z",
+    "hash": "caa826fca71dc27292b99e8d90f936ca",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "osha-inspection-preparation.md": {
+    "file": "osha-inspection-preparation.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:58:45.015Z",
+    "hash": "4bc790c70683941283c4c0ad12cad7c2",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "osha-recordkeeping-updates.md": {
+    "file": "osha-recordkeeping-updates.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:58:48.053Z",
+    "hash": "1ee3db99e93d9e74a254f327193eecd2",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "overtime-calculation-methods.md": {
+    "file": "overtime-calculation-methods.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:58:49.401Z",
+    "hash": "5f9d258e35c0c8db915c2b444d6bf226",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "paid-sick-leave-laws-by-state.md": {
+    "file": "paid-sick-leave-laws-by-state.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:58:54.557Z",
+    "hash": "ee7b7b067348c1b5f7b47d8fe36d39a9",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "pay-equity-audit-guide.md": {
+    "file": "pay-equity-audit-guide.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:58:55.999Z",
+    "hash": "8f541c243d421fdfed27ca2b3c8a1675",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "payroll-compliance-common-mistakes.md": {
+    "file": "payroll-compliance-common-mistakes.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:58:58.893Z",
+    "hash": "df4d2606d520f55ffd4e48f45ef905e2",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "payroll-tax-essentials.md": {
+    "file": "payroll-tax-essentials.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:59:03.125Z",
+    "hash": "074a24ab37152a0a27b8e3570aab7592",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "performance-management-framework.md": {
+    "file": "performance-management-framework.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:59:04.496Z",
+    "hash": "808c19ac0c6440011e1ef0644d6f258d",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "pregnancy-discrimination-employer-obligations.md": {
+    "file": "pregnancy-discrimination-employer-obligations.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:59:08.516Z",
+    "hash": "f9be618fe44c013b05e8914895a81b71",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "pregnant-workers-fairness-act.md": {
+    "file": "pregnant-workers-fairness-act.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:59:09.939Z",
+    "hash": "fd65ff03f1679906965995f23f9a313a",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "preparing-for-remote-work-readiness.md": {
+    "file": "preparing-for-remote-work-readiness.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:59:14.634Z",
+    "hash": "a9a3f38caf3eaa9b27014b318a84eed0",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "preventing-workplace-harassment.md": {
+    "file": "preventing-workplace-harassment.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:59:17.804Z",
+    "hash": "8c22ad1b341a99921b75e25b199831f6",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "progressive-discipline-guide.md": {
+    "file": "progressive-discipline-guide.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:59:19.530Z",
+    "hash": "ac14ed943a815acf3261c9dd865f293c",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "quiet-quitting-employer-response.md": {
+    "file": "quiet-quitting-employer-response.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:59:21.096Z",
+    "hash": "8b9a9ba8248468fbacdf1cae08c63bd1",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "recordkeeping-mistakes-dol-audits.md": {
+    "file": "recordkeeping-mistakes-dol-audits.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:59:24.872Z",
+    "hash": "eba950fdda7048abaaf6a9c62a2e9d58",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "reducing-employee-turnover.md": {
+    "file": "reducing-employee-turnover.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:59:26.101Z",
+    "hash": "5928c143889f93a45241d5dfa3d21487",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "reducing-unemployment-insurance-costs.md": {
+    "file": "reducing-unemployment-insurance-costs.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:59:27.429Z",
+    "hash": "bba4a1f2238417dc1cbad8ce499a4401",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "reference-checks-best-practices.md": {
+    "file": "reference-checks-best-practices.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:59:28.837Z",
+    "hash": "78c1183e5ce5f66636a9afad0a2ac087",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "remote-work-policy-guide.md": {
+    "file": "remote-work-policy-guide.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:59:31.536Z",
+    "hash": "e09342ddcb7a9e7c8498ff51be44d49e",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "return-to-office-strategy.md": {
+    "file": "return-to-office-strategy.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:59:34.919Z",
+    "hash": "e097b14add4607a17418fc168ad2354f",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "return-to-work-programs.md": {
+    "file": "return-to-work-programs.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:59:36.290Z",
+    "hash": "2f2d1a74dea01bd85e0b4bd9e41e246a",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "salary-transparency-laws.md": {
+    "file": "salary-transparency-laws.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:59:38.986Z",
+    "hash": "0604d258fceda4fde760ce86607965d2",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "setting-up-direct-deposit-small-business.md": {
+    "file": "setting-up-direct-deposit-small-business.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:59:40.211Z",
+    "hash": "2d9d4f395bc84a3c84326f23758dbb7d",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "sexual-harassment-investigation-guide.md": {
+    "file": "sexual-harassment-investigation-guide.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:59:44.085Z",
+    "hash": "c2b247f1006190ca345074a66601c07d",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "sexual-harassment-prevention.md": {
+    "file": "sexual-harassment-prevention.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:59:47.253Z",
+    "hash": "6a1c651c8227855a516f270ff583c8df",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "skills-based-hiring.md": {
+    "file": "skills-based-hiring.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:59:48.819Z",
+    "hash": "80b1deb827d0e762222aa2945ddf846b",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "small-business-benefits-packages.md": {
+    "file": "small-business-benefits-packages.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:59:51.972Z",
+    "hash": "fc27bf576b609d641c99e12307354b61",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "small-business-cyber-security.md": {
+    "file": "small-business-cyber-security.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:59:55.127Z",
+    "hash": "eb54b9b957050f4a8827a73deb7fff07",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "small-business-digital-transformation.md": {
+    "file": "small-business-digital-transformation.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:59:56.375Z",
+    "hash": "411baf3915eab4f7c105b096d941664d",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "small-business-exit-succession.md": {
+    "file": "small-business-exit-succession.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T10:59:57.997Z",
+    "hash": "600e223cab1bfff762971b8d43a34c7e",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "small-business-hr-compliance-checklist.md": {
+    "file": "small-business-hr-compliance-checklist.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T11:00:01.002Z",
+    "hash": "d27a98bb983149f2bca55a1e2aa77962",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "small-business-payroll-setup.md": {
+    "file": "small-business-payroll-setup.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T11:00:04.721Z",
+    "hash": "e114bdf0c7416283359daf16f602fc07",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "small-business-recession-preparation.md": {
+    "file": "small-business-recession-preparation.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T11:00:07.962Z",
+    "hash": "2ead51f0a77ee641acd592fd3e51e72c",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "small-business-retirement-plans.md": {
+    "file": "small-business-retirement-plans.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T11:00:10.000Z",
+    "hash": "3d6938ee295b1c1ee800b0c49f78f395",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "state-minimum-wage-2025.md": {
+    "file": "state-minimum-wage-2025.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T11:00:16.019Z",
+    "hash": "bacea16880ccba9ea30b26f7b95a9485",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "state-paid-family-leave-compliance.md": {
+    "file": "state-paid-family-leave-compliance.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T11:00:21.265Z",
+    "hash": "26cdefd6bf27a6cdd02576f335e37760",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "structured-interview-process.md": {
+    "file": "structured-interview-process.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T11:00:22.910Z",
+    "hash": "055eab28e2517511277bc49f44f79bcf",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "succession-planning-small-business.md": {
+    "file": "succession-planning-small-business.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T11:00:24.605Z",
+    "hash": "2f2c29fa34bef405d7842ffe0f28994e",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "supply-chain-workforce-planning.md": {
+    "file": "supply-chain-workforce-planning.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T11:00:26.086Z",
+    "hash": "1de19e982eb3796184ba193112d38ef6",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "termination-best-practices.md": {
+    "file": "termination-best-practices.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T11:00:30.385Z",
+    "hash": "242327b0f83032145860a67e41825f17",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "termination-meeting-best-practices.md": {
+    "file": "termination-meeting-best-practices.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T11:00:34.698Z",
+    "hash": "2a229be02557e8c0d403bcd46abd6c60",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "understanding-constructive-dismissal.md": {
+    "file": "understanding-constructive-dismissal.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T11:00:36.240Z",
+    "hash": "610a00b185056d652ac8d9f4b4509abe",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "understanding-erisa-obligations.md": {
+    "file": "understanding-erisa-obligations.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T11:00:40.719Z",
+    "hash": "17b5919c17d33d29cb82ced378895cc3",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "understanding-fmla-requirements.md": {
+    "file": "understanding-fmla-requirements.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T11:00:42.193Z",
+    "hash": "9f1a3e75b74c719956567efbfcca9c8d",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "unemployment-insurance-guide.md": {
+    "file": "unemployment-insurance-guide.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T11:00:43.739Z",
+    "hash": "ad0771ea366c194c54e775f8860ebe80",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "upskilling-reskilling-workforce.md": {
+    "file": "upskilling-reskilling-workforce.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T11:00:45.118Z",
+    "hash": "d35e197f0d64605a6fa0375a3668862b",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "wage-and-hour-compliance.md": {
+    "file": "wage-and-hour-compliance.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T11:00:46.522Z",
+    "hash": "ea61aa7ef0f40a11695850572a094a99",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "wage-theft-prevention-employer-guide.md": {
+    "file": "wage-theft-prevention-employer-guide.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T11:00:50.672Z",
+    "hash": "013e9bf490f8aa7afb984d50c4fccee2",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "workers-comp-premium-audits.md": {
+    "file": "workers-comp-premium-audits.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T11:00:52.437Z",
+    "hash": "12ec88333388c5db96240285e9be9249",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "workers-compensation-fundamentals.md": {
+    "file": "workers-compensation-fundamentals.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T11:00:53.968Z",
+    "hash": "2bb580f29cd346c46b76d88ef0d83e28",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "workforce-planning-small-employers-2025.md": {
+    "file": "workforce-planning-small-employers-2025.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T11:00:55.635Z",
+    "hash": "15d21bbf3e6a079bf6b849ec2cbda831",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "workplace-accommodation-best-practices.md": {
+    "file": "workplace-accommodation-best-practices.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T11:00:57.334Z",
+    "hash": "6f037791d225d1b616e4644045dbd5f5",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "workplace-drug-testing-guide.md": {
+    "file": "workplace-drug-testing-guide.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T11:01:01.971Z",
+    "hash": "dd08eaba2a196d7bb3f72418585c356d",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "workplace-emergency-action-plan.md": {
+    "file": "workplace-emergency-action-plan.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T11:01:03.397Z",
+    "hash": "aab7c18e316e792de6d93d6bee971076",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "workplace-ergonomics-program.md": {
+    "file": "workplace-ergonomics-program.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T11:01:04.957Z",
+    "hash": "4ef6207bca965431916e18952902d80a",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "workplace-flexibility-as-retention-tool.md": {
+    "file": "workplace-flexibility-as-retention-tool.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T11:01:06.454Z",
+    "hash": "d8c709475ad58011ff7d278a7a4ba113",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "workplace-mental-health-policy.md": {
+    "file": "workplace-mental-health-policy.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T11:01:10.945Z",
+    "hash": "27de883c420da0095203df6f1a0b853b",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "workplace-safety-culture.md": {
+    "file": "workplace-safety-culture.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T11:01:12.606Z",
+    "hash": "7db3293cd48cde07de421b2b5285f35d",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "workplace-safety-osha-basics.md": {
+    "file": "workplace-safety-osha-basics.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T11:01:14.742Z",
+    "hash": "04ec3c39cc27748a0f6c2658835945dc",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "workplace-wellness-program-design.md": {
+    "file": "workplace-wellness-program-design.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T11:01:18.423Z",
+    "hash": "a548bc9501e73781fe22532f4e0cbae9",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
+  },
+  "writing-effective-job-descriptions.md": {
+    "file": "writing-effective-job-descriptions.md",
+    "status": "error",
+    "confidence": 0,
+    "issues": [],
+    "summary": "Check failed: Unexpected token '`', \"```json\n{\n\"... is not valid JSON",
+    "checkedAt": "2026-07-27T11:01:23.031Z",
+    "hash": "dbeee66ec3fcffe3fcfd80689520eb19",
+    "dir": "/home/runner/work/BenSync Association/BenSync Association/src/content/resources"
   }
 }

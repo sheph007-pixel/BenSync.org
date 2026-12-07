@@ -11,7 +11,7 @@ author: "BenSync Association Editorial Team"
 
 Washington's Paid Sick Leave law, codified at RCW 49.46.200 and RCW 49.46.210, requires employers to provide paid sick leave to all employees, including part-time and temporary workers. The law took effect on January 1, 2018, and applies to nearly all employers in the state, with limited exceptions for federal employees and certain tribal employers.
 
-Employees accrue at least one hour of paid sick leave for every 40 hours worked. There is no waiting period before employees can begin using accrued leave. Employers may frontload the annual leave amount at the beginning of the year rather than using accrual.
+Employees accrue at least one hour of paid sick leave for every 40 hours worked, beginning on their first day of employment. Employers may impose a waiting period of up to 90 calendar days from the employee's start date before accrued sick leave can be used; after that period, employees may use leave as it accrues. Employers may frontload the annual leave amount at the beginning of the year rather than using accrual.
 
 ## Permitted Uses of Paid Sick Leave
 
@@ -23,7 +23,7 @@ Additional permitted uses include absences related to domestic violence, sexual 
 
 Employers must allow employees to use paid sick leave in the smallest increment their payroll system uses to track absences, not to exceed one hour. Employers may not require employees to find a replacement worker as a condition of using sick leave. For absences exceeding three consecutive days, employers may require verification that the leave was used for an authorized purpose, but they may not require disclosure of specific medical details.
 
-Unused paid sick leave must carry over to the following year, though employers are not required to allow use of more than 40 hours in any calendar year if they set such a cap. If an employee separates and is rehired within 12 months, previously accrued leave must be reinstated.
+Employers must allow employees to carry over up to 40 hours of unused, accrued paid sick leave from one year to the next. Employers may choose to allow more generous carryover. If an employee separates and is rehired within 12 months, previously accrued leave must be reinstated.
 
 ## Notice and Recordkeeping
 
