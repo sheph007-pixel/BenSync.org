@@ -74,7 +74,7 @@
   }
 
   .article-card-title {
-    @apply font-serif text-lg font-bold text-ink-900 group-hover:text-brand-green transition-colors duration-150 leading-snug;
+    @apply font-display text-lg font-bold text-ink-900 group-hover:text-brand-green transition-colors duration-150 leading-snug;
   }
 
   .article-card-meta {
@@ -87,7 +87,7 @@
 
   /* Featured Card */
   .featured-card-title {
-    @apply font-serif text-2xl md:text-4xl font-bold text-ink-900 group-hover:text-brand-green transition-colors duration-150 leading-tight;
+    @apply font-display text-2xl md:text-4xl font-bold text-ink-900 group-hover:text-brand-green transition-colors duration-150 leading-tight;
   }
 
   /* Dividers */
@@ -106,11 +106,11 @@
 
   /* Prose (article content) */
   .prose-content h2 {
-    @apply font-serif text-2xl font-bold text-ink-900 mt-10 mb-4;
+    @apply font-display text-2xl font-bold text-ink-900 mt-10 mb-4;
   }
 
   .prose-content h3 {
-    @apply font-serif text-xl font-bold text-ink-800 mt-8 mb-3;
+    @apply font-display text-xl font-bold text-ink-800 mt-8 mb-3;
   }
 
   .prose-content p {
@@ -147,6 +147,6 @@
   }
 
   .numbered-item-rank {
-    @apply text-2xl font-serif font-bold text-ink-200 leading-none shrink-0 w-8;
+    @apply text-2xl font-display font-bold text-ink-200 leading-none shrink-0 w-8;
   }
 }

@@ -118,5 +118,5 @@ export function middleware(request: NextRequest) {
 // Run on everything except Next.js internals and the public icons, so the
 // favicon still loads in browsers and assets aren't needlessly processed.
 export const config = {
-  matcher: ['/((?!_next/static|_next/image|favicon.svg|icon.svg).*)'],
+  matcher: ['/((?!_next/static|_next/image|favicon-32.png|apple-touch-icon.png|brand/).*)'],
 };

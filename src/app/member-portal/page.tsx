@@ -62,7 +62,7 @@ export default function MemberPortalPage() {
     return (
       <section className="section-padding">
         <div className="container-wide max-w-md text-center">
-          <h1 className="font-serif text-2xl font-bold text-ink-900 mb-3">Member Portal</h1>
+          <h1 className="font-display text-2xl font-bold text-ink-900 mb-3">Member Portal</h1>
           <p className="text-ink-500 mb-6">Log in with your member code to access your tools and resources.</p>
           <Link href="/member-login" className="btn-primary">Member Login</Link>
           <div className="mt-6">
@@ -85,7 +85,7 @@ export default function MemberPortalPage() {
               <p className="text-xs font-bold uppercase tracking-widest text-brand-green mb-2">
                 Member Portal
               </p>
-              <h1 className="font-serif text-3xl md:text-4.5xl font-bold text-white">
+              <h1 className="font-display text-3xl md:text-4.5xl font-bold text-white">
                 Welcome back, {member?.name?.split(' ')[0] || 'Member'}
               </h1>
               {member?.company && (
@@ -114,7 +114,7 @@ export default function MemberPortalPage() {
                 className="block border border-ink-100 rounded p-6 hover:border-ink-300 hover:shadow-md transition-all group"
               >
                 <div className="flex items-start justify-between mb-2">
-                  <h3 className="font-serif text-lg font-bold text-ink-900 group-hover:text-brand-green transition-colors">
+                  <h3 className="font-display text-lg font-bold text-ink-900 group-hover:text-brand-green transition-colors">
                     {tool.title}
                   </h3>
                   <span className="text-[10px] font-bold uppercase tracking-widest text-green-700 bg-green-50 px-2 py-0.5 rounded shrink-0">

@@ -34,7 +34,7 @@ export default function CaseHistoryPage() {
     return (
       <section className="section-padding">
         <div className="container-wide max-w-md text-center">
-          <h1 className="font-serif text-2xl font-bold text-ink-900 mb-3">Member Access Required</h1>
+          <h1 className="font-display text-2xl font-bold text-ink-900 mb-3">Member Access Required</h1>
           <p className="text-ink-500 mb-6">Log in with your member code to view your case history.</p>
           <Link href="/member-login" className="btn-primary">Member Login</Link>
         </div>
@@ -49,7 +49,7 @@ export default function CaseHistoryPage() {
           <Link href="/tools/risk-radar" className="category-tag hover:text-brand-green-dark transition-colors">
             Risk Radar
           </Link>
-          <h1 className="font-serif text-3xl font-bold text-ink-900 mt-2">Case History</h1>
+          <h1 className="font-display text-3xl font-bold text-ink-900 mt-2">Case History</h1>
           <p className="mt-2 text-ink-500">Your saved risk assessments and analyses.</p>
         </div>
       </section>

@@ -40,7 +40,7 @@ export default function MembershipGate({ children, toolName }: MembershipGatePro
   return (
     <div className="max-w-lg mx-auto text-center py-12">
       <div className="bg-ink-50 border border-ink-100 rounded p-8">
-        <h3 className="font-serif text-xl font-bold text-ink-900 mb-2">
+        <h3 className="font-display text-xl font-bold text-ink-900 mb-2">
           Member access required
         </h3>
         <p className="text-sm text-ink-500 mb-4">

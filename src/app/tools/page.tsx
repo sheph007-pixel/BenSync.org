@@ -58,7 +58,7 @@ export default function ToolsPage() {
                 href={tool.href}
                 className="block border border-ink-100 rounded p-8 hover:border-ink-300 hover:shadow-lg transition-all duration-200 group"
               >
-                <h2 className="font-serif text-xl font-bold text-ink-900 group-hover:text-brand-green transition-colors">
+                <h2 className="font-display text-xl font-bold text-ink-900 group-hover:text-brand-green transition-colors">
                   {tool.title}
                 </h2>
                 <p className="mt-2 text-ink-500 leading-relaxed">
@@ -90,7 +90,7 @@ export default function ToolsPage() {
 
       <section className="bg-ink-50 section-padding">
         <div className="container-narrow text-center">
-          <h2 className="font-serif text-2xl font-bold text-ink-900 mb-3">
+          <h2 className="font-display text-2xl font-bold text-ink-900 mb-3">
             AI tools built for real employer needs
           </h2>
           <p className="text-ink-500 leading-relaxed max-w-xl mx-auto mb-6">

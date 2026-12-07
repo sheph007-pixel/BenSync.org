@@ -16,7 +16,7 @@ export default function InsightsPage() {
     <>
       <section className="border-b border-ink-100">
         <div className="container-wide py-8">
-          <h1 className="font-serif text-3xl md:text-4.5xl font-bold text-ink-900">
+          <h1 className="font-display text-3xl md:text-4.5xl font-bold text-ink-900">
             Latest Updates
           </h1>
           <p className="mt-2 text-ink-500">

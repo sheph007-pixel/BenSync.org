@@ -108,7 +108,7 @@ export default function AdminPage() {
     return (
       <section className="section-padding">
         <div className="container-wide max-w-sm">
-          <h1 className="font-serif text-2xl font-bold text-ink-900 mb-6">Admin Access</h1>
+          <h1 className="font-display text-2xl font-bold text-ink-900 mb-6">Admin Access</h1>
           <form onSubmit={handleLogin} className="space-y-4">
             <input type="password" value={secret} onChange={(e) => setSecret(e.target.value)} placeholder="Admin password" className="w-full px-4 py-3 border border-ink-200 rounded text-sm outline-none focus:ring-1 focus:ring-ink-500" />
             {loginError && <p className="text-sm text-red-600">{loginError}</p>}
@@ -122,7 +122,7 @@ export default function AdminPage() {
   return (
     <section className="section-padding">
       <div className="container-wide">
-        <h1 className="font-serif text-2xl font-bold text-ink-900 mb-6">Admin Dashboard</h1>
+        <h1 className="font-display text-2xl font-bold text-ink-900 mb-6">Admin Dashboard</h1>
 
         {/* Main Tabs */}
         <div className="flex gap-1 mb-8 border-b border-ink-200">

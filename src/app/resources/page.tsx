@@ -18,7 +18,7 @@ export default function ResourcesPage() {
     <>
       <section className="border-b border-ink-100">
         <div className="container-wide py-8">
-          <h1 className="font-serif text-3xl md:text-4.5xl font-bold text-ink-900">
+          <h1 className="font-display text-3xl md:text-4.5xl font-bold text-ink-900">
             Articles & Resources
           </h1>
           <p className="mt-2 text-ink-500">
@@ -51,7 +51,7 @@ export default function ResourcesPage() {
           <div className="container-wide">
             <Link href={`/resources/${heroArticle.slug}`} className="article-card block max-w-3xl">
               <p className="category-tag mb-2">{heroArticle.category}</p>
-              <h2 className="font-serif text-2xl md:text-4xl font-bold text-ink-900 group-hover:text-brand-green transition-colors leading-tight">
+              <h2 className="font-display text-2xl md:text-4xl font-bold text-ink-900 group-hover:text-brand-green transition-colors leading-tight">
                 {heroArticle.title}
               </h2>
               <p className="mt-3 text-ink-500 text-lg leading-relaxed">
@@ -104,7 +104,7 @@ export default function ResourcesPage() {
 
       <section className="bg-ink-900">
         <div className="container-wide py-14 text-center">
-          <h2 className="font-serif text-2xl font-bold text-white">
+          <h2 className="font-display text-2xl font-bold text-white">
             Get access to all resources and tools
           </h2>
           <p className="mt-3 text-ink-400 max-w-lg mx-auto">

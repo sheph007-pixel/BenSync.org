@@ -54,7 +54,7 @@ export default function AdvisorPage() {
           <div className="flex items-start justify-between">
             <div>
               <Link href="/tools" className="category-tag hover:text-brand-green-dark transition-colors">AI Tools</Link>
-              <h1 className="font-serif text-3xl md:text-4.5xl font-bold text-ink-900 mt-2">HR & Compliance Advisor</h1>
+              <h1 className="font-display text-3xl md:text-4.5xl font-bold text-ink-900 mt-2">HR & Compliance Advisor</h1>
               <p className="mt-3 text-ink-500 max-w-2xl">Ask any HR or employment law question and get instant, practical guidance powered by AI.</p>
             </div>
             {isMember && (
@@ -71,7 +71,7 @@ export default function AdvisorPage() {
         <div className="container-wide max-w-4xl">
           {isGated ? (
             <div className="bg-ink-50 border border-ink-100 rounded p-8 text-center">
-              <h3 className="font-serif text-xl font-bold text-ink-900 mb-3">Free questions used</h3>
+              <h3 className="font-display text-xl font-bold text-ink-900 mb-3">Free questions used</h3>
               <p className="text-ink-500 mb-6">Log in with your member code for unlimited access to the HR Advisor and all BenSync Association tools.</p>
               <div className="flex gap-3 justify-center">
                 <Link href="/member-login" className="btn-primary">Member Login</Link>
@@ -83,7 +83,7 @@ export default function AdvisorPage() {
               <div className="border border-ink-100 rounded bg-white min-h-[400px] max-h-[600px] overflow-y-auto p-6">
                 {messages.length === 0 && (
                   <div className="text-center py-16">
-                    <p className="font-serif text-lg font-bold text-ink-900 mb-2">Ask your HR or compliance question</p>
+                    <p className="font-display text-lg font-bold text-ink-900 mb-2">Ask your HR or compliance question</p>
                     <p className="text-sm text-ink-400 max-w-md mx-auto">Get instant guidance on employment law, HR policies, hiring, terminations, benefits, FMLA, ADA, OSHA, and more.</p>
                     <div className="mt-6 flex flex-wrap justify-center gap-2">
                       {['Do I need to provide FMLA leave for a team of 40?', 'How should I handle an ADA accommodation request?', 'What is required for overtime exempt classification?'].map((q) => (

@@ -41,7 +41,7 @@ export default async function BriefingPage({ params }: Props) {
             >
               {getTypeLabel(item.type)}
             </Link>
-            <h1 className="font-serif text-3xl md:text-5xl font-bold text-ink-900 mt-3 leading-tight">
+            <h1 className="font-display text-3xl md:text-5xl font-bold text-ink-900 mt-3 leading-tight">
               {item.title}
             </h1>
             <p className="mt-4 text-lg text-ink-500 leading-relaxed">

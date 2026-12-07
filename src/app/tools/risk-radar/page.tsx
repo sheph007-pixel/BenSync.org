@@ -126,7 +126,7 @@ export default function RiskRadarPage() {
               <Link href="/tools" className="category-tag hover:text-brand-green-dark transition-colors">
                 AI Tools
               </Link>
-              <h1 className="font-serif text-3xl md:text-4.5xl font-bold text-ink-900 mt-2">
+              <h1 className="font-display text-3xl md:text-4.5xl font-bold text-ink-900 mt-2">
                 BenSync Association Risk Radar
               </h1>
               <p className="mt-3 text-ink-500 max-w-2xl">
@@ -172,7 +172,7 @@ export default function RiskRadarPage() {
           {demoLimited && (
             <div className="max-w-2xl mx-auto text-center py-12">
               <div className="bg-ink-50 border border-ink-100 rounded p-8">
-                <h2 className="font-serif text-xl font-bold text-ink-900 mb-3">Free demo used</h2>
+                <h2 className="font-display text-xl font-bold text-ink-900 mb-3">Free demo used</h2>
                 <p className="text-ink-500 mb-6">
                   Your free Risk Radar analysis has been used. Become a BenSync Association member to unlock unlimited access, saved case files, downloadable HR documents, and additional employer tools.
                 </p>
@@ -353,7 +353,7 @@ export default function RiskRadarPage() {
                     {/* Non-member upsell */}
                     {!isMember && (
                       <div className="bg-ink-900 rounded p-6 text-center">
-                        <h3 className="font-serif text-lg font-bold text-white mb-2">
+                        <h3 className="font-display text-lg font-bold text-white mb-2">
                           Unlock full Risk Radar access
                         </h3>
                         <p className="text-sm text-ink-400 mb-4 max-w-md mx-auto">
@@ -401,7 +401,7 @@ export default function RiskRadarPage() {
                 {/* Empty state */}
                 {!analysis && !loading && !demoLimited && (
                   <div className="bg-ink-50 border border-ink-100 rounded p-12 text-center">
-                    <h3 className="font-serif text-xl font-bold text-ink-900 mb-2">Your risk assessment</h3>
+                    <h3 className="font-display text-xl font-bold text-ink-900 mb-2">Your risk assessment</h3>
                     <p className="text-sm text-ink-400 max-w-md mx-auto">
                       Fill in the situation details and click &ldquo;Analyze Risk&rdquo; to receive an AI-powered assessment with risk level, concerns, next steps, and documentation guidance.
                     </p>

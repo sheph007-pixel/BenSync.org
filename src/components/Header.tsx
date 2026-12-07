@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { useState } from 'react';
 import { useMember } from '@/components/MemberContext';
 import SearchDialog from '@/components/SearchDialog';
+import Logo from '@/components/Logo';
 
 const publicNavLinks = [
   { name: 'About', href: '/about' },
@@ -76,13 +77,8 @@ export default function Header() {
       {/* Main nav */}
       <div className="container-wide">
         <div className="flex items-center justify-between h-16">
-          <Link href="/" className="flex items-center gap-2 shrink-0">
-            <span className="text-2xl font-serif font-bold text-ink-900 tracking-tight">
-              BenSync
-            </span>
-            <span className="hidden md:block text-xs text-ink-400 leading-tight border-l border-ink-200 pl-2 ml-1">
-              Association
-            </span>
+          <Link href="/" className="flex items-center shrink-0" aria-label="BenSync Association home">
+            <Logo variant="light" height={26} />
           </Link>
 
           {/* Desktop Nav */}

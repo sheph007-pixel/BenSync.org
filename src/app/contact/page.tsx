@@ -21,14 +21,14 @@ export default function ContactPage() {
         <div className="container-wide">
           <div className="grid lg:grid-cols-2 gap-12 lg:gap-20">
             <div>
-              <h2 className="font-serif text-xl font-bold text-ink-900 mb-6">
+              <h2 className="font-display text-xl font-bold text-ink-900 mb-6">
                 Send us a message
               </h2>
               <ContactForm />
             </div>
 
             <div>
-              <h2 className="font-serif text-xl font-bold text-ink-900 mb-6">
+              <h2 className="font-display text-xl font-bold text-ink-900 mb-6">
                 Our Offices
               </h2>
               <div className="space-y-8">

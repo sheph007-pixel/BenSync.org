@@ -46,7 +46,7 @@ export default async function ResourcePage({ params }: Props) {
             >
               {resource.category}
             </Link>
-            <h1 className="font-serif text-3xl md:text-5xl font-bold text-ink-900 mt-3 leading-tight">
+            <h1 className="font-display text-3xl md:text-5xl font-bold text-ink-900 mt-3 leading-tight">
               {resource.title}
             </h1>
             <p className="mt-4 text-lg text-ink-500 leading-relaxed">
@@ -96,7 +96,7 @@ export default async function ResourcePage({ params }: Props) {
                   href={`/resources/${article.slug}`}
                   className="article-card"
                 >
-                  <h3 className="font-serif text-base font-bold text-ink-900 group-hover:text-brand-green transition-colors leading-snug">
+                  <h3 className="font-display text-base font-bold text-ink-900 group-hover:text-brand-green transition-colors leading-snug">
                     {article.title}
                   </h3>
                   <p className="article-card-meta mt-2">

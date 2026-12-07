@@ -36,7 +36,7 @@ export default function OutlookPage() {
           <p className="text-xs font-bold uppercase tracking-widest text-brand-green mb-3">
             Employer Outlook
           </p>
-          <h1 className="font-serif text-3xl md:text-4.5xl font-bold text-white leading-tight">
+          <h1 className="font-display text-3xl md:text-4.5xl font-bold text-white leading-tight">
             Employer Outlook Dashboard
           </h1>
           <p className="mt-4 text-ink-400 max-w-2xl leading-relaxed">
@@ -62,7 +62,7 @@ export default function OutlookPage() {
                     href={`/briefings/${latestBriefing.slug}`}
                     className="block group"
                   >
-                    <h3 className="font-serif text-xl font-bold text-ink-900 group-hover:text-brand-green transition-colors">
+                    <h3 className="font-display text-xl font-bold text-ink-900 group-hover:text-brand-green transition-colors">
                       {latestBriefing.title}
                     </h3>
                     <p className="text-ink-500 mt-2 leading-relaxed">

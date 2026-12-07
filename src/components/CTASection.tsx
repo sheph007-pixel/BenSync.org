@@ -20,7 +20,7 @@ export default function CTASection({
   return (
     <section className="bg-ink-900">
       <div className="container-wide py-16 md:py-20 text-center">
-        <h2 className="font-serif text-2xl md:text-3xl font-bold text-white">
+        <h2 className="font-display text-2xl md:text-3xl font-bold text-white">
           {title}
         </h2>
         <p className="mt-4 text-ink-400 max-w-xl mx-auto leading-relaxed">

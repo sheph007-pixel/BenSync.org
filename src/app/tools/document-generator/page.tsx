@@ -41,7 +41,7 @@ export default function DocumentGeneratorPage() {
           <Link href="/tools" className="category-tag hover:text-brand-green-dark transition-colors">
             AI Tools
           </Link>
-          <h1 className="font-serif text-3xl md:text-4.5xl font-bold text-ink-900 mt-2">
+          <h1 className="font-display text-3xl md:text-4.5xl font-bold text-ink-900 mt-2">
             Document Generator
           </h1>
           <p className="mt-3 text-ink-500 max-w-2xl">
@@ -139,7 +139,7 @@ export default function DocumentGeneratorPage() {
               )}
               {!result && !loading && (
                 <div className="bg-ink-50 border border-ink-100 rounded p-8 text-center">
-                  <p className="font-serif text-lg font-bold text-ink-900 mb-2">Your generated document</p>
+                  <p className="font-display text-lg font-bold text-ink-900 mb-2">Your generated document</p>
                   <p className="text-sm text-ink-400 max-w-sm mx-auto">
                     Select a document type, enter your details, and get a professionally formatted, state-specific employer document.
                   </p>
