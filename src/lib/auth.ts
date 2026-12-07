@@ -59,15 +59,15 @@ export function setMemberSession(memberId: number, name: string, company: string
     type: 'member',
     exp: Date.now() + 30 * 24 * 60 * 60 * 1000, // 30 days
   });
-  cookies().set('aea_session', token, { ...COOKIE_OPTS, maxAge: 30 * 24 * 60 * 60 });
+  cookies().set('bensync_session', token, { ...COOKIE_OPTS, maxAge: 30 * 24 * 60 * 60 });
 }
 
 export function clearMemberSession() {
-  cookies().set('aea_session', '', { ...COOKIE_OPTS, maxAge: 0 });
+  cookies().set('bensync_session', '', { ...COOKIE_OPTS, maxAge: 0 });
 }
 
 export function getMemberSession(): { memberId: number; name: string; company: string | null } | null {
-  const cookie = cookies().get('aea_session');
+  const cookie = cookies().get('bensync_session');
   if (!cookie?.value) return null;
   const payload = decryptSession(cookie.value);
   if (!payload || payload.type !== 'member') return null;
@@ -84,11 +84,11 @@ export function setAdminSession() {
     type: 'admin',
     exp: Date.now() + 24 * 60 * 60 * 1000, // 24 hours
   });
-  cookies().set('aea_admin', token, { ...COOKIE_OPTS, maxAge: 24 * 60 * 60 });
+  cookies().set('bensync_admin', token, { ...COOKIE_OPTS, maxAge: 24 * 60 * 60 });
 }
 
 export function getAdminSession(): boolean {
-  const cookie = cookies().get('aea_admin');
+  const cookie = cookies().get('bensync_admin');
   if (!cookie?.value) return false;
   const payload = decryptSession(cookie.value);
   if (!payload || payload.type !== 'admin') return false;
@@ -132,7 +132,7 @@ export function checkRateLimit(key: string, maxAttempts: number, windowMs: numbe
 
 // -- Demo tracking via cookie (lifetime limit, not daily) --
 export function getDemoCount(): { count: number } {
-  const cookie = cookies().get('aea_rr_demo');
+  const cookie = cookies().get('bensync_rr_demo');
   if (!cookie?.value) return { count: 0 };
   const payload = decryptSession(cookie.value);
   if (!payload) return { count: 0 };
@@ -143,5 +143,5 @@ export function incrementDemoCount() {
   const { count } = getDemoCount();
   const token = encryptSession({ count: count + 1, type: 'demo' });
   // 365 days - effectively permanent
-  cookies().set('aea_rr_demo', token, { ...COOKIE_OPTS, maxAge: 365 * 24 * 60 * 60 });
+  cookies().set('bensync_rr_demo', token, { ...COOKIE_OPTS, maxAge: 365 * 24 * 60 * 60 });
 }
